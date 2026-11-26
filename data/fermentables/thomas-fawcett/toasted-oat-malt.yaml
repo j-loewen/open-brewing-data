@@ -1,0 +1,16 @@
+name: Toasted Oat Malt
+type: grain
+grain_group: roasted
+raw_material: oats
+country: GB
+color: { min: 50, max: 90, unit: EBC }
+yield_coarse_grind: { min: 50, unit: "%" }
+moisture: { max: 4.5, unit: "%" }
+protein: { max: 12.5, unit: "%" }
+notes: Values from the EBC tab of the product page. The IOB tab gives colour 40–70 EBC (IOB method), extract > 200 L°/kg coarse (dry basis) and total nitrogen < 2 %. The ASBC tab gives 20–35 °L.
+sources:
+  - url: https://www.fawcett-maltsters.co.uk/malt/toasted-oat-malt/
+    title: Thomas Fawcett Toasted Oat Malt - product page
+    publisher: Thomas Fawcett & Sons Ltd
+    retrieved: "2026-11-26"
+verified: true

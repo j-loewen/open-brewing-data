@@ -1,0 +1,19 @@
+name: Spring Pale Ale Malt
+generic: pale-malt-2-row-uk
+type: grain
+grain_group: base
+raw_material: barley
+country: GB
+color: { min: 5, max: 7.5, unit: EBC }
+yield_coarse_grind: { min: 80, unit: "%" }
+moisture: { max: 4, unit: "%" }
+protein: { min: 9, max: 10.5, unit: "%" }
+kolbach_index: { min: 40, max: 45, unit: "%" }
+friability: { min: 90, unit: "%" }
+notes: Made from two-row spring barley, typically the variety Laureate. Values from the EBC tab of the product page. Homogeneity > 97 %. The IOB tab gives colour 4–6 EBC (IOB method), extract > 311 L°/kg fine and > 308 L°/kg coarse (dry basis), total nitrogen 1.4–1.6 % and soluble nitrogen ratio 38–42. The ASBC tab gives 2.3–3.3 °L.
+sources:
+  - url: https://www.fawcett-maltsters.co.uk/malt/spring-pale-ale-malt/
+    title: Thomas Fawcett Spring Pale Ale Malt - product page
+    publisher: Thomas Fawcett & Sons Ltd
+    retrieved: "2026-11-26"
+verified: true

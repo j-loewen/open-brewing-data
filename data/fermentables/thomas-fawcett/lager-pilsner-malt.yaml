@@ -1,0 +1,22 @@
+name: Lager / Pilsner Malt
+aliases:
+  - Lager Malt
+  - Pilsner Malt
+generic: pilsner-2-row-uk
+type: grain
+grain_group: base
+raw_material: barley
+country: GB
+color: { min: 3, max: 5, unit: EBC }
+yield_coarse_grind: { min: 80, unit: "%" }
+moisture: { max: 4.5, unit: "%" }
+protein: { min: 9, max: 10.5, unit: "%" }
+kolbach_index: { min: 40, max: 45, unit: "%" }
+friability: { min: 88, unit: "%" }
+notes: Values from the EBC tab of the product page. Homogeneity > 97 %. The IOB tab gives colour 2.5–3.5 EBC (IOB method), extract > 311 L°/kg fine and > 308 L°/kg coarse (dry basis), total nitrogen 1.45–1.65 % and soluble nitrogen ratio 38–42. The ASBC tab gives 1.6–2.2 °L.
+sources:
+  - url: https://www.fawcett-maltsters.co.uk/malt/lager-pilsner-malt/
+    title: Thomas Fawcett Lager / Pilsner Malt - product page
+    publisher: Thomas Fawcett & Sons Ltd
+    retrieved: "2026-11-26"
+verified: true

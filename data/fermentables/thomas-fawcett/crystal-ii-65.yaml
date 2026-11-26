@@ -1,0 +1,20 @@
+name: Crystal II (65)
+aliases:
+  - Crystal 2 (65)
+  - Crystal 65
+generic: caramel-crystal-malt-60l
+type: grain
+grain_group: caramel
+raw_material: barley
+country: GB
+color: { min: 60, max: 70, unit: Lovi }
+yield_coarse_grind: { min: 70, unit: "%" }
+moisture: { max: 4.5, unit: "%" }
+protein: { max: 11.6, unit: "%" }
+notes: The product page gives only ASBC values. Degree of crystallisation > 88 %. This is the ASBC-specified version of Crystal Malt.
+sources:
+  - url: https://www.fawcett-maltsters.co.uk/malt/crystal-ii-65/
+    title: Thomas Fawcett Crystal II (65) - product page
+    publisher: Thomas Fawcett & Sons Ltd
+    retrieved: "2026-11-26"
+verified: true

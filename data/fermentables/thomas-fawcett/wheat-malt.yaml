@@ -1,0 +1,17 @@
+name: Wheat Malt
+type: grain
+grain_group: base
+raw_material: wheat
+country: GB
+color: { min: 3, max: 5, unit: EBC }
+yield_coarse_grind: { min: 80, unit: "%" }
+moisture: { max: 4.5, unit: "%" }
+protein: { max: 11.9, unit: "%" }
+kolbach_index: { min: 40, max: 45, unit: "%" }
+notes: Floor-malted from soft wheat (Group 3). Values from the EBC tab of the product page. The IOB tab gives colour 2.5–4 EBC (IOB method), extract > 310 L°/kg coarse (dry basis), total nitrogen < 1.9 % and soluble nitrogen ratio 38–42. The ASBC tab gives 1.6–2.2 °L.
+sources:
+  - url: https://www.fawcett-maltsters.co.uk/malt/wheat-malt/
+    title: Thomas Fawcett Wheat Malt - product page
+    publisher: Thomas Fawcett & Sons Ltd
+    retrieved: "2026-11-26"
+verified: true

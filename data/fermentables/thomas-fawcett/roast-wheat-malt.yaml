@@ -1,0 +1,17 @@
+name: Roast Wheat Malt
+generic: wheat-roasted
+type: grain
+grain_group: roasted
+raw_material: wheat
+country: GB
+color: { min: 700, max: 1100, unit: EBC }
+yield_coarse_grind: { min: 70, unit: "%" }
+moisture: { max: 4.5, unit: "%" }
+protein: { max: 12.2, unit: "%" }
+notes: Made from soft wheat (Group 3). Values from the EBC tab of the product page. The EBC tab gives the extract as 70.0 without a limit sign; the ASBC tab gives > 70.0. The IOB tab gives colour 600–1000 EBC (IOB method), extract > 270 L°/kg coarse (dry basis) and total nitrogen < 1.95 %. The ASBC tab gives 250–400 °L.
+sources:
+  - url: https://www.fawcett-maltsters.co.uk/malt/roast-wheat-malt/
+    title: Thomas Fawcett Roast Wheat Malt - product page
+    publisher: Thomas Fawcett & Sons Ltd
+    retrieved: "2026-11-26"
+verified: true

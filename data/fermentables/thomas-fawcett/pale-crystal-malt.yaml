@@ -1,0 +1,16 @@
+name: Pale Crystal Malt
+type: grain
+grain_group: caramel
+raw_material: barley
+country: GB
+color: { min: 60, max: 90, unit: EBC }
+yield_coarse_grind: { min: 70, unit: "%" }
+moisture: { max: 6.5, unit: "%" }
+protein: { max: 11.6, unit: "%" }
+notes: Values from the EBC tab of the product page. Degree of crystallisation > 74 %. The IOB tab gives colour 50–70 EBC (IOB method), extract > 270 L°/kg coarse (dry basis) and total nitrogen < 1.85 %. The ASBC tab gives 20–30 °L.
+sources:
+  - url: https://www.fawcett-maltsters.co.uk/malt/pale-crystal-malt/
+    title: Thomas Fawcett Pale Crystal Malt - product page
+    publisher: Thomas Fawcett & Sons Ltd
+    retrieved: "2026-11-26"
+verified: true

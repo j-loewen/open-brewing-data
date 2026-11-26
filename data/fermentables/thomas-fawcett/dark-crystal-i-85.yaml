@@ -1,0 +1,19 @@
+name: Dark Crystal I (85)
+aliases:
+  - Dark Crystal 1 (85)
+  - Dark Crystal 85
+type: grain
+grain_group: caramel
+raw_material: barley
+country: GB
+color: { min: 80, max: 90, unit: Lovi }
+yield_coarse_grind: { min: 70, unit: "%" }
+moisture: { max: 4.5, unit: "%" }
+protein: { max: 11.6, unit: "%" }
+notes: The product page gives only ASBC values. Degree of crystallisation > 88 %. This is the ASBC-specified version of Dark Crystal Malt.
+sources:
+  - url: https://www.fawcett-maltsters.co.uk/malt/dark-crystal-i-85/
+    title: Thomas Fawcett Dark Crystal I (85) - product page
+    publisher: Thomas Fawcett & Sons Ltd
+    retrieved: "2026-11-26"
+verified: true

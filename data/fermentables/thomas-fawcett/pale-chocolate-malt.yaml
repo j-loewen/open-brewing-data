@@ -1,0 +1,16 @@
+name: Pale Chocolate Malt
+type: grain
+grain_group: roasted
+raw_material: barley
+country: GB
+color: { min: 560, max: 690, unit: EBC }
+yield_coarse_grind: { min: 70, unit: "%" }
+moisture: { max: 4.5, unit: "%" }
+protein: { max: 11.6, unit: "%" }
+notes: Values from the EBC tab of the product page. The EBC tab gives the extract as 70.0 without a limit sign; the ASBC tab gives > 70.0. The IOB tab gives colour 450–550 EBC (IOB method), extract > 270 L°/kg coarse (dry basis) and total nitrogen < 1.85 %. The ASBC tab gives 200–260 °L.
+sources:
+  - url: https://www.fawcett-maltsters.co.uk/malt/pale-chocolate-malt/
+    title: Thomas Fawcett Pale Chocolate Malt - product page
+    publisher: Thomas Fawcett & Sons Ltd
+    retrieved: "2026-11-26"
+verified: true

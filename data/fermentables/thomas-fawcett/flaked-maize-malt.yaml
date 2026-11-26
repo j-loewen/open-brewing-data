@@ -1,0 +1,19 @@
+name: Flaked Maize Malt
+aliases:
+  - Flaked Maize
+  - Flaked Corn
+generic: corn-flaked
+type: grain
+grain_group: flaked
+raw_material: corn
+country: GB
+color: { min: 3, max: 4.5, unit: EBC }
+yield_coarse_grind: { min: 75, unit: "%" }
+moisture: { max: 10, unit: "%" }
+notes: Values from the EBC tab of the product page. The IOB tab gives colour 2.5–3.5 EBC (IOB method) and extract > 290 L°/kg coarse (dry basis).
+sources:
+  - url: https://www.fawcett-maltsters.co.uk/malt/flaked-maize-malt/
+    title: Thomas Fawcett Flaked Maize Malt - product page
+    publisher: Thomas Fawcett & Sons Ltd
+    retrieved: "2026-11-26"
+verified: true

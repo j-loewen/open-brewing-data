@@ -1,0 +1,18 @@
+name: Oat Malt
+generic: oats-malted
+type: grain
+grain_group: base
+raw_material: oats
+country: GB
+color: { min: 5, max: 7.5, unit: EBC }
+yield_coarse_grind: { min: 60, unit: "%" }
+moisture: { max: 4.5, unit: "%" }
+protein: { max: 11.9, unit: "%" }
+kolbach_index: { min: 29, max: 34, unit: "%" }
+notes: Floor-malted. Values from the EBC tab of the product page. The IOB tab gives colour 4–6 EBC (IOB method), extract > 230 L°/kg coarse (dry basis), total nitrogen < 1.9 % and soluble nitrogen ratio 26–32. The ASBC tab gives 2.3–3.3 °L.
+sources:
+  - url: https://www.fawcett-maltsters.co.uk/malt/oat-malt/
+    title: Thomas Fawcett Oat Malt - product page
+    publisher: Thomas Fawcett & Sons Ltd
+    retrieved: "2026-11-26"
+verified: true

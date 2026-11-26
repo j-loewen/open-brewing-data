@@ -1,0 +1,14 @@
+name: Dextrin Malt
+type: grain
+grain_group: specialty
+raw_material: barley
+country: GB
+color: { min: 3, max: 6, unit: EBC }
+moisture: { max: 5, unit: "%" }
+notes: The product page gives only IOB values, so the colour is by the IOB method. Extract > 260 L°/kg coarse (dry basis), total nitrogen < 1.85 %. No extract in % is given, so the entry has no yield.
+sources:
+  - url: https://www.fawcett-maltsters.co.uk/malt/dextrin-malt/
+    title: Thomas Fawcett Dextrin Malt - product page
+    publisher: Thomas Fawcett & Sons Ltd
+    retrieved: "2026-11-26"
+verified: true

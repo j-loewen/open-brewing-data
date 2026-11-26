@@ -1,0 +1,18 @@
+name: Extra Pale Ale Malt
+generic: pale-malt-2-row-uk
+type: grain
+grain_group: base
+raw_material: barley
+country: GB
+color: { min: 1.6, max: 2.2, unit: Lovi }
+yield_coarse_grind: { min: 80, unit: "%" }
+moisture: { max: 4.5, unit: "%" }
+protein: { min: 9, max: 10.5, unit: "%" }
+friability: { min: 90, unit: "%" }
+notes: The product page has no EBC tab, so the values are from the ASBC tab. Homogeneity > 97 %, soluble nitrogen ratio 40–45. The IOB tab gives colour 2.5–3.5 EBC (IOB method), extract > 308 L°/kg coarse (dry basis), total nitrogen 1.4–1.6 % and soluble nitrogen ratio 38–42.
+sources:
+  - url: https://www.fawcett-maltsters.co.uk/malt/extra-pale-ale-malt/
+    title: Thomas Fawcett Extra Pale Ale Malt - product page
+    publisher: Thomas Fawcett & Sons Ltd
+    retrieved: "2026-11-26"
+verified: true

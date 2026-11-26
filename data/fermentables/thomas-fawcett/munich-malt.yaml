@@ -1,0 +1,19 @@
+name: Munich Malt
+generic: munich-malt
+type: grain
+grain_group: base
+raw_material: barley
+country: GB
+color: { min: 22, max: 30, unit: EBC }
+yield_coarse_grind: { min: 79, unit: "%" }
+moisture: { max: 4, unit: "%" }
+protein: { min: 9, max: 10.5, unit: "%" }
+kolbach_index: { min: 40, max: 45, unit: "%" }
+friability: { min: 86, unit: "%" }
+notes: Values from the EBC tab of the product page. Homogeneity > 96 %. The IOB tab gives colour 18–24 EBC (IOB method), extract > 304 L°/kg coarse (dry basis), total nitrogen 1.45–1.65 % and soluble nitrogen ratio 38–42. The ASBC tab gives 9–12 °L.
+sources:
+  - url: https://www.fawcett-maltsters.co.uk/malt/munich-malt/
+    title: Thomas Fawcett Munich Malt - product page
+    publisher: Thomas Fawcett & Sons Ltd
+    retrieved: "2026-11-26"
+verified: true

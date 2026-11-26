@@ -1,0 +1,18 @@
+name: Rye Malt
+generic: rye-malt
+type: grain
+grain_group: base
+raw_material: rye
+country: GB
+color: { min: 5, max: 10, unit: EBC }
+yield_coarse_grind: { min: 75, unit: "%" }
+moisture: { max: 4.5, unit: "%" }
+protein: { max: 10.9, unit: "%" }
+kolbach_index: { min: 41, max: 46, unit: "%" }
+notes: Floor-malted. Values from the EBC tab of the product page. The IOB tab gives colour 4–8 EBC (IOB method), extract > 290 L°/kg coarse (dry basis), total nitrogen < 1.75 % and soluble nitrogen ratio 38–44. The ASBC tab gives 2.3–4.2 °L.
+sources:
+  - url: https://www.fawcett-maltsters.co.uk/malt/rye-malt/
+    title: Thomas Fawcett Rye Malt - product page
+    publisher: Thomas Fawcett & Sons Ltd
+    retrieved: "2026-11-26"
+verified: true

@@ -1,0 +1,17 @@
+name: Roast Barley
+generic: roasted-barley
+type: grain
+grain_group: roasted
+raw_material: barley
+country: GB
+color: { min: 1300, max: 1600, unit: EBC }
+yield_coarse_grind: { min: 68.5, unit: "%" }
+moisture: { max: 4.5, unit: "%" }
+protein: { max: 11.6, unit: "%" }
+notes: Made from unmalted barley. Values from the EBC tab of the product page. The IOB tab gives colour 1100–1400 EBC (IOB method), extract 265 L°/kg coarse (dry basis) and total nitrogen < 1.85 %. The ASBC tab gives 490–600 °L.
+sources:
+  - url: https://www.fawcett-maltsters.co.uk/malt/roast-barley/
+    title: Thomas Fawcett Roast Barley - product page
+    publisher: Thomas Fawcett & Sons Ltd
+    retrieved: "2026-11-26"
+verified: true

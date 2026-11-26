@@ -1,0 +1,20 @@
+name: Torrefied Wheat Malt
+aliases:
+  - Torrefied Wheat
+generic: wheat-torrified
+type: grain
+grain_group: adjunct
+raw_material: wheat
+country: GB
+color: { min: 3, max: 4.5, unit: EBC }
+yield_coarse_grind: { min: 72, unit: "%" }
+moisture: { max: 10, unit: "%" }
+protein: { max: 13.1, unit: "%" }
+enzyme_activity: none
+notes: Made from raw, unmalted wheat. Values from the EBC tab of the product page. The IOB tab gives colour 2.5–3.5 EBC (IOB method), extract > 280 L°/kg coarse (dry basis) and total nitrogen < 2.1 %. The ASBC tab gives 1.5–3 °L.
+sources:
+  - url: https://www.fawcett-maltsters.co.uk/malt/torrefied-wheat-malt/
+    title: Thomas Fawcett Torrefied Wheat Malt - product page
+    publisher: Thomas Fawcett & Sons Ltd
+    retrieved: "2026-11-26"
+verified: true

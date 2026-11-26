@@ -1,0 +1,16 @@
+name: Cara Oat Malt
+type: grain
+grain_group: caramel
+raw_material: oats
+country: GB
+color: { min: 19, max: 38, unit: EBC }
+yield_coarse_grind: { min: 60, unit: "%" }
+moisture: { max: 7.5, unit: "%" }
+protein: { max: 12.5, unit: "%" }
+notes: Values from the EBC tab of the product page. The IOB tab gives colour 15–30 EBC (IOB method), extract > 200 L°/kg coarse (dry basis) and total nitrogen < 2 %. The ASBC tab gives 8–15 °L.
+sources:
+  - url: https://www.fawcett-maltsters.co.uk/malt/cara-oat-malt/
+    title: Thomas Fawcett Cara Oat Malt - product page
+    publisher: Thomas Fawcett & Sons Ltd
+    retrieved: "2026-11-26"
+verified: true

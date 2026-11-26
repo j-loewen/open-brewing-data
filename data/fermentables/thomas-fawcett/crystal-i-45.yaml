@@ -1,0 +1,20 @@
+name: Crystal I (45)
+aliases:
+  - Crystal 1 (45)
+  - Crystal 45
+generic: caramel-crystal-malt-40l
+type: grain
+grain_group: caramel
+raw_material: barley
+country: GB
+color: { min: 40, max: 50, unit: Lovi }
+yield_coarse_grind: { min: 70, unit: "%" }
+moisture: { max: 5, unit: "%" }
+protein: { max: 11.6, unit: "%" }
+notes: The product page gives only ASBC values. Degree of crystallisation > 88 %. This is the ASBC-specified version of Crystal Malt.
+sources:
+  - url: https://www.fawcett-maltsters.co.uk/malt/crystal-i-45/
+    title: Thomas Fawcett Crystal I (45) - product page
+    publisher: Thomas Fawcett & Sons Ltd
+    retrieved: "2026-11-26"
+verified: true

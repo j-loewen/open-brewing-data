@@ -1,0 +1,16 @@
+name: Crystal Malt
+type: grain
+grain_group: caramel
+raw_material: barley
+country: GB
+color: { min: 150, max: 175, unit: EBC }
+yield_coarse_grind: { min: 70, unit: "%" }
+moisture: { max: 5, unit: "%" }
+protein: { max: 11.6, unit: "%" }
+notes: "Values from the EBC tab of the product page. Degree of crystallisation > 88 %. The ASBC-specified versions are separate products: Crystal I (45) and Crystal II (65). The IOB tab gives colour 120–140 EBC (IOB method), extract > 270 L°/kg coarse (dry basis) and total nitrogen < 1.85 %."
+sources:
+  - url: https://www.fawcett-maltsters.co.uk/malt/crystal-malt/
+    title: Thomas Fawcett Crystal Malt - product page
+    publisher: Thomas Fawcett & Sons Ltd
+    retrieved: "2026-11-26"
+verified: true

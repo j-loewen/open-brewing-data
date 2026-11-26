@@ -11,6 +11,11 @@ new entries → minor, corrections → patch, renamed/removed fields or changed 
   extracts and LME SINAMAR in `fermentables/weyermann/`, and Sour Wort in `miscs/weyermann/`.
   Barke Pilsner Malt is missing because its product page links the spec sheet of the regular
   Pilsner Malt.
+- Thomas Fawcett & Sons (`producers/thomas-fawcett`) and their 42 brewing malts from the product
+  pages in `fermentables/thomas-fawcett/`: the 38 malts of the brewing range plus the
+  ASBC-specified Crystal I (45), Crystal II (65), Dark Crystal I (85) and Dark Crystal II (120).
+  Values come from the EBC tab of each page; the IOB and ASBC figures are kept in `notes`.
+  The two distilling-only malts are not included.
 - `enzyme_activity` accepts `very high`.
 - Aliases with Roman numerals for all "… Type N" products (e.g. `CARAFA III`); the rule is in CONTRIBUTING.md.
 

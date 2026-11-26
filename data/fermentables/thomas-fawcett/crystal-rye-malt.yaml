@@ -1,0 +1,16 @@
+name: Crystal Rye Malt
+type: grain
+grain_group: caramel
+raw_material: rye
+country: GB
+color: { min: 125, max: 250, unit: EBC }
+yield_coarse_grind: { min: 70, unit: "%" }
+moisture: { max: 5, unit: "%" }
+protein: { max: 11.6, unit: "%" }
+notes: Values from the EBC tab of the product page. Degree of crystallisation > 84 %. The IOB tab gives colour 100–200 EBC (IOB method), extract > 270 L°/kg coarse (dry basis) and total nitrogen < 1.85 %. The ASBC tab gives 45–95 °L.
+sources:
+  - url: https://www.fawcett-maltsters.co.uk/malt/crystal-rye-malt/
+    title: Thomas Fawcett Crystal Rye Malt - product page
+    publisher: Thomas Fawcett & Sons Ltd
+    retrieved: "2026-11-26"
+verified: true

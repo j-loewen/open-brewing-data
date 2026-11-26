@@ -1,0 +1,20 @@
+name: Dark Crystal II (120)
+aliases:
+  - Dark Crystal 2 (120)
+  - Dark Crystal 120
+generic: caramel-crystal-malt-120l
+type: grain
+grain_group: caramel
+raw_material: barley
+country: GB
+color: { min: 110, max: 130, unit: Lovi }
+yield_coarse_grind: { min: 70, unit: "%" }
+moisture: { max: 4.5, unit: "%" }
+protein: { max: 11.6, unit: "%" }
+notes: The product page gives only ASBC values. Degree of crystallisation > 88 %. This is the ASBC-specified version of Dark Crystal Malt.
+sources:
+  - url: https://www.fawcett-maltsters.co.uk/malt/dark-crystal-ii-120/
+    title: Thomas Fawcett Dark Crystal II (120) - product page
+    publisher: Thomas Fawcett & Sons Ltd
+    retrieved: "2026-11-26"
+verified: true

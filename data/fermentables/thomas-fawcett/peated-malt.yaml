@@ -1,0 +1,19 @@
+name: Peated Malt
+generic: peat-smoked-malt
+type: grain
+grain_group: smoked
+raw_material: barley
+country: GB
+color: { min: 3.8, max: 6.5, unit: EBC }
+yield_coarse_grind: { min: 80, unit: "%" }
+moisture: { max: 5.5, unit: "%" }
+protein: { max: 10.3, unit: "%" }
+kolbach_index: { min: 40, max: 44, unit: "%" }
+friability: { min: 88, unit: "%" }
+notes: Values from the EBC tab of the product page. The IOB tab gives colour 3–5 EBC (IOB method), extract > 311 L°/kg fine and > 308 L°/kg coarse (dry basis), total nitrogen < 1.6 %, soluble nitrogen ratio 40–44 and homogeneity > 97 %. The ASBC tab gives 1.5–3.5 °L; its soluble nitrogen ratio (9.1–9.7) and friability (40–42) contradict the other tabs and are left out.
+sources:
+  - url: https://www.fawcett-maltsters.co.uk/malt/peated-malt/
+    title: Thomas Fawcett Peated Malt - product page
+    publisher: Thomas Fawcett & Sons Ltd
+    retrieved: "2026-11-26"
+verified: true

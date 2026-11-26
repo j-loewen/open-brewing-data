@@ -1,0 +1,16 @@
+name: Crystal Wheat Malt
+type: grain
+grain_group: caramel
+raw_material: wheat
+country: GB
+color: { min: 125, max: 190, unit: EBC }
+yield_coarse_grind: { min: 70, unit: "%" }
+moisture: { max: 5, unit: "%" }
+protein: { max: 12.2, unit: "%" }
+notes: Values from the EBC tab of the product page. Degree of crystallisation > 80 %. The IOB tab gives colour 100–150 EBC (IOB method), extract > 270 L°/kg coarse (dry basis) and total nitrogen < 1.95 %. The ASBC tab gives 45–75 °L.
+sources:
+  - url: https://www.fawcett-maltsters.co.uk/malt/crystal-wheat-malt/
+    title: Thomas Fawcett Crystal Wheat Malt - product page
+    publisher: Thomas Fawcett & Sons Ltd
+    retrieved: "2026-11-26"
+verified: true
