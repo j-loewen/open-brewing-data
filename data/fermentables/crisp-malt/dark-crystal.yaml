@@ -1,0 +1,19 @@
+name: Dark Crystal
+aliases:
+  - Crystal 400
+generic: caramel-crystal-malt-160l
+type: grain
+grain_group: caramel
+raw_material: barley
+country: GB
+color: { min: 418, max: 478, unit: EBC }
+yield_fine_grind: { typical: 71.5, unit: "%" }
+moisture: { max: 3, unit: "%" }
+max_in_batch: { max: 10, unit: "%" }
+notes: Typical analysis; values from the EBC column of the product page. The ASBC column gives 158–181 °L. The IoB column gives colour 380–435 EBC, extract 270 L°/kg.
+sources:
+  - url: https://crispmalt.com/malts/dark-crystal-crystal-400/
+    title: Crisp Malt Dark Crystal - product page
+    publisher: Crisp Malt
+    retrieved: "2026-11-26"
+verified: true

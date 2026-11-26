@@ -1,0 +1,21 @@
+name: Haná Heritage Malt
+aliases:
+  - Hana Heritage Malt
+  - Haná Malt
+type: grain
+grain_group: base
+raw_material: barley
+country: GB
+color: { min: 2.2, max: 4.4, unit: EBC }
+yield_fine_grind: { typical: 76.7, unit: "%" }
+moisture: { typical: 4.5, unit: "%" }
+protein: { min: 9, max: 12, unit: "%" }
+kolbach_index: { min: 34, max: 51, unit: "%" }
+max_in_batch: { max: 100, unit: "%" }
+notes: Heritage malt named after the Haná region in Moravia. Typical analysis; values from the EBC column of the product page. The ASBC column gives 1.3–2.1 °L. The IoB column gives colour 2.0–4.0 EBC, extract 290 L°/kg, total nitrogen 1.40–1.90 %, SNR 30–45. The product page gives moisture as 4.5 % without "max".
+sources:
+  - url: https://crispmalt.com/malts/hana-malt/
+    title: Crisp Malt Haná Heritage Malt - product page
+    publisher: Crisp Malt
+    retrieved: "2026-11-26"
+verified: true

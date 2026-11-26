@@ -1,0 +1,18 @@
+name: Clear Choice Pale Malt
+type: grain
+grain_group: base
+raw_material: barley
+country: GB
+color: { min: 3.3, max: 5.5, unit: EBC }
+yield_fine_grind: { typical: 80.6, unit: "%" }
+moisture: { max: 4.5, unit: "%" }
+protein: { min: 9, max: 12, unit: "%" }
+kolbach_index: { min: 43, max: 54, unit: "%" }
+max_in_batch: { max: 100, unit: "%" }
+notes: Made from a barley variety without proanthocyanidins, to reduce haze. Typical analysis; values from the EBC column of the product page. The ASBC column gives 1.7–2.5 °L. The IoB column gives colour 3.0–5.0 EBC, extract 305 L°/kg, total nitrogen 1.45–1.85 %, SNR 38–48. The product page gives a usage rate of 80–100 %.
+sources:
+  - url: https://crispmalt.com/malts/clear-choice-pale-malt/
+    title: Crisp Malt Clear Choice Pale Malt - product page
+    publisher: Crisp Malt
+    retrieved: "2026-11-26"
+verified: true

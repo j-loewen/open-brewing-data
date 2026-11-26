@@ -1,0 +1,20 @@
+name: Roasted Barley
+aliases:
+  - Roasted Barley Malt
+  - Roast Barley
+generic: roasted-barley
+type: grain
+grain_group: roasted
+raw_material: barley
+country: GB
+color: { min: 1210, max: 1539, unit: EBC }
+yield_fine_grind: { typical: 71.5, unit: "%" }
+moisture: { max: 2, unit: "%" }
+max_in_batch: { max: 5, unit: "%" }
+notes: Made from unmalted barley. Typical analysis; values from the EBC column of the product page. The ASBC column gives 457–581 °L. The IoB column gives colour 1100–1400 EBC, extract 270 L°/kg.
+sources:
+  - url: https://crispmalt.com/malts/roast-barley/
+    title: Crisp Malt Roasted Barley - product page
+    publisher: Crisp Malt
+    retrieved: "2026-11-26"
+verified: true

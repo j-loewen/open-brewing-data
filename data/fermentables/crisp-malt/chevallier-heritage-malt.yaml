@@ -1,0 +1,18 @@
+name: Chevallier Heritage Malt
+type: grain
+grain_group: base
+raw_material: barley
+country: GB
+color: { min: 5.5, max: 11, unit: EBC }
+yield_fine_grind: { typical: 76.7, unit: "%" }
+moisture: { max: 4.5, unit: "%" }
+protein: { min: 10, max: 14, unit: "%" }
+kolbach_index: { min: 34, max: 51, unit: "%" }
+max_in_batch: { max: 100, unit: "%" }
+notes: Made from the heritage barley variety Chevallier. Typical analysis; values from the EBC column of the product page. The ASBC column gives 2.5–4.6 °L. The IoB column gives colour 5.0–10.0 EBC, extract 290 L°/kg, total nitrogen 1.65–2.20 %, SNR 30–45. The product page gives a usage rate of 80–100 %. The product page marks Chevallier as a registered trademark.
+sources:
+  - url: https://crispmalt.com/malts/chevallier-heritage-malt/
+    title: Crisp Malt Chevallier Heritage Malt - product page
+    publisher: Crisp Malt
+    retrieved: "2026-11-26"
+verified: true

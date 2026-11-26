@@ -1,0 +1,18 @@
+name: Light Munich Malt
+generic: munich-malt
+type: grain
+grain_group: base
+raw_material: barley
+country: GB
+color: { min: 17, max: 28, unit: EBC }
+yield_fine_grind: { typical: 79.3, unit: "%" }
+moisture: { max: 6, unit: "%" }
+protein: { min: 9, max: 12, unit: "%" }
+max_in_batch: { max: 100, unit: "%" }
+notes: Typical analysis; values from the EBC column of the product page. The ASBC column gives 6.7–11 °L. The IoB column gives colour 15–25 EBC, extract 300 L°/kg, total nitrogen 1.40–1.85 %.
+sources:
+  - url: https://crispmalt.com/malts/light-munich-malt/
+    title: Crisp Malt Light Munich Malt - product page
+    publisher: Crisp Malt
+    retrieved: "2026-11-26"
+verified: true

@@ -1,0 +1,16 @@
+name: Low Colour Chocolate Malt
+type: grain
+grain_group: roasted
+raw_material: barley
+country: GB
+color: { min: 440, max: 660, unit: EBC }
+yield_fine_grind: { typical: 72, unit: "%" }
+moisture: { max: 2, unit: "%" }
+max_in_batch: { max: 5, unit: "%" }
+notes: Typical analysis; values from the EBC column of the product page. The ASBC column gives 166–249 °L. The IoB column gives colour 400–600 EBC, extract 272 L°/kg.
+sources:
+  - url: https://crispmalt.com/malts/low-colour-chocolate-malt/
+    title: Crisp Malt Low Colour Chocolate Malt - product page
+    publisher: Crisp Malt
+    retrieved: "2026-11-26"
+verified: true

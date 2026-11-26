@@ -1,0 +1,17 @@
+name: Brown Malt
+generic: brown-malt
+type: grain
+grain_group: roasted
+raw_material: barley
+country: GB
+color: { min: 121, max: 148, unit: EBC }
+yield_fine_grind: { typical: 72.8, unit: "%" }
+moisture: { max: 2, unit: "%" }
+max_in_batch: { max: 5, unit: "%" }
+notes: Typical analysis; values from the EBC column of the product page. The ASBC column gives 46–56 °L. The IoB column gives colour 110–135 EBC, extract 275 L°/kg.
+sources:
+  - url: https://crispmalt.com/malts/brown-malt/
+    title: Crisp Malt Brown Malt - product page
+    publisher: Crisp Malt
+    retrieved: "2026-11-26"
+verified: true

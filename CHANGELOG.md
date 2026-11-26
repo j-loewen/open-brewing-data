@@ -62,6 +62,10 @@ new entries → minor, corrections → patch, renamed/removed fields or changed 
 - Malting Company of Ireland (`producers/malting-company-of-ireland`) and its four brewing malts
   (Origin Gold, Irish Ale, Irish Lager and Irish Stout Malt) from the data sheets, checked against
   the product pages. Irish Distilling Malt is not included.
+- Crisp Malt (`producers/crisp-malt`) and 31 brewing malts from the product pages (typical
+  analysis) in `fermentables/crisp-malt/`. Values come from the EBC column; the IoB and ASBC
+  figures are kept in `notes`. Non-malted cereals, distilling malts and Scottish Peated Malt are
+  not included.
 - `enzyme_activity` accepts `very high`.
 - Aliases with Roman numerals for all "… Type N" products (e.g. `CARAFA III`); the rule is in CONTRIBUTING.md.
 

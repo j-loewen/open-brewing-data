@@ -1,0 +1,18 @@
+name: Dextrin Malt
+generic: cara-pils-dextrine
+type: grain
+grain_group: specialty
+raw_material: barley
+country: GB
+color: { min: 2.2, max: 3.9, unit: EBC }
+yield_fine_grind: { typical: 79.3, unit: "%" }
+moisture: { max: 7, unit: "%" }
+protein: { min: 8, max: 13, unit: "%" }
+max_in_batch: { max: 15, unit: "%" }
+notes: Typical analysis; values from the EBC column of the product page. The ASBC column gives 1.3–1.9 °L. The IoB column gives colour 2.0–3.5 EBC, extract 300 L°/kg, total nitrogen 1.30–2.00 %.
+sources:
+  - url: https://crispmalt.com/malts/dextrin-malt/
+    title: Crisp Malt Dextrin Malt - product page
+    publisher: Crisp Malt
+    retrieved: "2026-11-26"
+verified: true

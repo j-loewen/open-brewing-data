@@ -1,0 +1,18 @@
+name: Light Crystal
+aliases:
+  - Crystal 150
+type: grain
+grain_group: caramel
+raw_material: barley
+country: GB
+color: { min: 159, max: 181, unit: EBC }
+yield_fine_grind: { typical: 71.8, unit: "%" }
+moisture: { max: 5, unit: "%" }
+max_in_batch: { max: 10, unit: "%" }
+notes: Typical analysis; values from the EBC column of the product page. The ASBC column gives 61–69 °L. The IoB column gives colour 145–165 EBC, extract 271 L°/kg.
+sources:
+  - url: https://crispmalt.com/malts/light-crystal-crystal-150/
+    title: Crisp Malt Light Crystal - product page
+    publisher: Crisp Malt
+    retrieved: "2026-11-26"
+verified: true

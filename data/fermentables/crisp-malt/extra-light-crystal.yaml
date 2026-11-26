@@ -1,0 +1,19 @@
+name: Extra Light Crystal
+aliases:
+  - Crystal 100
+generic: caramel-crystal-malt-40l
+type: grain
+grain_group: caramel
+raw_material: barley
+country: GB
+color: { min: 99, max: 121, unit: EBC }
+yield_fine_grind: { typical: 71.8, unit: "%" }
+moisture: { max: 5.5, unit: "%" }
+max_in_batch: { max: 10, unit: "%" }
+notes: Typical analysis; values from the EBC column of the product page. The ASBC column gives 38–46 °L. The IoB column gives colour 90–110 EBC, extract 271 L°/kg.
+sources:
+  - url: https://crispmalt.com/malts/extra-light-crystal-crystal-100/
+    title: Crisp Malt Extra Light Crystal - product page
+    publisher: Crisp Malt
+    retrieved: "2026-11-26"
+verified: true

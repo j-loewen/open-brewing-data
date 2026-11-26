@@ -1,0 +1,17 @@
+name: Cara Malt
+generic: caramel-crystal-malt-10l
+type: grain
+grain_group: caramel
+raw_material: barley
+country: GB
+color: { min: 25, max: 35, unit: EBC }
+yield_fine_grind: { typical: 73.3, unit: "%" }
+moisture: { max: 6, unit: "%" }
+max_in_batch: { max: 15, unit: "%" }
+notes: Typical analysis; values from the EBC column of the product page. The ASBC column gives 10–14 °L. The IoB column gives colour 23–32 EBC, extract 277 L°/kg.
+sources:
+  - url: https://crispmalt.com/malts/cara-malt/
+    title: Crisp Malt Cara Malt - product page
+    publisher: Crisp Malt
+    retrieved: "2026-11-26"
+verified: true

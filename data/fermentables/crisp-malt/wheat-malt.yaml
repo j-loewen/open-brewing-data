@@ -1,0 +1,17 @@
+name: Wheat Malt
+type: grain
+grain_group: base
+raw_material: wheat
+country: GB
+color: { min: 2.8, max: 5.5, unit: EBC }
+yield_fine_grind: { typical: 81.9, unit: "%" }
+moisture: { max: 6.5, unit: "%" }
+protein: { typical: 14, unit: "%" }
+max_in_batch: { max: 50, unit: "%" }
+notes: Typical analysis; values from the EBC column of the product page. The ASBC column gives 1.5–2.5 °L. The IoB column gives colour 2.5–5.0 EBC, extract 310 L°/kg, total nitrogen 2.20 %.
+sources:
+  - url: https://crispmalt.com/malts/wheat-malt/
+    title: Crisp Malt Wheat Malt - product page
+    publisher: Crisp Malt
+    retrieved: "2026-11-26"
+verified: true

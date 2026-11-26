@@ -1,0 +1,19 @@
+name: Naked Oat Malt
+generic: oats-malted
+type: grain
+grain_group: specialty
+raw_material: oats
+country: GB
+color: { min: 2.2, max: 7.8, unit: EBC }
+yield_fine_grind: { typical: 65, unit: "%" }
+moisture: { max: 5.5, unit: "%" }
+protein: { typical: 17, unit: "%" }
+kolbach_index: { min: 14, max: 17, unit: "%" }
+max_in_batch: { max: 30, unit: "%" }
+notes: Made from naked oats. Typical analysis; values from the EBC column of the product page. The ASBC column gives 1.3–3.4 °L. The IoB column gives colour 2.0–7.0 EBC, extract 245 L°/kg, total nitrogen 2.70 %, SNR 11–14, beta-glucan 500–1200. Beta-glucan 730–1750 (EBC column, no unit given).
+sources:
+  - url: https://crispmalt.com/malts/naked-oat-malt/
+    title: Crisp Malt Naked Oat Malt - product page
+    publisher: Crisp Malt
+    retrieved: "2026-11-26"
+verified: true

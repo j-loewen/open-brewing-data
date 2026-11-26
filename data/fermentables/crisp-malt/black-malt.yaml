@@ -1,0 +1,17 @@
+name: Black Malt
+generic: black-patent-malt
+type: grain
+grain_group: roasted
+raw_material: barley
+country: GB
+color: { min: 1100, max: 1485, unit: EBC }
+yield_fine_grind: { typical: 71.5, unit: "%" }
+moisture: { max: 2, unit: "%" }
+max_in_batch: { max: 3, unit: "%" }
+notes: Typical analysis; values from the EBC column of the product page. The ASBC column gives 415–561 °L. The IoB column gives colour 1100–1350 EBC, extract 270 L°/kg.
+sources:
+  - url: https://crispmalt.com/malts/black-malt/
+    title: Crisp Malt Black Malt - product page
+    publisher: Crisp Malt
+    retrieved: "2026-11-26"
+verified: true

@@ -1,0 +1,16 @@
+name: Cara Gold Malt
+type: grain
+grain_group: caramel
+raw_material: barley
+country: GB
+color: { min: 13, max: 18, unit: EBC }
+yield_fine_grind: { typical: 74.1, unit: "%" }
+moisture: { max: 6.5, unit: "%" }
+max_in_batch: { max: 15, unit: "%" }
+notes: Typical analysis; values from the EBC column of the product page. The ASBC column gives 5–7 °L. The IoB column gives colour 12–16 EBC, extract 280 L°/kg.
+sources:
+  - url: https://crispmalt.com/malts/cara-gold-malt/
+    title: Crisp Malt Cara Gold Malt - product page
+    publisher: Crisp Malt
+    retrieved: "2026-11-26"
+verified: true

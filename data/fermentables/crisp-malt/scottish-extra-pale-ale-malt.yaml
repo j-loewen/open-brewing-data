@@ -1,0 +1,19 @@
+name: Scottish Extra Pale Ale Malt
+generic: pale-malt-2-row-uk
+type: grain
+grain_group: base
+raw_material: barley
+country: GB
+color: { min: 2.8, max: 4, unit: EBC }
+yield_fine_grind: { typical: 82, unit: "%" }
+moisture: { max: 4.5, unit: "%" }
+protein: { min: 8.8, max: 10.3, unit: "%" }
+kolbach_index: { min: 43, max: 48, unit: "%" }
+max_in_batch: { max: 100, unit: "%" }
+notes: Made from Scottish spring barley. Typical analysis; values from the EBC column of the product page. The ASBC column gives 1.5–2.0 °L. The IoB column gives colour 2.5–3.5 EBC, extract 310 L°/kg, total nitrogen 1.40–1.65 %, SNR 38–43.
+sources:
+  - url: https://crispmalt.com/malts/scottish-extra-pale-ale-malt/
+    title: Crisp Malt Scottish Extra Pale Ale Malt - product page
+    publisher: Crisp Malt
+    retrieved: "2026-11-26"
+verified: true

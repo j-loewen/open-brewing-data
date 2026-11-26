@@ -1,0 +1,19 @@
+name: Finest Maris Otter Ale Malt
+generic: maris-otter-pale-malt
+type: grain
+grain_group: base
+raw_material: barley
+country: GB
+color: { min: 5.5, max: 7.2, unit: EBC }
+yield_fine_grind: { typical: 80.6, unit: "%" }
+moisture: { max: 3.5, unit: "%" }
+protein: { min: 8, max: 10.3, unit: "%" }
+kolbach_index: { min: 43, max: 48, unit: "%" }
+max_in_batch: { max: 100, unit: "%" }
+notes: Made from Maris Otter barley grown in North Norfolk. Typical analysis; values from the EBC column of the product page. The ASBC column gives 2.5–3.1 °L. The IoB column gives colour 5.0–6.5 EBC, extract 305 L°/kg, total nitrogen 1.30–1.65 %, SNR 38–43. The product page marks Maris Otter as a registered trademark.
+sources:
+  - url: https://crispmalt.com/malts/finest-maris-otter-ale-malt/
+    title: Crisp Malt Finest Maris Otter Ale Malt - product page
+    publisher: Crisp Malt
+    retrieved: "2026-11-26"
+verified: true

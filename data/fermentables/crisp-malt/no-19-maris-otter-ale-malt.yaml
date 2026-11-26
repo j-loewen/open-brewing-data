@@ -1,0 +1,19 @@
+name: No 19 Maris Otter Ale Malt
+generic: maris-otter-pale-malt
+type: grain
+grain_group: base
+raw_material: barley
+country: GB
+color: { min: 4.4, max: 7.2, unit: EBC }
+yield_fine_grind: { typical: 80.6, unit: "%" }
+moisture: { max: 4.5, unit: "%" }
+protein: { min: 8, max: 10, unit: "%" }
+kolbach_index: { min: 40, max: 51, unit: "%" }
+max_in_batch: { max: 100, unit: "%" }
+notes: Floor-malted Maris Otter, kilned over three days in a natural-draught kiln. Typical analysis; values from the EBC column of the product page. The ASBC column gives 2.1–3.1 °L. The IoB column gives colour 4.0–6.5 EBC, extract 305 L°/kg, total nitrogen 1.30–1.65 %, SNR 35–45. The product page marks Maris Otter as a registered trademark.
+sources:
+  - url: https://crispmalt.com/malts/no-19-maris-otter-ale-malt/
+    title: Crisp Malt No 19 Maris Otter Ale Malt - product page
+    publisher: Crisp Malt
+    retrieved: "2026-11-26"
+verified: true

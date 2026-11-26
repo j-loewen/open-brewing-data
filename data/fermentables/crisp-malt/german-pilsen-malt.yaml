@@ -1,0 +1,19 @@
+name: German Pilsen Malt
+generic: pilsner-2-row-germany
+type: grain
+grain_group: base
+raw_material: barley
+country: DE
+color: { min: 3.3, max: 4.4, unit: EBC }
+yield_fine_grind: { typical: 79.3, unit: "%" }
+moisture: { max: 4.5, unit: "%" }
+protein: { min: 9, max: 13, unit: "%" }
+kolbach_index: { min: 34, max: 45, unit: "%" }
+max_in_batch: { max: 100, unit: "%" }
+notes: Made from Danish and German spring barley at Crisp's Hamburg maltings. Typical analysis; values from the EBC column of the product page. The ASBC column gives 1.7–2.1 °L. The IoB column gives colour 3.0–4.0 EBC, extract 300 L°/kg, total nitrogen 1.50–2.00 %, SNR 30–40.
+sources:
+  - url: https://crispmalt.com/malts/german-pilsen-malt/
+    title: Crisp Malt German Pilsen Malt - product page
+    publisher: Crisp Malt
+    retrieved: "2026-11-26"
+verified: true

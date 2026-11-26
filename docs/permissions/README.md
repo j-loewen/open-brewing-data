@@ -18,5 +18,6 @@ outcome and the date here.
 | Dingemans | | | | |
 | Malteurop | | | | |
 | Malting Company of Ireland | | | | |
+| Crisp Malt | | | | |
 | Fermentis | | | | |
 | Lallemand | | | | |

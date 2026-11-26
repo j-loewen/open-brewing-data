@@ -1,0 +1,19 @@
+name: Best Ale Malt
+generic: pale-malt-2-row-uk
+type: grain
+grain_group: base
+raw_material: barley
+country: GB
+color: { min: 5.5, max: 7.2, unit: EBC }
+yield_fine_grind: { typical: 80.8, unit: "%" }
+moisture: { max: 3.5, unit: "%" }
+protein: { min: 8, max: 10, unit: "%" }
+kolbach_index: { min: 43, max: 54, unit: "%" }
+max_in_batch: { max: 100, unit: "%" }
+notes: Made from two-row winter barley grown in North Norfolk. Typical analysis; values from the EBC column of the product page. The ASBC column gives 2.5–3.1 °L. The IoB column gives colour 5.0–6.5 EBC, extract 306 L°/kg, total nitrogen 1.30–1.65 %, SNR 38–48.
+sources:
+  - url: https://crispmalt.com/malts/best-ale-malt/
+    title: Crisp Malt Best Ale Malt - product page
+    publisher: Crisp Malt
+    retrieved: "2026-11-26"
+verified: true

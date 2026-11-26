@@ -1,0 +1,16 @@
+name: Rye Malt
+generic: rye-malt
+type: grain
+grain_group: base
+raw_material: rye
+country: GB
+color: { min: 13, max: 35, unit: EBC }
+moisture: { max: 6, unit: "%" }
+max_in_batch: { max: 15, unit: "%" }
+notes: Typical analysis; values from the EBC column of the product page. The ASBC column gives 5.4–14 °L. The IoB column gives colour 12–32 EBC. The product page gives no extract.
+sources:
+  - url: https://crispmalt.com/malts/rye-malt/
+    title: Crisp Malt Rye Malt - product page
+    publisher: Crisp Malt
+    retrieved: "2026-11-26"
+verified: true
