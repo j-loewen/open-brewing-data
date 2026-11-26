@@ -1,0 +1,23 @@
+name: CARAFOAM
+generic: carafoam
+type: grain
+grain_group: caramel
+raw_material: barley
+country: DE
+color: { min: 2.5, max: 6.5, unit: EBC }
+yield_fine_grind: { min: 75, unit: "%" }
+moisture: { max: 8, unit: "%" }
+max_in_batch: { max: 40, unit: "%" }
+enzyme_activity: low
+notes: The sheet also gives 1.4–2.9 °L. CARAFOAM is a registered trademark of Mich. Weyermann GmbH & Co. KG, Bamberg, Germany.
+sources:
+  - url: https://www.weyermann.de/wp-content/uploads/2021/01/Weyermann%C2%AE-CARAFOAM%C2%AE_Specification.pdf
+    title: Weyermann CARAFOAM - Product Specification
+    publisher: Mich. Weyermann GmbH & Co. KG
+    document_version: Crop 2026, valid after 2026-09-03
+    retrieved: "2026-11-26"
+  - url: https://www.weyermann.de/en-us/product/weyermann-carafoam/
+    title: Weyermann CARAFOAM - product page
+    publisher: Mich. Weyermann GmbH & Co. KG
+    retrieved: "2026-11-26"
+verified: true

@@ -1,0 +1,17 @@
+name: LME SINAMAR
+type: extract
+country: DE
+color: { min: 8100, max: 8600, unit: EBC }
+yield_fine_grind: { max: 53, unit: "%" }
+notes: "The yield is the extract content of the liquid extract by weight (GG% / °Brix) as given on the sheet. The sheet also gives 3054.2–3242.7 °L. Specific weight (ME): 1.13–1.28 kg/l. pH: 3.6–4.9. Viscosity: max. 1000 mPa·s. SINAMAR is a registered trademark of Heinz Weyermann GmbH, Bamberg, Germany."
+sources:
+  - url: https://www.weyermann.de/wp-content/uploads/2021/02/Weyermann%C2%AE-LME-SINAMAR%C2%AE_Specification-1.pdf
+    title: Weyermann LME SINAMAR - Product Specification
+    publisher: Mich. Weyermann GmbH & Co. KG
+    document_version: Crop 2026, valid after 2026-10-01
+    retrieved: "2026-11-26"
+  - url: https://www.weyermann.de/en-us/product/lme-sinamar-2/
+    title: Weyermann LME SINAMAR - product page
+    publisher: Mich. Weyermann GmbH & Co. KG
+    retrieved: "2026-11-26"
+verified: true

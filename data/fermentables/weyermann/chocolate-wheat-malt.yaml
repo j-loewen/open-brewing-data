@@ -1,0 +1,23 @@
+name: Chocolate Wheat Malt
+generic: wheat-roasted
+type: grain
+grain_group: roasted
+raw_material: wheat
+country: DE
+color: { min: 900, max: 1200, unit: EBC }
+yield_fine_grind: { min: 65, unit: "%" }
+moisture: { max: 4, unit: "%" }
+max_in_batch: { max: 5, unit: "%" }
+enzyme_activity: none
+notes: The sheet also gives 339.8–452.9 °L.
+sources:
+  - url: https://www.weyermann.de/wp-content/uploads/2021/05/Weyermann%C2%AE-Chocolate-Wheat-Malt_Specification.pdf
+    title: Weyermann Chocolate Wheat Malt - Product Specification
+    publisher: Mich. Weyermann GmbH & Co. KG
+    document_version: Crop 2026, valid after 2026-09-03
+    retrieved: "2026-11-26"
+  - url: https://www.weyermann.de/en-us/product/weyermann-chocolate-wheat-malt-2/
+    title: Weyermann Chocolate Wheat Malt - product page
+    publisher: Mich. Weyermann GmbH & Co. KG
+    retrieved: "2026-11-26"
+verified: true

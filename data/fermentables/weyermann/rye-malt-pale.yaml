@@ -1,0 +1,23 @@
+name: Rye Malt Pale
+generic: rye-malt
+type: grain
+grain_group: base
+raw_material: rye
+country: DE
+color: { min: 4, max: 10, unit: EBC }
+yield_fine_grind: { min: 81, unit: "%" }
+moisture: { max: 6, unit: "%" }
+max_in_batch: { max: 60, unit: "%" }
+enzyme_activity: high
+notes: Weyermann recommends up to 60 % of the grist and notes that more may be needed for some beers. The sheet also gives 2–4.2 °L.
+sources:
+  - url: https://www.weyermann.de/wp-content/uploads/2021/05/Weyermann%C2%AE-Rye-Malt-Pale_Specification.pdf
+    title: Weyermann Rye Malt Pale - Product Specification
+    publisher: Mich. Weyermann GmbH & Co. KG
+    document_version: Crop 2026, valid after 2026-09-03
+    retrieved: "2026-11-26"
+  - url: https://www.weyermann.de/en-us/product/weyermann-rye-malt-pale-4/
+    title: Weyermann Rye Malt Pale - product page
+    publisher: Mich. Weyermann GmbH & Co. KG
+    retrieved: "2026-11-26"
+verified: true

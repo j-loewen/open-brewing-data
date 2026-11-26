@@ -56,6 +56,9 @@ writeJson(path.join(DIST_DIR, "json", "all.json"), { meta, ...records });
 const beerjson = toBeerJson(dataset);
 writeJson(path.join(DIST_DIR, "beerjson", "all.json"), beerjson.all);
 for (const [kind, doc] of Object.entries(beerjson.perKind)) writeJson(path.join(DIST_DIR, "beerjson", `${kind}.json`), doc);
+if (beerjson.skipped.length) {
+  console.warn(`BeerJSON: left out ${beerjson.skipped.length} entries without any yield value: ${beerjson.skipped.join(", ")}`);
+}
 
 // CSV
 for (const kind of KINDS) {

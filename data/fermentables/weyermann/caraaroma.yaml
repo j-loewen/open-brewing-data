@@ -1,0 +1,22 @@
+name: CARAAROMA
+type: grain
+grain_group: caramel
+raw_material: barley
+country: DE
+color: { min: 350, max: 450, unit: EBC }
+yield_fine_grind: { min: 74, unit: "%" }
+moisture: { max: 7, unit: "%" }
+max_in_batch: { max: 15, unit: "%" }
+enzyme_activity: none
+notes: The sheet also gives 132.4–170.1 °L. CARAAROMA is a registered trademark of Mich. Weyermann GmbH & Co. KG, Bamberg, Germany.
+sources:
+  - url: https://www.weyermann.de/wp-content/uploads/2021/01/Weyermann%C2%AE-CARAAROMA%C2%AE_Specification.pdf
+    title: Weyermann CARAAROMA - Product Specification
+    publisher: Mich. Weyermann GmbH & Co. KG
+    document_version: Crop 2026, valid after 2026-09-03
+    retrieved: "2026-11-26"
+  - url: https://www.weyermann.de/en-us/product/weyermann-caraaroma-5/
+    title: Weyermann CARAAROMA - product page
+    publisher: Mich. Weyermann GmbH & Co. KG
+    retrieved: "2026-11-26"
+verified: true

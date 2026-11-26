@@ -1,0 +1,23 @@
+name: Roasted Barley
+generic: roasted-barley
+type: grain
+grain_group: roasted
+raw_material: barley
+country: DE
+color: { min: 1000, max: 1300, unit: EBC }
+yield_fine_grind: { min: 65, unit: "%" }
+moisture: { max: 3.8, unit: "%" }
+max_in_batch: { max: 5, unit: "%" }
+enzyme_activity: none
+notes: Weyermann recommends up to 5 % of the grist and notes that more may be needed for some beers. The sheet also gives 377.5–490.6 °L.
+sources:
+  - url: https://www.weyermann.de/wp-content/uploads/2021/02/Weyermann%C2%AE-Roasted-Barley_Specification.pdf
+    title: Weyermann Roasted Barley - Product Specification
+    publisher: Mich. Weyermann GmbH & Co. KG
+    document_version: Crop 2026, valid after 2026-09-03
+    retrieved: "2026-11-26"
+  - url: https://www.weyermann.de/en-us/product/weyermann-roasted-barley-2/
+    title: Weyermann Roasted Barley - product page
+    publisher: Mich. Weyermann GmbH & Co. KG
+    retrieved: "2026-11-26"
+verified: true

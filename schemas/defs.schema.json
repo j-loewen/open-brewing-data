@@ -62,7 +62,7 @@
       "required": ["name", "sources", "verified"],
       "properties": {
         "name": { "type": "string", "minLength": 1, "description": "Name as the producer or publisher writes it, without ® or ™." },
-        "aliases": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+        "aliases": { "type": "array", "items": { "type": "string" }, "uniqueItems": true, "description": "Spelling variants people search for, e.g. Roman numerals (CARAFA Type III, CARAFA III). Not sourced data." },
         "description": { "type": "string", "description": "Short neutral description in your own words. Never copy marketing text." },
         "notes": { "type": "string", "description": "Notes for maintainers or users, e.g. how a value was derived." },
         "tags": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },

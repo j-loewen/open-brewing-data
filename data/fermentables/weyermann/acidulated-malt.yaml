@@ -1,0 +1,21 @@
+name: Acidulated Malt
+generic: acid-malt
+type: grain
+grain_group: specialty
+raw_material: barley
+country: DE
+color: { min: 1.5, max: 5, unit: EBC }
+moisture: { max: 8, unit: "%" }
+max_in_batch: { max: 10, unit: "%" }
+notes: 'Enzyme activity on the sheet: "increases enzyme activity by optimal mash pH". The sheet also gives 0.9–2.3 °L. pH: 3.35–3.7.'
+sources:
+  - url: https://www.weyermann.de/wp-content/uploads/2021/05/Weyermann%C2%AE-Acidulated-Malt_Specification.pdf
+    title: Weyermann Acidulated Malt - Product Specification
+    publisher: Mich. Weyermann GmbH & Co. KG
+    document_version: Crop 2026, valid after 2026-09-03
+    retrieved: "2026-11-26"
+  - url: https://www.weyermann.de/en-us/product/weyermann-acidulated-malt-4/
+    title: Weyermann Acidulated Malt - product page
+    publisher: Mich. Weyermann GmbH & Co. KG
+    retrieved: "2026-11-26"
+verified: true

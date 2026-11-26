@@ -1,0 +1,22 @@
+name: Special W
+type: grain
+grain_group: caramel
+raw_material: barley
+country: DE
+color: { min: 280, max: 320, unit: EBC }
+yield_fine_grind: { min: 73, unit: "%" }
+moisture: { max: 6.5, unit: "%" }
+max_in_batch: { max: 30, unit: "%" }
+enzyme_activity: none
+notes: The sheet also gives 106–121.1 °L. Special W is a registered trademark of Mich. Weyermann GmbH & Co. KG, Bamberg, Germany.
+sources:
+  - url: https://www.weyermann.de/wp-content/uploads/2021/02/Weyermann%C2%AE-Special-W%C2%AE_Specification.pdf
+    title: Weyermann Special W - Product Specification
+    publisher: Mich. Weyermann GmbH & Co. KG
+    document_version: Crop 2026, valid after 2026-09-03
+    retrieved: "2026-11-26"
+  - url: https://www.weyermann.de/en-us/product/weyermann-special-w-5/
+    title: Weyermann Special W - product page
+    publisher: Mich. Weyermann GmbH & Co. KG
+    retrieved: "2026-11-26"
+verified: true

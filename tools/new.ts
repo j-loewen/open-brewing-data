@@ -37,6 +37,7 @@ year: TODO
 url: TODO
 `,
   fermentables: (name) => `name: ${name}
+# aliases: [Name Type II, Name II]   # spelling variants, e.g. Roman numerals for "Type 2"
 # product_id: TODO
 # generic: munich-malt             # slug in data/fermentables/generic (products only)
 type: grain                        # grain | sugar | extract | dry extract | fruit | juice | honey | other
@@ -51,10 +52,11 @@ color: { min: TODO, max: TODO, unit: EBC }   # EBC | SRM | Lovi - use the unit t
 # kolbach_index: { min: 0, max: 0, unit: "%" }
 # diastatic_power: { min: 0, unit: WK }      # WK | Lintner
 # max_in_batch: { max: 0, unit: "%" }
-# enzyme_activity: none            # none | low | medium | high
+# enzyme_activity: none            # none | low | medium | high | very high
 ${SOURCES}
 `,
   hops: (name) => `name: ${name}
+# aliases: [Name Type II, Name II]   # spelling variants, e.g. Roman numerals for "Type 2"
 # variety: cascade                 # slug in data/hops/varieties (products only)
 # country: US
 # type: aroma                      # aroma | bittering | flavor | aroma/bittering | ...
@@ -69,6 +71,7 @@ alpha_acid: { min: TODO, max: TODO, unit: "%" }
 ${SOURCES}
 `,
   cultures: (name) => `name: ${name}
+# aliases: [Name Type II, Name II]   # spelling variants, e.g. Roman numerals for "Type 2"
 # product_id: TODO
 type: ale                          # ale | lager | wheat | wine | brett | lacto | kveik | ...
 form: dry                          # dry | liquid | slant | culture | dregs
@@ -82,6 +85,7 @@ form: dry                          # dry | liquid | slant | culture | dregs
 ${SOURCES}
 `,
   miscs: (name) => `name: ${name}
+# aliases: [Name Type II, Name II]   # spelling variants, e.g. Roman numerals for "Type 2"
 # product_id: TODO
 type: water agent                  # spice | fining | water agent | herb | flavor | wood | other
 # use_for: TODO

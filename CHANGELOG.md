@@ -5,6 +5,26 @@ new entries → minor, corrections → patch, renamed/removed fields or changed 
 
 ## [Unreleased]
 
+### Added
+
+- 57 Weyermann products from their current spec sheets (crop 2026): 48 malts, 8 liquid malt
+  extracts and LME SINAMAR in `fermentables/weyermann/`, and Sour Wort in `miscs/weyermann/`.
+  Barke Pilsner Malt is missing because its product page links the spec sheet of the regular
+  Pilsner Malt.
+- `enzyme_activity` accepts `very high`.
+- Aliases with Roman numerals for all "… Type N" products (e.g. `CARAFA III`); the rule is in CONTRIBUTING.md.
+
+### Changed
+
+- Weyermann Munich Malt Type 2 and CARAMUNICH Type 3 were regenerated from the same spec sheets.
+  `recommend_mash` was removed from Munich Malt Type 2 because the sheet does not state it.
+- BeerJSON export: fermentables without any yield value are left out (BeerJSON requires one)
+  and listed by the build.
+
+- Cascade (`hops/varieties/cascade`) is now verified against the BarthHaas variety page:
+  alpha and beta acids, total oil and six oil components as ranges. The imported usage type,
+  co-humulone and substitutes were removed because the source does not give them.
+
 ## [0.1.1] - 2026-11-26
 
 No data changes.

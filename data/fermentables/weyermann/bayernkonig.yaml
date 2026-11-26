@@ -1,0 +1,25 @@
+name: Bayernkönig
+type: grain
+grain_group: base
+raw_material: wheat
+country: DE
+color: { min: 4, max: 6, unit: EBC }
+yield_fine_grind: { min: 79, unit: "%" }
+moisture: { max: 5.5, unit: "%" }
+protein: { min: 11.5, max: 13.5, unit: "%" }
+kolbach_index: { min: 35, max: 45, unit: "%" }
+saccharification_time: { max: 20, unit: min }
+viscosity: { max: 2.2, unit: mPa-s }
+max_in_batch: { max: 60, unit: "%" }
+notes: The sheet also gives 2–2.7 °L. Viscosity is measured on an 8.6 % wort.
+sources:
+  - url: https://www.weyermann.de/wp-content/uploads/2026/11/Weyermann%C2%AE-Bayernkoenig%C2%AE_Specification.pdf
+    title: Weyermann Bayernkönig - Product Specification
+    publisher: Mich. Weyermann GmbH & Co. KG
+    document_version: Crop 2026, valid after 2026-09-03
+    retrieved: "2026-11-26"
+  - url: https://www.weyermann.de/en-us/product/weyermann-bayernkoenig_en-us/
+    title: Weyermann Bayernkönig - product page
+    publisher: Mich. Weyermann GmbH & Co. KG
+    retrieved: "2026-11-26"
+verified: true

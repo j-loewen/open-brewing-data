@@ -1,0 +1,26 @@
+name: CARAMUNICH Type 2
+aliases:
+  - CARAMUNICH Type II
+  - CARAMUNICH II
+generic: caramunich-malt
+type: grain
+grain_group: caramel
+raw_material: barley
+country: DE
+color: { min: 110, max: 130, unit: EBC }
+yield_fine_grind: { min: 73, unit: "%" }
+moisture: { max: 8, unit: "%" }
+max_in_batch: { max: 10, unit: "%" }
+enzyme_activity: none
+notes: The sheet also gives 41.9–49.5 °L. CARAMUNICH is a registered trademark of Mich. Weyermann GmbH & Co. KG, Bamberg, Germany.
+sources:
+  - url: https://www.weyermann.de/wp-content/uploads/2021/01/Weyermann%C2%AE-CARAMUNICH%C2%AE-Type-2_Specification.pdf
+    title: Weyermann CARAMUNICH Type 2 - Product Specification
+    publisher: Mich. Weyermann GmbH & Co. KG
+    document_version: Crop 2026, valid after 2026-09-03
+    retrieved: "2026-11-26"
+  - url: https://www.weyermann.de/en-us/product/weyermann-caramunich-type-2-2/
+    title: Weyermann CARAMUNICH Type 2 - product page
+    publisher: Mich. Weyermann GmbH & Co. KG
+    retrieved: "2026-11-26"
+verified: true

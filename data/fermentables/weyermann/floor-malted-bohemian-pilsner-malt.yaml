@@ -1,0 +1,27 @@
+name: Floor-Malted Bohemian Pilsner Malt
+type: grain
+grain_group: base
+raw_material: bohemian malting quality barley
+country: CZ
+color: { min: 2.5, max: 5, unit: EBC }
+yield_fine_grind: { min: 79, unit: "%" }
+moisture: { max: 5.5, unit: "%" }
+protein: { min: 9, max: 12, unit: "%" }
+kolbach_index: { min: 36, max: 44, unit: "%" }
+saccharification_time: { max: 20, unit: min }
+viscosity: { max: 1.62, unit: mPa-s }
+friability: { min: 80, unit: "%" }
+max_in_batch: { max: 100, unit: "%" }
+enzyme_activity: high
+notes: "The sheet also gives 1.4–2.3 °L. Viscosity is measured on an 8.6 % wort. Boiled wort color (EBC): 3.5–6.5 EBC. Boiled wort color (Lovibond): 2.1–2.9 Lovibond."
+sources:
+  - url: https://www.weyermann.de/wp-content/uploads/2021/02/Weyermann%C2%AE-Floor-Malted-Bohemian-Pilsner-Malt_Specification-1.pdf
+    title: Weyermann Floor-Malted Bohemian Pilsner Malt - Product Specification
+    publisher: Mich. Weyermann GmbH & Co. KG
+    document_version: Crop 2026, valid after 2026-09-03
+    retrieved: "2026-11-26"
+  - url: https://www.weyermann.de/en-us/product/weyermann-floor-malted-bohemian-pilsner-malt-2/
+    title: Weyermann Floor-Malted Bohemian Pilsner Malt - product page
+    publisher: Mich. Weyermann GmbH & Co. KG
+    retrieved: "2026-11-26"
+verified: true

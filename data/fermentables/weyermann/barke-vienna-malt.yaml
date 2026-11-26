@@ -1,0 +1,28 @@
+name: Barke Vienna Malt
+generic: vienna-malt
+type: grain
+grain_group: base
+country: DE
+color: { min: 6, max: 9, unit: EBC }
+yield_fine_grind: { min: 79, unit: "%" }
+moisture: { max: 5.5, unit: "%" }
+protein: { min: 9.5, max: 11.5, unit: "%" }
+kolbach_index: { min: 37, max: 44.5, unit: "%" }
+saccharification_time: { max: 20, unit: min }
+viscosity: { max: 1.65, unit: mPa-s }
+friability: { min: 80, unit: "%" }
+glassy: { max: 3.5, unit: "%" }
+max_in_batch: { max: 100, unit: "%" }
+enzyme_activity: high
+notes: The sheet also gives 2.7–3.8 °L. Viscosity is measured on an 8.6 % wort. Barke is a registered trademark of Mich. Weyermann GmbH & Co. KG, Bamberg, Germany.
+sources:
+  - url: https://www.weyermann.de/wp-content/uploads/2021/02/Weyermann%C2%AE-Barke%C2%AE-Vienna-Malt_Specification.pdf
+    title: Weyermann Barke Vienna Malt - Product Specification
+    publisher: Mich. Weyermann GmbH & Co. KG
+    document_version: Crop 2026, valid after 2026-09-03
+    retrieved: "2026-11-26"
+  - url: https://www.weyermann.de/en-us/product/weyermann-barke-vienna-malt-2/
+    title: Weyermann Barke Vienna Malt - product page
+    publisher: Mich. Weyermann GmbH & Co. KG
+    retrieved: "2026-11-26"
+verified: true

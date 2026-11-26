@@ -1,0 +1,29 @@
+name: Diastatic Barley Malt
+type: grain
+grain_group: base
+raw_material: barley
+country: DE
+color: { min: 2.5, max: 4, unit: EBC }
+yield_fine_grind: { min: 78, unit: "%" }
+moisture: { max: 7, unit: "%" }
+protein: { min: 9, max: 12.5, unit: "%" }
+kolbach_index: { min: 38, max: 45, unit: "%" }
+diastatic_power: { min: 300, unit: WK }
+saccharification_time: { max: 15, unit: min }
+viscosity: { max: 1.65, unit: mPa-s }
+friability: { min: 78, unit: "%" }
+glassy: { max: 3, unit: "%" }
+max_in_batch: { max: 100, unit: "%" }
+enzyme_activity: very high
+notes: The sheet also gives 1.4–2 °L. Viscosity is measured on an 8.6 % wort.
+sources:
+  - url: https://www.weyermann.de/wp-content/uploads/2022/12/Weyermann%C2%AE-Diastatic-Barley-Malt_Specification.pdf
+    title: Weyermann Diastatic Barley Malt - Product Specification
+    publisher: Mich. Weyermann GmbH & Co. KG
+    document_version: Crop 2026, valid after 2026-09-03
+    retrieved: "2026-11-26"
+  - url: https://www.weyermann.de/en-us/product/weyermann-diastatic-barley-malt-2/
+    title: Weyermann Diastatic Barley Malt - product page
+    publisher: Mich. Weyermann GmbH & Co. KG
+    retrieved: "2026-11-26"
+verified: true

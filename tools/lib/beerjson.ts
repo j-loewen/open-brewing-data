@@ -43,7 +43,12 @@ export function toBeerJson(dataset: Dataset) {
   const varietyNames = new Map(dataset.byKind.hops.filter((h) => h.group === "varieties").map((h) => [h.slug, String(h.data.name)]));
   const producer = (rec: OutputRecord) => (typeof rec.producer === "string" ? producerNames.get(rec.producer) : undefined);
 
-  const fermentables = outputRecords(dataset, "fermentables").map((f) =>
+  // BeerJSON requires at least one yield value; entries without any are left out of the export.
+  const hasYield = (f: OutputRecord) =>
+    [f.yield_fine_grind, f.yield_coarse_grind, f.fine_coarse_difference, f.potential].some(isRange);
+  const allFermentables = outputRecords(dataset, "fermentables");
+  const skipped = allFermentables.filter((f) => !hasYield(f)).map((f) => String(f.id));
+  const fermentables = allFermentables.filter(hasYield).map((f) =>
     clean({
       name: f.name,
       type: f.type,
@@ -163,6 +168,8 @@ export function toBeerJson(dataset: Dataset) {
   const collections = { fermentables, hop_varieties, cultures, miscellaneous_ingredients, profiles, styles };
   const wrap = <T extends Json>(content: T) => ({ beerjson: { version: BEERJSON_VERSION, ...content } });
   return {
+    /** Ids of entries that could not be expressed in BeerJSON. */
+    skipped,
     all: wrap(collections),
     perKind: {
       fermentables: wrap({ fermentables }),

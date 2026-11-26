@@ -1,0 +1,28 @@
+name: Floor-Malted Bohemian Dark Malt
+type: grain
+grain_group: base
+raw_material: bohemian malting quality barley
+country: CZ
+color: { min: 12, max: 20, unit: EBC }
+yield_fine_grind: { min: 78, unit: "%" }
+moisture: { max: 4.5, unit: "%" }
+protein: { min: 9, max: 12, unit: "%" }
+kolbach_index: { min: 36.5, max: 45.5, unit: "%" }
+saccharification_time: { max: 20, unit: min }
+viscosity: { max: 1.69, unit: mPa-s }
+friability: { min: 75, unit: "%" }
+glassy: { max: 3.5, unit: "%" }
+max_in_batch: { max: 100, unit: "%" }
+enzyme_activity: medium
+notes: The sheet also gives 5–8 °L. Viscosity is measured on an 8.6 % wort.
+sources:
+  - url: https://www.weyermann.de/wp-content/uploads/2021/02/Weyermann%C2%AE-Floor-Malted-Bohemian-Dark-Malt_Specification-1.pdf
+    title: Weyermann Floor-Malted Bohemian Dark Malt - Product Specification
+    publisher: Mich. Weyermann GmbH & Co. KG
+    document_version: Crop 2026, valid after 2026-09-03
+    retrieved: "2026-11-26"
+  - url: https://www.weyermann.de/en-us/product/weyermann-floor-malted-bohemian-dark-malt-2-2/
+    title: Weyermann Floor-Malted Bohemian Dark Malt - product page
+    publisher: Mich. Weyermann GmbH & Co. KG
+    retrieved: "2026-11-26"
+verified: true

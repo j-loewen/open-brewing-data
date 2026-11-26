@@ -1,0 +1,28 @@
+name: Barke Munich Malt
+generic: munich-malt
+type: grain
+grain_group: base
+country: DE
+color: { min: 17, max: 22, unit: EBC }
+yield_fine_grind: { min: 78, unit: "%" }
+moisture: { max: 4, unit: "%" }
+protein: { min: 9.5, max: 11.5, unit: "%" }
+kolbach_index: { min: 38, max: 45, unit: "%" }
+saccharification_time: { max: 20, unit: min }
+viscosity: { max: 1.69, unit: mPa-s }
+friability: { min: 75, unit: "%" }
+glassy: { max: 3.5, unit: "%" }
+max_in_batch: { max: 100, unit: "%" }
+enzyme_activity: medium
+notes: The sheet also gives 6.9–8.7 °L. Viscosity is measured on an 8.6 % wort. Barke is a registered trademark of Mich. Weyermann GmbH & Co. KG, Bamberg, Germany.
+sources:
+  - url: https://www.weyermann.de/wp-content/uploads/2021/02/Weyermann%C2%AE-Barke%C2%AE-Munich-Malt_Specification.pdf
+    title: Weyermann Barke Munich Malt - Product Specification
+    publisher: Mich. Weyermann GmbH & Co. KG
+    document_version: Crop 2026, valid after 2026-09-03
+    retrieved: "2026-11-26"
+  - url: https://www.weyermann.de/en-us/product/weyermann-barke-munich-malt-2/
+    title: Weyermann Barke Munich Malt - product page
+    publisher: Mich. Weyermann GmbH & Co. KG
+    retrieved: "2026-11-26"
+verified: true

@@ -1,0 +1,27 @@
+name: Isaria 1924
+type: grain
+grain_group: base
+raw_material: barley
+country: DE
+color: { min: 7, max: 9, unit: EBC }
+yield_fine_grind: { min: 78, unit: "%" }
+moisture: { max: 5, unit: "%" }
+protein: { min: 11, max: 13, unit: "%" }
+kolbach_index: { min: 31, max: 43, unit: "%" }
+saccharification_time: { max: 15, unit: min }
+viscosity: { max: 1.58, unit: mPa-s }
+friability: { min: 75, unit: "%" }
+glassy: { max: 5, unit: "%" }
+enzyme_activity: medium
+notes: The sheet also gives 3.1–3.8 °L. Viscosity is measured on an 8.6 % wort. Isaria 1924 is a registered trademark of Mich. Weyermann GmbH & Co. KG, Bamberg, Germany.
+sources:
+  - url: https://www.weyermann.de/wp-content/uploads/2021/04/Weyermann%C2%AE-Isaria-1924%C2%AE_Specification.pdf
+    title: Weyermann Isaria 1924 - Product Specification
+    publisher: Mich. Weyermann GmbH & Co. KG
+    document_version: Crop 2026, valid after 2026-09-03
+    retrieved: "2026-11-26"
+  - url: https://www.weyermann.de/en-us/product/weyermann-isaria-1924-3/
+    title: Weyermann Isaria 1924 - product page
+    publisher: Mich. Weyermann GmbH & Co. KG
+    retrieved: "2026-11-26"
+verified: true

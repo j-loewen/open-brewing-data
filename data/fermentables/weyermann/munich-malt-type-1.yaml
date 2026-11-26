@@ -1,0 +1,32 @@
+name: Munich Malt Type 1
+aliases:
+  - Munich Malt Type I
+  - Munich Malt I
+generic: munich-malt
+type: grain
+grain_group: base
+raw_material: barley
+country: DE
+color: { min: 12, max: 18, unit: EBC }
+yield_fine_grind: { min: 78, unit: "%" }
+moisture: { max: 4.5, unit: "%" }
+protein: { min: 9, max: 12.5, unit: "%" }
+kolbach_index: { min: 37, max: 46, unit: "%" }
+saccharification_time: { max: 20, unit: min }
+viscosity: { max: 1.69, unit: mPa-s }
+friability: { min: 75, unit: "%" }
+glassy: { max: 3.5, unit: "%" }
+max_in_batch: { max: 100, unit: "%" }
+enzyme_activity: medium
+notes: The sheet also gives 5–7.2 °L. Viscosity is measured on an 8.6 % wort.
+sources:
+  - url: https://www.weyermann.de/wp-content/uploads/2021/01/Weyermann%C2%AE-Munich-Malt-Type-1_Specification.pdf
+    title: Weyermann Munich Malt Type 1 - Product Specification
+    publisher: Mich. Weyermann GmbH & Co. KG
+    document_version: Crop 2026, valid after 2026-09-03
+    retrieved: "2026-11-26"
+  - url: https://www.weyermann.de/en-us/product/weyermann-munich-malt-type-1-2/
+    title: Weyermann Munich Malt Type 1 - product page
+    publisher: Mich. Weyermann GmbH & Co. KG
+    retrieved: "2026-11-26"
+verified: true

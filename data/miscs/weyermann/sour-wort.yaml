@@ -1,0 +1,15 @@
+name: Sour Wort
+type: other
+use_for: Biological acidification of mash and wort
+notes: "Total acidity: 3–4 g/100g. pH value: 2.9–3.2. Density: 1.271–1.317 g/cm³. Refraction: 58–65 °Bx."
+sources:
+  - url: https://www.weyermann.de/wp-content/uploads/2021/01/Weyermann%C2%AE-Sour-Wort_Specification-.pdf
+    title: Weyermann Sour Wort - Product Specification
+    publisher: Mich. Weyermann GmbH & Co. KG
+    document_version: Valid from 2026-September-03
+    retrieved: "2026-11-26"
+  - url: https://www.weyermann.de/en-us/product/weyermann-sour-wort-2/
+    title: Weyermann Sour Wort - product page
+    publisher: Mich. Weyermann GmbH & Co. KG
+    retrieved: "2026-11-26"
+verified: true

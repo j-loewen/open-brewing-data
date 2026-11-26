@@ -1,0 +1,25 @@
+name: CARAFA Special Type 1
+aliases:
+  - CARAFA Special Type I
+  - CARAFA Special I
+type: grain
+grain_group: roasted
+raw_material: barley
+country: DE
+color: { min: 800, max: 1000, unit: EBC }
+yield_fine_grind: { min: 65, unit: "%" }
+moisture: { max: 3.8, unit: "%" }
+max_in_batch: { max: 5, unit: "%" }
+enzyme_activity: none
+notes: The sheet also gives 302.1–377.5 °L. CARAFA is a registered trademark of Mich. Weyermann GmbH & Co. KG, Bamberg, Germany.
+sources:
+  - url: https://www.weyermann.de/wp-content/uploads/2021/02/Weyermann%C2%AE-CARAFA%C2%AE-Special-Type-1_Specification.pdf
+    title: Weyermann CARAFA Special Type 1 - Product Specification
+    publisher: Mich. Weyermann GmbH & Co. KG
+    document_version: Crop 2026, valid after 2026-09-03
+    retrieved: "2026-11-26"
+  - url: https://www.weyermann.de/en-us/product/weyermann-carafa-special-type-1-2/
+    title: Weyermann CARAFA Special Type 1 - product page
+    publisher: Mich. Weyermann GmbH & Co. KG
+    retrieved: "2026-11-26"
+verified: true

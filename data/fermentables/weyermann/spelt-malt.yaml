@@ -1,0 +1,22 @@
+name: Spelt Malt
+type: grain
+grain_group: base
+raw_material: spelt
+country: DE
+color: { min: 3, max: 7, unit: EBC }
+yield_fine_grind: { min: 79.5, unit: "%" }
+moisture: { max: 6, unit: "%" }
+max_in_batch: { max: 60, unit: "%" }
+enzyme_activity: high
+notes: The sheet also gives 1.6–3.1 °L.
+sources:
+  - url: https://www.weyermann.de/wp-content/uploads/2021/05/Weyermann%C2%AE-Spelt-Malt_Specification.pdf
+    title: Weyermann Spelt Malt - Product Specification
+    publisher: Mich. Weyermann GmbH & Co. KG
+    document_version: Crop 2026, valid after 2026-09-03
+    retrieved: "2026-11-26"
+  - url: https://www.weyermann.de/en-us/product/weyermann-spelt-malt-2/
+    title: Weyermann Spelt Malt - product page
+    publisher: Mich. Weyermann GmbH & Co. KG
+    retrieved: "2026-11-26"
+verified: true

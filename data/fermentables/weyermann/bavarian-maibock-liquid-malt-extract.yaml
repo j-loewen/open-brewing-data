@@ -1,0 +1,17 @@
+name: Bavarian Maibock Liquid Malt Extract
+type: extract
+country: DE
+color: { min: 20, max: 50, unit: EBC }
+yield_fine_grind: { min: 72, max: 79, unit: "%" }
+notes: "The yield is the extract content of the liquid extract by weight (GG% / °Brix) as given on the sheet. The sheet also gives 8–19.3 °L. Color is the wort color at 13 °P. Specific weight (ME): 1.35–1.42 kg/l."
+sources:
+  - url: https://www.weyermann.de/wp-content/uploads/2021/02/Weyermann%C2%AE-Bavarian-Maibock-Liquid-Malt-Extract_Specification-1.pdf
+    title: Weyermann Bavarian Maibock Liquid Malt Extract - Product Specification
+    publisher: Mich. Weyermann GmbH & Co. KG
+    document_version: Crop 2026, valid after 2026-09-03
+    retrieved: "2026-11-26"
+  - url: https://www.weyermann.de/en-us/product/weyermann-bavarian-maibock-3/
+    title: Weyermann Bavarian Maibock Liquid Malt Extract - product page
+    publisher: Mich. Weyermann GmbH & Co. KG
+    retrieved: "2026-11-26"
+verified: true

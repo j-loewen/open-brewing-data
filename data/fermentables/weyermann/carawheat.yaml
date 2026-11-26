@@ -1,0 +1,22 @@
+name: CARAWHEAT
+type: grain
+grain_group: caramel
+raw_material: wheat
+country: DE
+color: { min: 110, max: 140, unit: EBC }
+yield_fine_grind: { min: 68, unit: "%" }
+moisture: { max: 6.5, unit: "%" }
+max_in_batch: { max: 15, unit: "%" }
+enzyme_activity: none
+notes: The sheet also gives 41.9–53.2 °L. CARAWHEAT is a registered trademark of Mich. Weyermann GmbH & Co. KG, Bamberg, Germany.
+sources:
+  - url: https://www.weyermann.de/wp-content/uploads/2021/01/Weyermann%C2%AE-CARAWHEAT%C2%AE_Specification.pdf
+    title: Weyermann CARAWHEAT - Product Specification
+    publisher: Mich. Weyermann GmbH & Co. KG
+    document_version: Crop 2026, valid after 2026-09-03
+    retrieved: "2026-11-26"
+  - url: https://www.weyermann.de/en-us/product/weyermann-carawheat-9/
+    title: Weyermann CARAWHEAT - product page
+    publisher: Mich. Weyermann GmbH & Co. KG
+    retrieved: "2026-11-26"
+verified: true

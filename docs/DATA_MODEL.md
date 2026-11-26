@@ -62,7 +62,7 @@ Values are stored in the unit the source uses. Allowed units:
 | `name` | yes | As the producer writes it, without ®/™ |
 | `sources` | yes | List of `{ url, title, retrieved, document_version?, publisher?, note? }` |
 | `verified` | yes | `true` only if every value was checked against `sources` |
-| `aliases` | | Other names |
+| `aliases` | | Spelling variants people search for. Products named "… Type N" always get "… Type ⟨Roman⟩" and "… ⟨Roman⟩" (e.g. `CARAFA Type III`, `CARAFA III`) |
 | `description` | | Own words, 1–2 sentences |
 | `notes` | | How values were derived, caveats |
 | `tags` | | Free-form keywords |
@@ -75,7 +75,7 @@ Values are stored in the unit the source uses. Allowed units:
 `color` (required), `yield_fine_grind`, `yield_coarse_grind`, `fine_coarse_difference`, `potential`,
 `moisture`, `protein`, `soluble_protein`, `kolbach_index`, `diastatic_power`, `friability`, `glassy`,
 `viscosity`, `saccharification_time`, `wort_ph`, `max_in_batch`, `recommend_mash`,
-`enzyme_activity` (none, low, medium, high).
+`enzyme_activity` (none, low, medium, high, very high).
 
 ## Hops
 
@@ -135,3 +135,11 @@ keyed by `entity_id`.
 BeerJSON stores single values for most fields. The export uses `typical`, or the midpoint of
 `min` and `max`, or the only limit given. `max_in_batch` and `alcohol_tolerance` use the upper
 limit. Ranges are kept where BeerJSON has a range type (styles, culture temperature and attenuation).
+
+BeerJSON requires a yield on every fermentable. Fermentables without any yield value
+(e.g. a malt whose spec sheet gives no extract) are left out of the BeerJSON files; the build
+lists them. They are still in all other formats.
+
+For liquid malt extracts, `yield_fine_grind` holds the extract content of the product by
+weight (e.g. "GG% / °Brix" on Weyermann sheets), which is what BeerXML and BeerJSON call the
+yield of an extract.

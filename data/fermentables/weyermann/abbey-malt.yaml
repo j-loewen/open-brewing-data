@@ -1,0 +1,22 @@
+name: Abbey Malt
+type: grain
+grain_group: specialty
+raw_material: barley
+country: DE
+color: { min: 40, max: 50, unit: EBC }
+yield_fine_grind: { min: 75, unit: "%" }
+moisture: { max: 4.5, unit: "%" }
+max_in_batch: { max: 50, unit: "%" }
+enzyme_activity: low
+notes: The sheet also gives 15.5–19.3 °L. Abbey Malt is a registered trademark of Mich. Weyermann GmbH & Co. KG, Bamberg, Germany.
+sources:
+  - url: https://www.weyermann.de/wp-content/uploads/2021/02/Weyermann%C2%AE-Abbey-Malt%C2%AE_Specification.pdf
+    title: Weyermann Abbey Malt - Product Specification
+    publisher: Mich. Weyermann GmbH & Co. KG
+    document_version: Crop 2026, valid after 2026-09-03
+    retrieved: "2026-11-26"
+  - url: https://www.weyermann.de/en-us/product/weyermann-abbey-malt-4/
+    title: Weyermann Abbey Malt - product page
+    publisher: Mich. Weyermann GmbH & Co. KG
+    retrieved: "2026-11-26"
+verified: true

@@ -51,7 +51,8 @@ describe("BeerJSON export", () => {
       const ok = validate(doc);
       expect(ok ? [] : validate.errors?.slice(0, 5)).toEqual([]);
     }
-    expect(all.beerjson.fermentables.length).toBe(dataset.byKind.fermentables.length);
+    const { skipped } = toBeerJson(dataset);
+    expect(all.beerjson.fermentables.length + skipped.length).toBe(dataset.byKind.fermentables.length);
   });
 });
 

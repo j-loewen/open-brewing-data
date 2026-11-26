@@ -47,6 +47,8 @@ Read [docs/SOURCING.md](docs/SOURCING.md) before adding data. In short:
 - **Never rename or delete a published file.** Its id is used by other software. If a product
   is discontinued or renamed, set `discontinued: true` and `replaced_by: <new id>`.
 - Products link to their generic entry (`generic: caramunich-malt`, hops: `variety: cascade`).
+- Add `aliases` for spelling variants people search for. Every product named "… Type N" gets the
+  Roman-numeral forms, e.g. CARAMUNICH Type 2 → `[CARAMUNICH Type II, CARAMUNICH II]`.
 
 ## Development
 

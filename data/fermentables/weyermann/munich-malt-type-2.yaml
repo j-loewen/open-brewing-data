@@ -1,5 +1,7 @@
 name: Munich Malt Type 2
-aliases: [Munich Malt Type II]
+aliases:
+  - Munich Malt Type II
+  - Munich Malt II
 generic: munich-malt
 type: grain
 grain_group: base
@@ -16,13 +18,16 @@ viscosity: { max: 1.69, unit: mPa-s }
 friability: { min: 75, unit: "%" }
 glassy: { max: 3.5, unit: "%" }
 max_in_batch: { max: 100, unit: "%" }
-recommend_mash: true
 enzyme_activity: medium
-notes: Spec sheet values per crop year. The yield is the sheet's "Extract (dry substance)". Viscosity is measured on an 8.6 % wort. The sheet also gives 8-9.9 °L.
+notes: The sheet also gives 8–9.9 °L. Viscosity is measured on an 8.6 % wort.
 sources:
   - url: https://www.weyermann.de/wp-content/uploads/2021/01/Weyermann%C2%AE-Munich-Malt-Type-2_Specification.pdf
     title: Weyermann Munich Malt Type 2 - Product Specification
     publisher: Mich. Weyermann GmbH & Co. KG
     document_version: Crop 2026, valid after 2026-09-03
+    retrieved: "2026-11-26"
+  - url: https://www.weyermann.de/en-us/product/weyermann-munich-malt-type-2-2/
+    title: Weyermann Munich Malt Type 2 - product page
+    publisher: Mich. Weyermann GmbH & Co. KG
     retrieved: "2026-11-26"
 verified: true

@@ -1,0 +1,29 @@
+name: Pilsner Malt
+generic: pilsner-2-row-germany
+type: grain
+grain_group: base
+raw_material: barley
+country: DE
+color: { min: 2.5, max: 4.5, unit: EBC }
+yield_fine_grind: { min: 80.5, unit: "%" }
+moisture: { max: 5, unit: "%" }
+protein: { min: 9, max: 12, unit: "%" }
+kolbach_index: { min: 36, max: 42.5, unit: "%" }
+saccharification_time: { max: 15, unit: min }
+viscosity: { max: 1.58, unit: mPa-s }
+friability: { min: 84, unit: "%" }
+glassy: { max: 2.5, unit: "%" }
+max_in_batch: { max: 100, unit: "%" }
+enzyme_activity: high
+notes: "The sheet also gives 1.4–2.1 °L. Viscosity is measured on an 8.6 % wort. Boiled wort color (EBC): 4–5.5 EBC. Boiled wort color (Lovibond): 2–2.5 Lovibond."
+sources:
+  - url: https://www.weyermann.de/wp-content/uploads/2019/11/Weyermann%C2%AE-Pilsner-Malt_Specification.pdf
+    title: Weyermann Pilsner Malt - Product Specification
+    publisher: Mich. Weyermann GmbH & Co. KG
+    document_version: Crop 2026, valid after 2026-09-03
+    retrieved: "2026-11-26"
+  - url: https://www.weyermann.de/en-us/product/weyermann-pilsner-malt-2/
+    title: Weyermann Pilsner Malt - product page
+    publisher: Mich. Weyermann GmbH & Co. KG
+    retrieved: "2026-11-26"
+verified: true

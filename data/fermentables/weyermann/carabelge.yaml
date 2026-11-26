@@ -1,0 +1,22 @@
+name: CARABELGE
+type: grain
+grain_group: caramel
+raw_material: barley
+country: DE
+color: { min: 30, max: 35, unit: EBC }
+yield_fine_grind: { min: 74, unit: "%" }
+moisture: { max: 9, unit: "%" }
+max_in_batch: { max: 30, unit: "%" }
+enzyme_activity: none
+notes: The sheet also gives 11.8–13.6 °L. CARABELGE is a registered trademark of Mich. Weyermann GmbH & Co. KG, Bamberg, Germany.
+sources:
+  - url: https://www.weyermann.de/wp-content/uploads/2021/01/Weyermann%C2%AE-CARABELGE%C2%AE_Specification.pdf
+    title: Weyermann CARABELGE - Product Specification
+    publisher: Mich. Weyermann GmbH & Co. KG
+    document_version: Crop 2026, valid after 2026-09-03
+    retrieved: "2026-11-26"
+  - url: https://www.weyermann.de/en-us/product/weyermann-carabelge-4/
+    title: Weyermann CARABELGE - product page
+    publisher: Mich. Weyermann GmbH & Co. KG
+    retrieved: "2026-11-26"
+verified: true

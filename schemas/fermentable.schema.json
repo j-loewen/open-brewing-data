@@ -31,6 +31,6 @@
     "wort_ph": { "$ref": "defs.schema.json#/$defs/acidity" },
     "max_in_batch": { "$ref": "defs.schema.json#/$defs/percent", "description": "Recommended maximum share of the grist." },
     "recommend_mash": { "type": "boolean" },
-    "enzyme_activity": { "enum": ["none", "low", "medium", "high"] }
+    "enzyme_activity": { "enum": ["none", "low", "medium", "high", "very high"] }
   }
 }

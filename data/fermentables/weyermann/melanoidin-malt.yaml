@@ -1,0 +1,23 @@
+name: Melanoidin Malt
+generic: melanoiden-malt
+type: grain
+grain_group: specialty
+raw_material: barley
+country: DE
+color: { min: 60, max: 80, unit: EBC }
+yield_fine_grind: { min: 75, unit: "%" }
+moisture: { max: 4.5, unit: "%" }
+max_in_batch: { max: 20, unit: "%" }
+enzyme_activity: low
+notes: The sheet also gives 23.1–30.6 °L.
+sources:
+  - url: https://www.weyermann.de/wp-content/uploads/2021/05/Weyermann%C2%AE-Melanoidin-Malt_Specification.pdf
+    title: Weyermann Melanoidin Malt - Product Specification
+    publisher: Mich. Weyermann GmbH & Co. KG
+    document_version: Crop 2026, valid after 2026-09-03
+    retrieved: "2026-11-26"
+  - url: https://www.weyermann.de/en-us/product/weyermann-melanoidin-malt-6/
+    title: Weyermann Melanoidin Malt - product page
+    publisher: Mich. Weyermann GmbH & Co. KG
+    retrieved: "2026-11-26"
+verified: true

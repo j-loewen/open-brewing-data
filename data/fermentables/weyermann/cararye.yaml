@@ -1,0 +1,22 @@
+name: CARARYE
+type: grain
+grain_group: caramel
+raw_material: rye
+country: DE
+color: { min: 150, max: 200, unit: EBC }
+yield_fine_grind: { min: 74, unit: "%" }
+moisture: { max: 6.5, unit: "%" }
+max_in_batch: { max: 15, unit: "%" }
+enzyme_activity: none
+notes: Weyermann recommends up to 15 % of the grist and notes that more may be needed for some beers. The sheet also gives 57–75.9 °L. CARARYE is a registered trademark of Mich. Weyermann GmbH & Co. KG, Bamberg, Germany.
+sources:
+  - url: https://www.weyermann.de/wp-content/uploads/2021/01/Weyermann%C2%AE-CARARYE%C2%AE_Specification.pdf
+    title: Weyermann CARARYE - Product Specification
+    publisher: Mich. Weyermann GmbH & Co. KG
+    document_version: Crop 2026, valid after 2026-09-03
+    retrieved: "2026-11-26"
+  - url: https://www.weyermann.de/en-us/product/weyermann-cararye-7/
+    title: Weyermann CARARYE - product page
+    publisher: Mich. Weyermann GmbH & Co. KG
+    retrieved: "2026-11-26"
+verified: true
