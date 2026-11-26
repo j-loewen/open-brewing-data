@@ -1,0 +1,16 @@
+name: Munich
+generic: munich-malt
+type: grain
+grain_group: base
+raw_material: barley
+color: { min: 18, max: 26, unit: EBC }
+moisture: { max: 4.5, unit: "%" }
+protein: { max: 12, unit: "%" }
+max_in_batch: { max: 50, unit: "%" }
+notes: Made in the USA, Germany, Spain, China, Australia, Canada and Poland. Two-row spring, two-row winter or six-row winter barley. The product page gives a usage rate of up to 30–50 %.
+sources:
+  - url: https://www.malteurop.com/en/our-products/munich
+    title: Malteurop Munich - product page
+    publisher: MALTEUROP SA
+    retrieved: "2026-11-26"
+verified: true

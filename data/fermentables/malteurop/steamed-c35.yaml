@@ -1,0 +1,18 @@
+name: Steamed C3.5
+type: grain
+grain_group: caramel
+raw_material: barley
+country: US
+color: { min: 3.2, max: 4.8, unit: SRM }
+moisture: { max: 5.5, unit: "%" }
+protein: { min: 12, max: 13, unit: "%" }
+kolbach_index: { min: 35, max: 45, unit: "%" }
+max_in_batch: { max: 25, unit: "%" }
+enzyme_activity: none
+notes: Made in the USA from AMBA-approved barley. Non-enzymatic. The product page also gives 2.9–4.1 °L.
+sources:
+  - url: https://www.malteurop.com/en/our-products/steamed-c35
+    title: Malteurop Steamed C3.5 - product page
+    publisher: MALTEUROP SA
+    retrieved: "2026-11-26"
+verified: true

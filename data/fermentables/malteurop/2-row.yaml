@@ -1,0 +1,20 @@
+name: 2 Row
+aliases:
+  - 2-Row Malt
+generic: pale-malt-2-row-usa
+type: grain
+grain_group: base
+raw_material: barley
+country: US
+color: { min: 2, max: 2.4, unit: SRM }
+moisture: { max: 4.5, unit: "%" }
+protein: { min: 11.2, max: 12.2, unit: "%" }
+kolbach_index: { min: 41, max: 46, unit: "%" }
+max_in_batch: { max: 100, unit: "%" }
+notes: Made in the USA from AMBA-approved barley. The product page also gives 2.0–2.3 °L, diastatic power 150–175 with the unit EBC, viscosity max. 1.48 and beta-glucan max. 140 (no units).
+sources:
+  - url: https://www.malteurop.com/en/our-products/2-row
+    title: Malteurop 2 Row - product page
+    publisher: MALTEUROP SA
+    retrieved: "2026-11-26"
+verified: true

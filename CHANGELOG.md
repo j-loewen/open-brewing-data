@@ -55,6 +55,10 @@ new entries → minor, corrections → patch, renamed/removed fields or changed 
   2025) with °L and grain-bill share from the product pages. Pilsen MD, Cara MD Pilsen and
   Cara 50 MD use the product page only (their specification links point to other documents).
   Names leave out the "MD" mark ("Cara 120"); the full name ("Cara 120 MD") is an alias.
+- Malteurop (`producers/malteurop`, MALTEUROP SA) and 12 brewing malts from the product pages in
+  `fermentables/malteurop/`. The pages give no extract, so these entries are left out of BeerJSON.
+  Lager, Craft, Black malt and Crystal are not included (no usable colour specification), nor are
+  the distilling malts, Tea and TCM Processing Malt.
 - `enzyme_activity` accepts `very high`.
 - Aliases with Roman numerals for all "… Type N" products (e.g. `CARAFA III`); the rule is in CONTRIBUTING.md.
 

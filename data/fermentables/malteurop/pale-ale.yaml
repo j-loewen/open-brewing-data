@@ -1,0 +1,16 @@
+name: Pale Ale
+type: grain
+grain_group: base
+raw_material: barley
+color: { min: 5, max: 7, unit: EBC }
+moisture: { max: 4.5, unit: "%" }
+protein: { min: 9.5, max: 11.5, unit: "%" }
+diastatic_power: { min: 250, unit: WK }
+max_in_batch: { max: 100, unit: "%" }
+notes: Made in France, the USA, Spain, China, Australia, Canada and Poland. Two-row spring, two-row winter or six-row winter barley. Beta-glucan max. 200 mg/l.
+sources:
+  - url: https://www.malteurop.com/en/our-products/pale-ale
+    title: Malteurop Pale Ale - product page
+    publisher: MALTEUROP SA
+    retrieved: "2026-11-26"
+verified: true

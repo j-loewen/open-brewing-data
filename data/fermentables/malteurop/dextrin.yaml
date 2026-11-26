@@ -1,0 +1,18 @@
+name: Dextrin
+aliases:
+  - Dextrin Malt
+generic: cara-pils-dextrine
+type: grain
+grain_group: specialty
+raw_material: barley
+country: US
+color: { min: 1.5, max: 2, unit: SRM }
+moisture: { max: 6.5, unit: "%" }
+max_in_batch: { max: 10, unit: "%" }
+notes: Made in the USA from AMBA-approved barley. The product page also gives 1.7–2.0 °L.
+sources:
+  - url: https://www.malteurop.com/en/our-products/dextrin
+    title: Malteurop Dextrin - product page
+    publisher: MALTEUROP SA
+    retrieved: "2026-11-26"
+verified: true

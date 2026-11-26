@@ -1,0 +1,16 @@
+name: Crystal Wheat 3L
+type: grain
+grain_group: caramel
+raw_material: wheat
+country: US
+color: { min: 2.8, max: 3.8, unit: SRM }
+moisture: { max: 6.5, unit: "%" }
+protein: { max: 12.5, unit: "%" }
+max_in_batch: { max: 15, unit: "%" }
+notes: Made in the USA; the product page calls it MMC's Crystal Wheat 3L. The product page also gives 2.63–3.37 °L.
+sources:
+  - url: https://www.malteurop.com/en/our-products/crystal-wheat-3l
+    title: Malteurop Crystal Wheat 3L - product page
+    publisher: MALTEUROP SA
+    retrieved: "2026-11-26"
+verified: true

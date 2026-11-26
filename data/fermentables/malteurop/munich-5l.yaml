@@ -1,0 +1,17 @@
+name: Munich 5L
+generic: munich-malt
+type: grain
+grain_group: base
+raw_material: barley
+country: US
+color: { min: 4, max: 8, unit: SRM }
+moisture: { max: 4.5, unit: "%" }
+protein: { max: 12.5, unit: "%" }
+max_in_batch: { max: 60, unit: "%" }
+notes: Made in the USA from AMBA-approved barley. The product page also gives 3.5–6.5 °L and diastatic power min. 90 with the unit EBC.
+sources:
+  - url: https://www.malteurop.com/en/our-products/munich-5l
+    title: Malteurop Munich 5L - product page
+    publisher: MALTEUROP SA
+    retrieved: "2026-11-26"
+verified: true

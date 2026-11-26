@@ -1,0 +1,16 @@
+name: Vienna
+generic: vienna-malt
+type: grain
+grain_group: base
+raw_material: barley
+color: { min: 6, max: 9.5, unit: EBC }
+moisture: { max: 4.5, unit: "%" }
+protein: { max: 12, unit: "%" }
+max_in_batch: { max: 80, unit: "%" }
+notes: Made in the USA, Germany, Spain, Australia, Canada and Poland. Two-row spring, two-row winter or six-row winter barley.
+sources:
+  - url: https://www.malteurop.com/en/our-products/vienna
+    title: Malteurop Vienna - product page
+    publisher: MALTEUROP SA
+    retrieved: "2026-11-26"
+verified: true

@@ -1,0 +1,18 @@
+name: Wheat
+aliases:
+  - Wheat Malt
+type: grain
+grain_group: base
+raw_material: wheat
+color: { max: 4.5, unit: EBC }
+moisture: { max: 5, unit: "%" }
+protein: { max: 12.7, unit: "%" }
+diastatic_power: { min: 250, unit: WK }
+max_in_batch: { max: 80, unit: "%" }
+notes: Made in France, Germany, the USA, Spain, China, Australia, Canada and Poland.
+sources:
+  - url: https://www.malteurop.com/en/our-products/wheat
+    title: Malteurop Wheat - product page
+    publisher: MALTEUROP SA
+    retrieved: "2026-11-26"
+verified: true

@@ -1,0 +1,16 @@
+name: Pilsen
+type: grain
+grain_group: base
+raw_material: barley
+color: { max: 3.5, unit: EBC }
+moisture: { max: 4.5, unit: "%" }
+protein: { min: 9.5, max: 11.5, unit: "%" }
+diastatic_power: { min: 250, unit: WK }
+max_in_batch: { max: 100, unit: "%" }
+notes: Made in France, the USA, Germany, Spain, Ukraine, China, Mexico, Australia, Canada, Poland, Portugal and Russia. Two-row spring, two-row winter or six-row winter barley. Beta-glucan max. 200 mg/l.
+sources:
+  - url: https://www.malteurop.com/en/our-products/pilsen
+    title: Malteurop Pilsen - product page
+    publisher: MALTEUROP SA
+    retrieved: "2026-11-26"
+verified: true

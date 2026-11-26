@@ -1,0 +1,15 @@
+name: Kilned C60
+type: grain
+grain_group: caramel
+raw_material: barley
+country: US
+color: { min: 55, max: 65, unit: SRM }
+moisture: { max: 5, unit: "%" }
+max_in_batch: { max: 20, unit: "%" }
+notes: Made in the USA from AMBA-approved barley. The product page also gives 41.2–48.5 °L, which does not match its SRM range.
+sources:
+  - url: https://www.malteurop.com/en/our-products/kilned-c60
+    title: Malteurop Kilned C60 - product page
+    publisher: MALTEUROP SA
+    retrieved: "2026-11-26"
+verified: true

@@ -16,5 +16,6 @@ outcome and the date here.
 | Gambrinus Malting | | | | |
 | Simpsons Malt | | | | |
 | Dingemans | | | | |
+| Malteurop | | | | |
 | Fermentis | | | | |
 | Lallemand | | | | |
