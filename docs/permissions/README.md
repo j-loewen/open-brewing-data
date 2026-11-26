@@ -19,5 +19,6 @@ outcome and the date here.
 | Malteurop | | | | |
 | Malting Company of Ireland | | | | |
 | Crisp Malt | | | | |
+| Rahr Malting Co. | | | | |
 | Fermentis | | | | |
 | Lallemand | | | | |

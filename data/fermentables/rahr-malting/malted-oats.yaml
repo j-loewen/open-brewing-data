@@ -1,0 +1,20 @@
+name: Malted Oats
+aliases:
+  - Rahr Malted Oats
+generic: oats-malted
+type: grain
+grain_group: specialty
+raw_material: oats
+color: { min: 1.5, max: 2.5, unit: SRM }
+yield_fine_grind: { min: 60, unit: "%" }
+moisture: { max: 6, unit: "%" }
+protein: { max: 17, unit: "%" }
+diastatic_power: { min: 25, unit: Lintner }
+max_in_batch: { max: 20, unit: "%" }
+notes: The product page also gives 1.7–2.4 °L and 3–4.9 EBC.
+sources:
+  - url: https://rahrmaltingco.com/rahr-malted-oats/
+    title: Rahr Malting Co. Rahr Malted Oats - product page
+    publisher: Rahr Malting Co.
+    retrieved: "2026-11-26"
+verified: true

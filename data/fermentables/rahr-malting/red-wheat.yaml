@@ -1,0 +1,19 @@
+name: Red Wheat
+aliases:
+  - Rahr Red Wheat
+type: grain
+grain_group: base
+raw_material: wheat
+color: { min: 1.8, max: 2.7, unit: SRM }
+yield_fine_grind: { min: 80, unit: "%" }
+moisture: { max: 5, unit: "%" }
+protein: { max: 15, unit: "%" }
+diastatic_power: { min: 120, unit: Lintner }
+max_in_batch: { max: 50, unit: "%" }
+notes: Made from North American hard spring red wheat. The product page also gives 1.9–2.6 °L and 3.5–5.3 EBC.
+sources:
+  - url: https://rahrmaltingco.com/rahr-red-wheat/
+    title: Rahr Malting Co. Rahr Red Wheat - product page
+    publisher: Rahr Malting Co.
+    retrieved: "2026-11-26"
+verified: true

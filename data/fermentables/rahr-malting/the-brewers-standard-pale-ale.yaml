@@ -1,0 +1,23 @@
+name: The Brewer's Standard Pale Ale
+aliases:
+  - Rahr The Brewer's Standard Pale Ale
+type: grain
+grain_group: base
+raw_material: barley
+color: { min: 2.7, max: 4.8, unit: SRM }
+yield_fine_grind: { min: 79, unit: "%" }
+moisture: { max: 4.5, unit: "%" }
+protein: { max: 13, unit: "%" }
+diastatic_power: { min: 90, unit: Lintner }
+max_in_batch: { max: 100, unit: "%" }
+notes: Made from North American two-row barley. The product page also gives 2.6–4.1 °L and 5.3–9.5 EBC. The product page marks The Brewer's Standard as a trademark.
+sources:
+  - url: https://rahrmaltingco.com/rahr-the-brewers-standard-pale-ale/
+    title: Rahr Malting Co. Rahr The Brewer's Standard Pale Ale - product page
+    publisher: Rahr Malting Co.
+    retrieved: "2026-11-26"
+  - url: https://rahrmaltingco.com/wp-content/uploads/2023/09/Rahr-TBS-Pale-TM.pdf
+    title: Rahr Malting Co. Rahr The Brewer's Standard Pale Ale - info sheet
+    publisher: Rahr Malting Co.
+    retrieved: "2026-11-26"
+verified: true

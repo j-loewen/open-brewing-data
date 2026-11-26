@@ -66,6 +66,10 @@ new entries → minor, corrections → patch, renamed/removed fields or changed 
   analysis) in `fermentables/crisp-malt/`. Values come from the EBC column; the IoB and ASBC
   figures are kept in `notes`. Non-malted cereals, distilling malts and Scottish Peated Malt are
   not included.
+- Rahr Malting Co. (`producers/rahr-malting`) and 12 brewing malts from the product pages in
+  `fermentables/rahr-malting/` (info sheets cited where their text could be checked). Names leave
+  out "Rahr" ("Premium Pilsner"); the full name is an alias. Distilling malts (GN Zero, High DP)
+  and unmalted wheat are not included.
 - `enzyme_activity` accepts `very high`.
 - Aliases with Roman numerals for all "… Type N" products (e.g. `CARAFA III`); the rule is in CONTRIBUTING.md.
 

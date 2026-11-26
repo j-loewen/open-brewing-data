@@ -1,0 +1,20 @@
+name: The Brewer's Standard 2-Row
+aliases:
+  - Rahr The Brewer's Standard 2-Row
+generic: pale-malt-2-row-usa
+type: grain
+grain_group: base
+raw_material: barley
+color: { min: 1.8, max: 2.3, unit: SRM }
+yield_fine_grind: { min: 79.5, unit: "%" }
+moisture: { max: 4.5, unit: "%" }
+protein: { max: 12.5, unit: "%" }
+diastatic_power: { min: 110, max: 160, unit: Lintner }
+max_in_batch: { max: 100, unit: "%" }
+notes: Made from barley grown in the US and Canada. The product page also gives 1.9–2.3 °L and 3.6–4.5 EBC. The product page marks The Brewer's Standard as a trademark.
+sources:
+  - url: https://rahrmaltingco.com/rahr-the-brewers-standard-2-row/
+    title: Rahr Malting Co. Rahr The Brewer's Standard 2-Row - product page
+    publisher: Rahr Malting Co.
+    retrieved: "2026-11-26"
+verified: true

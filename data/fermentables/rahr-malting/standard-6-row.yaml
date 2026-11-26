@@ -1,0 +1,24 @@
+name: Standard 6-Row
+aliases:
+  - Rahr Standard 6-Row
+  - Rahr 6-Row
+generic: pale-malt-6-row-usa
+type: grain
+grain_group: base
+raw_material: barley
+color: { min: 2.1, max: 2.6, unit: SRM }
+yield_fine_grind: { min: 79, unit: "%" }
+moisture: { max: 4.2, unit: "%" }
+protein: { min: 10.5, max: 13.5, unit: "%" }
+max_in_batch: { max: 100, unit: "%" }
+notes: Made from North American six-row barley. Protein is given as 12.0 ± 1.5 %.
+sources:
+  - url: https://rahrmaltingco.com/rahr-standard-6-row/
+    title: Rahr Malting Co. Rahr Standard 6-Row - product page
+    publisher: Rahr Malting Co.
+    retrieved: "2026-11-26"
+  - url: https://rahrmaltingco.com/wp-content/uploads/2025/02/Rahr-6-Row.pdf
+    title: Rahr Malting Co. Rahr Standard 6-Row - info sheet
+    publisher: Rahr Malting Co.
+    retrieved: "2026-11-26"
+verified: true

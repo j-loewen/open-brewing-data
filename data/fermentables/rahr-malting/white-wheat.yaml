@@ -1,0 +1,25 @@
+name: White Wheat
+aliases:
+  - Rahr White Wheat
+  - Rahr White Wheat Malt
+generic: white-wheat-malt
+type: grain
+grain_group: base
+raw_material: wheat
+color: { min: 2.7, max: 3.4, unit: SRM }
+yield_fine_grind: { min: 83, unit: "%" }
+moisture: { max: 5.5, unit: "%" }
+protein: { max: 14, unit: "%" }
+diastatic_power: { min: 120, unit: Lintner }
+max_in_batch: { max: 50, unit: "%" }
+notes: Made from North American soft winter white wheat. The product page also gives 2.6–3.1 °L and 5.3–6.7 EBC.
+sources:
+  - url: https://rahrmaltingco.com/rahr-white-wheat/
+    title: Rahr Malting Co. Rahr White Wheat - product page
+    publisher: Rahr Malting Co.
+    retrieved: "2026-11-26"
+  - url: https://rahrmaltingco.com/wp-content/uploads/2026/10/Rahr-Sell-Sheets-RahrWhiteWheat.pdf
+    title: Rahr Malting Co. Rahr White Wheat - info sheet
+    publisher: Rahr Malting Co.
+    retrieved: "2026-11-26"
+verified: true
