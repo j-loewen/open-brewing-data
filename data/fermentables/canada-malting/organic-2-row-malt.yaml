@@ -1,0 +1,23 @@
+name: Organic 2-Row Malt
+aliases:
+  - CMC Organic 2-Row Malt
+type: grain
+grain_group: base
+raw_material: barley
+country: CA
+color: { min: 1.7, max: 2.5, unit: SRM }
+yield_fine_grind: { typical: 80, unit: "%" }
+moisture: { typical: 4.5, unit: "%" }
+protein: { typical: 13, unit: "%" }
+notes: Organic malt from the Thunder Bay malthouse. Typical analysis (average values, not a specification). The sheet gives the extract without stating grind or basis.
+sources:
+  - url: https://canadamalting.com/wp-content/uploads/2019/09/CM-O2RP-CMC-Organic-2-Row-TDS-2.pdf
+    title: Canada Malting Organic 2-Row Malt - Technical Data Sheet
+    publisher: Canada Malting Co. Limited
+    document_version: Revision 04, issued 2024-04-16
+    retrieved: "2026-11-26"
+  - url: https://canadamalting.com/malts/cmc-canadian-organic-2-row-malt/
+    title: Canada Malting Organic 2-Row Malt - product page
+    publisher: Canada Malting Co. Limited
+    retrieved: "2026-11-26"
+verified: true

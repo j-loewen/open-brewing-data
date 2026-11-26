@@ -1,0 +1,21 @@
+name: Red Wheat Malt
+type: grain
+grain_group: base
+raw_material: wheat
+country: CA
+color: { min: 2.5, max: 3.5, unit: SRM }
+yield_fine_grind: { typical: 83, unit: "%" }
+moisture: { typical: 5, unit: "%" }
+protein: { typical: 16, unit: "%" }
+notes: Made from hard red spring wheat. Typical analysis (average values, not a specification). The sheet gives the extract without stating grind or basis.
+sources:
+  - url: https://canadamalting.com/wp-content/uploads/2021/03/CM-RWHT-CMC-Red-Wheat-TDS-2.pdf
+    title: Canada Malting Red Wheat Malt - Technical Data Sheet
+    publisher: Canada Malting Co. Limited
+    document_version: Revision 05, issued 2024-04-16
+    retrieved: "2026-11-26"
+  - url: https://canadamalting.com/malts/red-wheat-malt/
+    title: Canada Malting Red Wheat Malt - product page
+    publisher: Canada Malting Co. Limited
+    retrieved: "2026-11-26"
+verified: true

@@ -12,5 +12,6 @@ outcome and the date here.
 | Briess | | | | |
 | Castle Malting | | | | |
 | Great Western Malting | | | | |
+| Canada Malting | | | | |
 | Fermentis | | | | |
 | Lallemand | | | | |

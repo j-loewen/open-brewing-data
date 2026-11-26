@@ -1,0 +1,23 @@
+name: Heritage Select Malt
+aliases:
+  - Alberta Heritage Select Malt
+type: grain
+grain_group: base
+raw_material: barley
+country: CA
+color: { min: 1.9, max: 2.5, unit: SRM }
+yield_fine_grind: { typical: 80, unit: "%" }
+moisture: { typical: 4.5, unit: "%" }
+protein: { typical: 13, unit: "%" }
+notes: Made from Olli, an heirloom six-row barley with blue aleurone. Typical analysis (average values, not a specification). The sheet gives the extract without stating grind or basis.
+sources:
+  - url: https://canadamalting.com/wp-content/uploads/2019/08/CM-ABHS-CMC-Heritage-Select-Malt-TDS-1.pdf
+    title: Canada Malting Heritage Select Malt - Technical Data Sheet
+    publisher: Canada Malting Co. Limited
+    document_version: Revision 05, issued 2024-04-16
+    retrieved: "2026-11-26"
+  - url: https://canadamalting.com/malts/alberta-heritage-select-malt/
+    title: Canada Malting Heritage Select Malt - product page
+    publisher: Canada Malting Co. Limited
+    retrieved: "2026-11-26"
+verified: true

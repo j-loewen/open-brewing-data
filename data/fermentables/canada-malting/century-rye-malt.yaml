@@ -1,0 +1,22 @@
+name: Century Rye Malt
+generic: rye-malt
+type: grain
+grain_group: base
+raw_material: rye
+country: CA
+color: { min: 2.5, max: 4.5, unit: SRM }
+yield_fine_grind: { typical: 85, unit: "%" }
+moisture: { typical: 5, unit: "%" }
+protein: { typical: 12, unit: "%" }
+notes: Typical analysis (average values, not a specification). The sheet gives the extract without stating grind or basis.
+sources:
+  - url: https://canadamalting.com/wp-content/uploads/2019/08/CM-RYEM-CMC-Century-Rye-Malt-TDS-2.pdf
+    title: Canada Malting Century Rye Malt - Technical Data Sheet
+    publisher: Canada Malting Co. Limited
+    document_version: Revision 05, issued 2024-04-16
+    retrieved: "2026-11-26"
+  - url: https://canadamalting.com/malts/rye-malt/
+    title: Canada Malting Century Rye Malt - product page
+    publisher: Canada Malting Co. Limited
+    retrieved: "2026-11-26"
+verified: true

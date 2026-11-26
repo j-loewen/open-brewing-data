@@ -1,0 +1,21 @@
+name: Bow Valley Select Malt
+type: grain
+grain_group: base
+raw_material: barley
+country: CA
+color: { min: 1.7, max: 2.1, unit: SRM }
+yield_fine_grind: { typical: 81, unit: "%" }
+moisture: { typical: 4.5, unit: "%" }
+protein: { typical: 11.5, unit: "%" }
+notes: Regional malt from Alberta. Typical analysis (average values, not a specification). The sheet gives the extract without stating grind or basis.
+sources:
+  - url: https://canadamalting.com/wp-content/uploads/2021/05/CM-BOW-CMC-Bow-Valley-Select-Malt-TDS-2.pdf
+    title: Canada Malting Bow Valley Select Malt - Technical Data Sheet
+    publisher: Canada Malting Co. Limited
+    document_version: Revision 04, issued 2024-04-16
+    retrieved: "2026-11-26"
+  - url: https://canadamalting.com/malts/bow-valley-select-malt/
+    title: Canada Malting Bow Valley Select Malt - product page
+    publisher: Canada Malting Co. Limited
+    retrieved: "2026-11-26"
+verified: true

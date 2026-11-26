@@ -38,6 +38,10 @@ new entries → minor, corrections → patch, renamed/removed fields or changed 
   pages. Colour in SRM; DP is in `notes` because the sheets give no unit. Distilling malts and
   unmalted wheat are not included. Chit Malt (no readable sheet) and Dextra Pils have no
   extract value and are left out of BeerJSON.
+- Canada Malting (`producers/canada-malting`, Canada Malting Co. Limited) and 17 malts from their
+  technical data sheets (typical analysis, issued 16 April 2024) in `fermentables/canada-malting/`,
+  checked against the product pages. Bourbon (distilling) and Food Grade malts and the flaked
+  adjuncts are not included; Pink Boots Malt is already listed under Great Western Malting.
 - `enzyme_activity` accepts `very high`.
 - Aliases with Roman numerals for all "… Type N" products (e.g. `CARAFA III`); the rule is in CONTRIBUTING.md.
 

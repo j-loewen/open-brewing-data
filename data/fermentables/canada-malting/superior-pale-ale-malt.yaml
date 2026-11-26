@@ -1,0 +1,21 @@
+name: Superior Pale Ale Malt
+type: grain
+grain_group: base
+raw_material: barley
+country: CA
+color: { min: 2.5, max: 3.5, unit: SRM }
+yield_fine_grind: { typical: 81, unit: "%" }
+moisture: { typical: 4.5, unit: "%" }
+protein: { typical: 11.5, unit: "%" }
+notes: Typical analysis (average values, not a specification). The sheet gives the extract without stating grind or basis.
+sources:
+  - url: https://canadamalting.com/wp-content/uploads/2019/08/CM-PALE-CMC-Superior-Pale-Ale-Malt-TDS-2.pdf
+    title: Canada Malting Superior Pale Ale Malt - Technical Data Sheet
+    publisher: Canada Malting Co. Limited
+    document_version: Revision 08, issued 2024-04-16
+    retrieved: "2026-11-26"
+  - url: https://canadamalting.com/malts/superior-pale-ale-malt/
+    title: Canada Malting Superior Pale Ale Malt - product page
+    publisher: Canada Malting Co. Limited
+    retrieved: "2026-11-26"
+verified: true

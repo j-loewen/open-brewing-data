@@ -1,0 +1,22 @@
+name: Munich Malt
+generic: munich-malt
+type: grain
+grain_group: base
+raw_material: barley
+country: CA
+color: { min: 10, max: 12, unit: SRM }
+yield_fine_grind: { typical: 80, unit: "%" }
+moisture: { typical: 4.5, unit: "%" }
+protein: { typical: 12.5, unit: "%" }
+notes: Typical analysis (average values, not a specification). The sheet gives the extract without stating grind or basis.
+sources:
+  - url: https://canadamalting.com/wp-content/uploads/2019/08/CM-MUNH-CMC-Munich-Malt-TDS-2.pdf
+    title: Canada Malting Munich Malt - Technical Data Sheet
+    publisher: Canada Malting Co. Limited
+    document_version: Revision 07, issued 2024-04-16
+    retrieved: "2026-11-26"
+  - url: https://canadamalting.com/malts/munich-malt/
+    title: Canada Malting Munich Malt - product page
+    publisher: Canada Malting Co. Limited
+    retrieved: "2026-11-26"
+verified: true

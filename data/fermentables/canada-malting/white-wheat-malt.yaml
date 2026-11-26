@@ -1,0 +1,22 @@
+name: White Wheat Malt
+generic: white-wheat-malt
+type: grain
+grain_group: base
+raw_material: wheat
+country: CA
+color: { min: 2.5, max: 3.5, unit: SRM }
+yield_fine_grind: { typical: 84, unit: "%" }
+moisture: { typical: 5, unit: "%" }
+protein: { typical: 13, unit: "%" }
+notes: Made from soft white wheat. Typical analysis (average values, not a specification). The sheet gives the extract without stating grind or basis.
+sources:
+  - url: https://canadamalting.com/wp-content/uploads/2019/08/CM-WHET-CMC-White-Wheat-Malt-TDS-2.pdf
+    title: Canada Malting White Wheat Malt - Technical Data Sheet
+    publisher: Canada Malting Co. Limited
+    document_version: Revision 06, issued 2024-04-16
+    retrieved: "2026-11-26"
+  - url: https://canadamalting.com/malts/white-wheat-malt/
+    title: Canada Malting White Wheat Malt - product page
+    publisher: Canada Malting Co. Limited
+    retrieved: "2026-11-26"
+verified: true

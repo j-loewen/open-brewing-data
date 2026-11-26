@@ -1,0 +1,24 @@
+name: Oat Malt
+aliases:
+  - Superior Oat Malt
+generic: oats-malted
+type: grain
+grain_group: base
+raw_material: oats
+country: CA
+color: { min: 1.5, max: 3.5, unit: SRM }
+yield_fine_grind: { typical: 60, unit: "%" }
+moisture: { typical: 5, unit: "%" }
+protein: { typical: 11.5, unit: "%" }
+notes: Typical analysis (average values, not a specification). The sheet gives the extract without stating grind or basis. The product page also gives beta-glucan 160 and turbidity 65–80, without units.
+sources:
+  - url: https://canadamalting.com/wp-content/uploads/2019/08/CM-OATM-CMC-Oat-Malt-TDS-2.pdf
+    title: Canada Malting Oat Malt - Technical Data Sheet
+    publisher: Canada Malting Co. Limited
+    document_version: Revision 07, issued 2024-04-16
+    retrieved: "2026-11-26"
+  - url: https://canadamalting.com/malts/superior-oat-malt/
+    title: Canada Malting Oat Malt - product page
+    publisher: Canada Malting Co. Limited
+    retrieved: "2026-11-26"
+verified: true

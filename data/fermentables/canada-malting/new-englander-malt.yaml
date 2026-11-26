@@ -1,0 +1,21 @@
+name: New Englander Malt
+type: grain
+grain_group: base
+raw_material: barley
+country: CA
+color: { min: 2.2, max: 3.5, unit: SRM }
+yield_fine_grind: { typical: 80.5, unit: "%" }
+moisture: { typical: 4.5, unit: "%" }
+protein: { typical: 12.5, unit: "%" }
+notes: Made from barley grown in northern Maine. Typical analysis (average values, not a specification). The sheet gives the extract without stating grind or basis.
+sources:
+  - url: https://canadamalting.com/wp-content/uploads/2019/08/CM-MPG-CMC-New-Englander-Malt-TDS-1.pdf
+    title: Canada Malting New Englander Malt - Technical Data Sheet
+    publisher: Canada Malting Co. Limited
+    document_version: Revision 05, issued 2024-04-16
+    retrieved: "2026-11-26"
+  - url: https://canadamalting.com/malts/new-englander-malt/
+    title: Canada Malting New Englander Malt - product page
+    publisher: Canada Malting Co. Limited
+    retrieved: "2026-11-26"
+verified: true
