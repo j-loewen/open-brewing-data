@@ -5,6 +5,20 @@ new entries → minor, corrections → patch, renamed/removed fields or changed 
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-11-26
+
+No data changes.
+
+### Changed
+
+- First release built and published by GitHub Actions: the npm package now carries a
+  provenance attestation, and the GitHub release includes the JSON, CSV and BeerJSON
+  archives and the SQLite database.
+
+## [0.1.0] - 2026-11-26
+
+Published to npm manually.
+
 ### Added
 
 - Data model with JSON Schemas for producers, style guides, fermentables, hops, cultures,
