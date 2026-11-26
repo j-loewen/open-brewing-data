@@ -42,6 +42,10 @@ new entries → minor, corrections → patch, renamed/removed fields or changed 
   technical data sheets (typical analysis, issued 16 April 2024) in `fermentables/canada-malting/`,
   checked against the product pages. Bourbon (distilling) and Food Grade malts and the flaked
   adjuncts are not included; Pink Boots Malt is already listed under Great Western Malting.
+- Gambrinus Malting (`producers/gambrinus-malting`) and its 18 malts in
+  `fermentables/gambrinus-malting/`, from the product pages and checked against the info sheets;
+  where a sheet differs, the difference is noted. Names leave out the producer name
+  ("Pilsner Malt"); the full name ("Gambrinus Pilsner Malt") is an alias.
 - `enzyme_activity` accepts `very high`.
 - Aliases with Roman numerals for all "… Type N" products (e.g. `CARAFA III`); the rule is in CONTRIBUTING.md.
 

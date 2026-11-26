@@ -1,0 +1,23 @@
+name: Munich Dark
+aliases:
+  - Gambrinus Munich Dark
+  - Gambrinus Munich Dark 30L
+type: grain
+grain_group: base
+raw_material: barley
+country: CA
+color: { min: 25, max: 40, unit: SRM }
+moisture: { max: 5, unit: "%" }
+protein: { max: 14, unit: "%" }
+max_in_batch: { max: 30, unit: "%" }
+notes: The product page also gives 19–30.1 °L and 49.3–78.8 EBC.
+sources:
+  - url: https://gambrinusmalting.com/gambrinus-munich-dark-30l/
+    title: Gambrinus Malting Gambrinus Munich Dark - product page
+    publisher: Gambrinus Malting
+    retrieved: "2026-11-26"
+  - url: https://gambrinusmalting.com/wp-content/uploads/2025/10/MunichDark.pdf
+    title: Gambrinus Malting Gambrinus Munich Dark - info sheet
+    publisher: Gambrinus Malting
+    retrieved: "2026-11-26"
+verified: true

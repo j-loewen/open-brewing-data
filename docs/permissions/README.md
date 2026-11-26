@@ -13,5 +13,6 @@ outcome and the date here.
 | Castle Malting | | | | |
 | Great Western Malting | | | | |
 | Canada Malting | | | | |
+| Gambrinus Malting | | | | |
 | Fermentis | | | | |
 | Lallemand | | | | |

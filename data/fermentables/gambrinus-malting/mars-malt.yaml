@@ -1,0 +1,24 @@
+name: Mars Malt
+aliases:
+  - Gambrinus Mars Malt
+type: grain
+grain_group: base
+raw_material: barley
+country: CA
+color: { min: 12, max: 16, unit: SRM }
+yield_fine_grind: { min: 79, unit: "%" }
+moisture: { max: 5, unit: "%" }
+protein: { max: 12, unit: "%" }
+diastatic_power: { typical: 110, unit: Lintner }
+max_in_batch: { max: 100, unit: "%" }
+notes: Red base malt. The product page also gives 9.4–12.4 °L and 23.6–31.5 EBC. The product page gives diastatic power without a min/max label. The info sheet gives 10–15 °L and protein below 12.5 %. The product page marks Mars Malt as a registered trademark.
+sources:
+  - url: https://gambrinusmalting.com/gambrinus-mars-malt/
+    title: Gambrinus Malting Gambrinus Mars Malt - product page
+    publisher: Gambrinus Malting
+    retrieved: "2026-11-26"
+  - url: https://gambrinusmalting.com/wp-content/uploads/2026/10/MarsMalt-registred.pdf
+    title: Gambrinus Malting Gambrinus Mars Malt - info sheet
+    publisher: Gambrinus Malting
+    retrieved: "2026-11-26"
+verified: true

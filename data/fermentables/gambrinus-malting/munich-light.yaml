@@ -1,0 +1,24 @@
+name: Munich Light
+aliases:
+  - Gambrinus Munich Light
+  - Gambrinus Munich Light 10L
+generic: munich-malt
+type: grain
+grain_group: base
+raw_material: barley
+country: CA
+color: { min: 8, max: 12, unit: SRM }
+moisture: { max: 5, unit: "%" }
+protein: { max: 14, unit: "%" }
+max_in_batch: { max: 100, unit: "%" }
+notes: The product page also gives 6.47–9.42 °L and 15.76–23.64 EBC. The info sheet gives 9.0–14.0 SRM next to the same °L and EBC values.
+sources:
+  - url: https://gambrinusmalting.com/gambrinus-munich-light-10l/
+    title: Gambrinus Malting Gambrinus Munich Light - product page
+    publisher: Gambrinus Malting
+    retrieved: "2026-11-26"
+  - url: https://gambrinusmalting.com/wp-content/uploads/2026/11/MunichLight-v1.3.pdf
+    title: Gambrinus Malting Gambrinus Munich Light - info sheet
+    publisher: Gambrinus Malting
+    retrieved: "2026-11-26"
+verified: true

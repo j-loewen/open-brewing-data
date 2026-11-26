@@ -1,0 +1,25 @@
+name: IPA Malt
+aliases:
+  - Gambrinus IPA Malt
+product_id: MGAM1020
+type: grain
+grain_group: base
+raw_material: barley
+country: CA
+color: { min: 2, max: 2.5, unit: SRM }
+yield_fine_grind: { min: 79, unit: "%" }
+moisture: { max: 5, unit: "%" }
+protein: { max: 12, unit: "%" }
+diastatic_power: { typical: 120, unit: Lintner }
+max_in_batch: { max: 100, unit: "%" }
+notes: The product page also gives 2–2.4 °L and 3.9–4.9 EBC. The product page gives diastatic power without a min/max label. The info sheet gives 80.0 % extract.
+sources:
+  - url: https://gambrinusmalting.com/gambrinus-ipa-malt/
+    title: Gambrinus Malting Gambrinus IPA Malt - product page
+    publisher: Gambrinus Malting
+    retrieved: "2026-11-26"
+  - url: https://gambrinusmalting.com/wp-content/uploads/2025/10/IPAMalt.pdf
+    title: Gambrinus Malting Gambrinus IPA Malt - info sheet
+    publisher: Gambrinus Malting
+    retrieved: "2026-11-26"
+verified: true

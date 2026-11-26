@@ -1,0 +1,19 @@
+name: Chit Malt
+aliases:
+  - Gambrinus Chit Malt
+type: grain
+grain_group: specialty
+raw_material: barley
+country: CA
+color: { min: 0.8, max: 1.4, unit: SRM }
+yield_fine_grind: { min: 60, unit: "%" }
+moisture: { max: 7, unit: "%" }
+protein: { max: 12, unit: "%" }
+max_in_batch: { max: 10, unit: "%" }
+notes: Lightly modified malt.
+sources:
+  - url: https://gambrinusmalting.com/gambrinus-chit-malt/
+    title: Gambrinus Malting Gambrinus Chit Malt - product page
+    publisher: Gambrinus Malting
+    retrieved: "2026-11-26"
+verified: true

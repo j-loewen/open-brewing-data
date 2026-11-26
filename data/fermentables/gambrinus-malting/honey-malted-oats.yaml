@@ -1,0 +1,21 @@
+name: Honey Malted Oats
+aliases:
+  - Gambrinus Honey Malted Oats
+type: grain
+grain_group: specialty
+raw_material: oats
+country: CA
+color: { min: 3, max: 6, unit: SRM }
+moisture: { max: 5, unit: "%" }
+max_in_batch: { max: 20, unit: "%" }
+notes: Made from husked oats. The product page also gives 2.8–5 °L and 5.9–11.8 EBC. The info sheet gives protein below 14 % and a usage rate of up to 100 %.
+sources:
+  - url: https://gambrinusmalting.com/gambrinus-honey-malted-oats/
+    title: Gambrinus Malting Gambrinus Honey Malted Oats - product page
+    publisher: Gambrinus Malting
+    retrieved: "2026-11-26"
+  - url: https://gambrinusmalting.com/wp-content/uploads/2025/10/HoneyMaltedOats.pdf
+    title: Gambrinus Malting Gambrinus Honey Malted Oats - info sheet
+    publisher: Gambrinus Malting
+    retrieved: "2026-11-26"
+verified: true

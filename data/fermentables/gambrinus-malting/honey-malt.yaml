@@ -1,0 +1,23 @@
+name: Honey Malt
+aliases:
+  - Gambrinus Honey Malt
+generic: brumalt
+type: grain
+grain_group: specialty
+raw_material: barley
+country: CA
+color: { min: 20, max: 30, unit: SRM }
+moisture: { max: 5, unit: "%" }
+protein: { max: 14, unit: "%" }
+max_in_batch: { max: 10, unit: "%" }
+notes: A Brühmalz-type malt. The product page also gives 15.3–22.7 °L and 39.4–59.1 EBC. The product page marks Honey Malt as a registered trademark.
+sources:
+  - url: https://gambrinusmalting.com/gambrinus-honey-malt/
+    title: Gambrinus Malting Gambrinus Honey Malt - product page
+    publisher: Gambrinus Malting
+    retrieved: "2026-11-26"
+  - url: https://gambrinusmalting.com/wp-content/uploads/2026/10/HoneyMalt-Registered.pdf
+    title: Gambrinus Malting Gambrinus Honey Malt - info sheet
+    publisher: Gambrinus Malting
+    retrieved: "2026-11-26"
+verified: true

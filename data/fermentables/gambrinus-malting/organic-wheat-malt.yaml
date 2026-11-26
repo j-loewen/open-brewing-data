@@ -1,0 +1,20 @@
+name: Organic Wheat Malt
+aliases:
+  - Gambrinus Organic Wheat Malt
+generic: white-wheat-malt
+type: grain
+grain_group: base
+raw_material: wheat
+country: CA
+color: { min: 1.8, max: 3, unit: SRM }
+yield_fine_grind: { min: 78, unit: "%" }
+moisture: { max: 5.5, unit: "%" }
+protein: { max: 14.5, unit: "%" }
+max_in_batch: { max: 30, unit: "%" }
+notes: Made from soft white wheat. Organic malt.
+sources:
+  - url: https://gambrinusmalting.com/gambrinus-organic-wheat-malt/
+    title: Gambrinus Malting Gambrinus Organic Wheat Malt - product page
+    publisher: Gambrinus Malting
+    retrieved: "2026-11-26"
+verified: true

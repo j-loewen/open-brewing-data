@@ -1,0 +1,24 @@
+name: Pale Malt
+aliases:
+  - Gambrinus Pale Malt
+type: grain
+grain_group: base
+raw_material: barley
+country: CA
+color: { min: 1.8, max: 2.5, unit: SRM }
+yield_fine_grind: { min: 80, unit: "%" }
+moisture: { max: 5, unit: "%" }
+protein: { max: 12, unit: "%" }
+diastatic_power: { typical: 120, unit: Lintner }
+max_in_batch: { max: 100, unit: "%" }
+notes: Made from Canadian two-row barley. The product page also gives 1.9–2.4 °L and 3.5–4.9 EBC. The product page gives diastatic power without a min/max label. The info sheet gives 1.8–2.6 SRM, moisture max. 5.5 %, protein below 13 % and extract about 79 %.
+sources:
+  - url: https://gambrinusmalting.com/gambrinus-pale-malt/
+    title: Gambrinus Malting Gambrinus Pale Malt - product page
+    publisher: Gambrinus Malting
+    retrieved: "2026-11-26"
+  - url: https://gambrinusmalting.com/wp-content/uploads/2025/10/PaleMalt.pdf
+    title: Gambrinus Malting Gambrinus Pale Malt - info sheet
+    publisher: Gambrinus Malting
+    retrieved: "2026-11-26"
+verified: true

@@ -1,0 +1,24 @@
+name: ESB Pale Malt
+aliases:
+  - Gambrinus ESB Pale Malt
+type: grain
+grain_group: base
+raw_material: barley
+country: CA
+color: { min: 2.6, max: 4, unit: SRM }
+yield_fine_grind: { min: 78, unit: "%" }
+moisture: { max: 5, unit: "%" }
+protein: { max: 14, unit: "%" }
+diastatic_power: { typical: 110, unit: Lintner }
+max_in_batch: { max: 100, unit: "%" }
+notes: The product page also gives 2.5–3.5 °L and 5.1–7.9 EBC. The product page gives diastatic power without a min/max label.
+sources:
+  - url: https://gambrinusmalting.com/gambrinus-esb-pale-malt/
+    title: Gambrinus Malting Gambrinus ESB Pale Malt - product page
+    publisher: Gambrinus Malting
+    retrieved: "2026-11-26"
+  - url: https://gambrinusmalting.com/wp-content/uploads/2025/10/ESBPaleMalt.pdf
+    title: Gambrinus Malting Gambrinus ESB Pale Malt - info sheet
+    publisher: Gambrinus Malting
+    retrieved: "2026-11-26"
+verified: true

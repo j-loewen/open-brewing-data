@@ -1,0 +1,23 @@
+name: Organic Pale Malt
+aliases:
+  - Gambrinus Organic Pale Malt
+type: grain
+grain_group: base
+raw_material: barley
+country: CA
+color: { min: 1.8, max: 2.6, unit: SRM }
+yield_fine_grind: { min: 80, unit: "%" }
+moisture: { max: 5, unit: "%" }
+protein: { max: 12, unit: "%" }
+max_in_batch: { max: 100, unit: "%" }
+notes: Made from Canadian two-row barley. The info sheet also gives 1.89–2.48 °L and 3.55–5.12 EBC. Organic malt.
+sources:
+  - url: https://gambrinusmalting.com/gambrinus-organic-pale-malt/
+    title: Gambrinus Malting Gambrinus Organic Pale Malt - product page
+    publisher: Gambrinus Malting
+    retrieved: "2026-11-26"
+  - url: https://gambrinusmalting.com/wp-content/uploads/2025/10/OrganicPaleMalt.pdf
+    title: Gambrinus Malting Gambrinus Organic Pale Malt - info sheet
+    publisher: Gambrinus Malting
+    retrieved: "2026-11-26"
+verified: true

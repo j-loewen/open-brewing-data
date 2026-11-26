@@ -1,0 +1,23 @@
+name: Vienna Malt
+aliases:
+  - Gambrinus Vienna Malt
+generic: vienna-malt
+type: grain
+grain_group: base
+raw_material: barley
+country: CA
+color: { min: 4, max: 8, unit: SRM }
+moisture: { max: 5, unit: "%" }
+protein: { max: 14, unit: "%" }
+max_in_batch: { max: 100, unit: "%" }
+notes: The product page also gives 3.5–6.5 °L and 7.9–15.8 EBC.
+sources:
+  - url: https://gambrinusmalting.com/gambrinus-vienna-malt/
+    title: Gambrinus Malting Gambrinus Vienna Malt - product page
+    publisher: Gambrinus Malting
+    retrieved: "2026-11-26"
+  - url: https://gambrinusmalting.com/wp-content/uploads/2025/10/ViennaMalt.pdf
+    title: Gambrinus Malting Gambrinus Vienna Malt - info sheet
+    publisher: Gambrinus Malting
+    retrieved: "2026-11-26"
+verified: true
