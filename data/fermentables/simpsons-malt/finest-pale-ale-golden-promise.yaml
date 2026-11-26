@@ -1,0 +1,20 @@
+name: Finest Pale Ale Golden Promise
+generic: pale-malt-2-row-uk
+type: grain
+grain_group: base
+raw_material: barley
+country: GB
+color: { min: 4.4, max: 6.6, unit: EBC }
+yield_fine_grind: { min: 81, unit: "%" }
+moisture: { max: 3.7, unit: "%" }
+protein: { max: 9.7, unit: "%" }
+kolbach_index: { min: 38, max: 44, unit: "%" }
+diastatic_power: { min: 150, max: 244, unit: WK }
+friability: { min: 90, unit: "%" }
+notes: Made from the barley variety Golden Promise. Values from the EBC table of the product page. Total soluble nitrogen 0.62–0.71 %. The ASBC table gives 2.1–2.8 °L, 47–74 °Lintner and S/T 40–46. The IOB table gives colour 4–6 EBC (IOB method), extract min. 306 L°/kg, total nitrogen max. 1.55 %, soluble nitrogen ratio 38–44 and DP 40–65 °IoB. Homogeneity min. 98 %, steely corns max. 2 %, screenings (<2.2 mm) max. 2 %, NDMA max. 5 ppb, beta-glucan in wort max. 120 ppm. The product page marks Golden Promise as a registered trademark.
+sources:
+  - url: https://www.simpsonsmalt.co.uk/our-malts/base-malts/finest-pale-ale-golden-promise/
+    title: Simpsons Malt Finest Pale Ale Golden Promise - product page
+    publisher: Simpsons Malt Limited
+    retrieved: "2026-11-26"
+verified: true

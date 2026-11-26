@@ -46,6 +46,10 @@ new entries → minor, corrections → patch, renamed/removed fields or changed 
   `fermentables/gambrinus-malting/`, from the product pages and checked against the info sheets;
   where a sheet differs, the difference is noted. Names leave out the producer name
   ("Pilsner Malt"); the full name ("Gambrinus Pilsner Malt") is an alias.
+- Simpsons Malt (`producers/simpsons-malt`, Simpsons Malt Limited) and 35 brewing malts from the
+  product pages in `fermentables/simpsons-malt/`. Values come from the EBC table of each page;
+  the ASBC and IOB figures are kept in `notes`. Distilling/peated malts and unmalted adjuncts are
+  not included.
 - `enzyme_activity` accepts `very high`.
 - Aliases with Roman numerals for all "… Type N" products (e.g. `CARAFA III`); the rule is in CONTRIBUTING.md.
 

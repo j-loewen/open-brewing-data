@@ -1,0 +1,17 @@
+name: Roasted Barley
+generic: roasted-barley
+type: grain
+grain_group: roasted
+raw_material: barley
+country: GB
+color: { min: 1430, max: 2090, unit: EBC }
+yield_fine_grind: { min: 62, unit: "%" }
+moisture: { max: 3, unit: "%" }
+max_in_batch: { max: 10, unit: "%" }
+notes: Made from unmalted barley. Values from the EBC table of the product page. The ASBC table gives 485–709 °L. The IOB table gives colour 1300–1900 EBC (IOB method) and extract min. 240 L°/kg.
+sources:
+  - url: https://www.simpsonsmalt.co.uk/our-malts/roasted-malts/roasted-barley/
+    title: Simpsons Malt Roasted Barley - product page
+    publisher: Simpsons Malt Limited
+    retrieved: "2026-11-26"
+verified: true

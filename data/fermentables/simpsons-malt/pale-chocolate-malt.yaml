@@ -1,0 +1,18 @@
+name: Pale Chocolate Malt
+aliases:
+  - Pale Chocolate
+type: grain
+grain_group: roasted
+raw_material: barley
+country: GB
+color: { min: 583, max: 732, unit: EBC }
+yield_fine_grind: { min: 70, unit: "%" }
+moisture: { max: 3.5, unit: "%" }
+max_in_batch: { max: 10, unit: "%" }
+notes: Values from the EBC table of the product page. The ASBC table gives 198–249 °L. The IOB table gives colour 530–665 EBC (IOB method) and extract min. 265 L°/kg.
+sources:
+  - url: https://www.simpsonsmalt.co.uk/our-malts/roasted-malts/pale-chocolate/
+    title: Simpsons Malt Pale Chocolate Malt - product page
+    publisher: Simpsons Malt Limited
+    retrieved: "2026-11-26"
+verified: true

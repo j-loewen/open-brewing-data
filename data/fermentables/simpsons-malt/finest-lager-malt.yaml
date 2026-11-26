@@ -1,0 +1,20 @@
+name: Finest Lager Malt
+generic: pilsner-2-row-uk
+type: grain
+grain_group: base
+raw_material: barley
+country: GB
+color: { max: 3.9, unit: EBC }
+yield_fine_grind: { min: 81, unit: "%" }
+moisture: { max: 5, unit: "%" }
+protein: { max: 11.3, unit: "%" }
+kolbach_index: { min: 36, max: 42, unit: "%" }
+diastatic_power: { min: 150, max: 300, unit: WK }
+friability: { min: 90, unit: "%" }
+notes: Values from the EBC table of the product page. Total soluble nitrogen 0.69–0.8 %. The ASBC table gives max. 1.9 °L, 47–90 °Lintner and S/T 38–44. The IOB table gives colour max. 3.5 EBC (IOB method), extract min. 307 L°/kg, total nitrogen max. 1.8 %, soluble nitrogen ratio 36–42, DP 40–80 °IoB, NDMA max. 2 ppb and sulphur dioxide max. 5 mg/kg. Homogeneity min. 98 %, screenings (<2.2 mm) max. 2 %, S-methyl methionine max. 3 ppm, beta-glucan in wort max. 120 ppm.
+sources:
+  - url: https://www.simpsonsmalt.co.uk/our-malts/base-malts/finest-lager-malt/
+    title: Simpsons Malt Finest Lager Malt - product page
+    publisher: Simpsons Malt Limited
+    retrieved: "2026-11-26"
+verified: true

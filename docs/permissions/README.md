@@ -14,5 +14,6 @@ outcome and the date here.
 | Great Western Malting | | | | |
 | Canada Malting | | | | |
 | Gambrinus Malting | | | | |
+| Simpsons Malt | | | | |
 | Fermentis | | | | |
 | Lallemand | | | | |

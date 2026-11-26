@@ -1,0 +1,16 @@
+name: Red Rye Crystal
+type: grain
+grain_group: caramel
+raw_material: rye
+country: GB
+color: { min: 261, max: 341, unit: EBC }
+yield_fine_grind: { min: 65, unit: "%" }
+moisture: { max: 4, unit: "%" }
+max_in_batch: { max: 15, unit: "%" }
+notes: Values from the EBC table of the product page. The ASBC table gives 89–116 °L. The IOB table gives colour 237–310 EBC (IOB method) and extract min. 250 L°/kg.
+sources:
+  - url: https://www.simpsonsmalt.co.uk/our-malts/special-malts/red-rye-crystal/
+    title: Simpsons Malt Red Rye Crystal - product page
+    publisher: Simpsons Malt Limited
+    retrieved: "2026-11-26"
+verified: true

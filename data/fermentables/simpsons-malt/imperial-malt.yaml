@@ -1,0 +1,16 @@
+name: Imperial Malt
+type: grain
+grain_group: specialty
+raw_material: barley
+country: GB
+color: { min: 44, max: 55, unit: EBC }
+yield_fine_grind: { min: 75, unit: "%" }
+moisture: { max: 5, unit: "%" }
+max_in_batch: { max: 30, unit: "%" }
+notes: Values from the EBC table of the product page. The ASBC table gives 16–19 °L. The IOB table gives colour 40–50 EBC (IOB method) and extract min. 280 L°/kg.
+sources:
+  - url: https://www.simpsonsmalt.co.uk/our-malts/highly-kilned-malts/imperial-malt/
+    title: Simpsons Malt Imperial Malt - product page
+    publisher: Simpsons Malt Limited
+    retrieved: "2026-11-26"
+verified: true

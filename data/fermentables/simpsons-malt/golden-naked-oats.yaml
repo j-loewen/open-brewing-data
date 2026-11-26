@@ -1,0 +1,16 @@
+name: Golden Naked Oats
+type: grain
+grain_group: caramel
+raw_material: oats
+country: GB
+color: { min: 13, max: 26, unit: EBC }
+yield_fine_grind: { min: 70, unit: "%" }
+moisture: { max: 7, unit: "%" }
+max_in_batch: { max: 15, unit: "%" }
+notes: Made from naked (huskless) oats. Values from the EBC table of the product page. The ASBC table gives 5–9.5 °L. The IOB table gives colour 12–24 EBC (IOB method) and extract min. 265 L°/kg. The product page marks Golden Naked Oats as a registered trademark.
+sources:
+  - url: https://www.simpsonsmalt.co.uk/our-malts/special-malts/golden-naked-oats/
+    title: Simpsons Malt Golden Naked Oats - product page
+    publisher: Simpsons Malt Limited
+    retrieved: "2026-11-26"
+verified: true

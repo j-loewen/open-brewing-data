@@ -1,0 +1,15 @@
+name: Wheat Malt
+type: grain
+grain_group: base
+raw_material: wheat
+country: GB
+color: { max: 6.6, unit: EBC }
+yield_fine_grind: { min: 83, unit: "%" }
+moisture: { max: 4.5, unit: "%" }
+notes: Values from the EBC table of the product page. The ASBC table gives max. 2.8 °L. The IOB table gives colour max. 6 EBC (IOB method) and extract min. 315 L°/kg. The product page gives no usage rate; it mentions at least 50 % wheat malt for German wheat beers and brewhouse problems above 70 %.
+sources:
+  - url: https://www.simpsonsmalt.co.uk/our-malts/special-malts/wheat-malt/
+    title: Simpsons Malt Wheat Malt - product page
+    publisher: Simpsons Malt Limited
+    retrieved: "2026-11-26"
+verified: true

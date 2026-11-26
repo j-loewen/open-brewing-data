@@ -1,0 +1,20 @@
+name: Low Colour Golden Promise
+generic: pale-malt-2-row-uk
+type: grain
+grain_group: base
+raw_material: barley
+country: GB
+color: { max: 3.9, unit: EBC }
+yield_fine_grind: { min: 80.5, unit: "%" }
+moisture: { max: 5, unit: "%" }
+protein: { max: 9.7, unit: "%" }
+kolbach_index: { min: 36, max: 42, unit: "%" }
+diastatic_power: { min: 150, max: 244, unit: WK }
+friability: { min: 90, unit: "%" }
+notes: Made from the barley variety Golden Promise. Values from the EBC table of the product page. Total soluble nitrogen 0.59–0.68 %. The ASBC table gives max. 1.9 °L, 47–74 °Lintner and S/T 38–44. The IOB table gives colour max. 3.5 EBC (IOB method), extract min. 305 L°/kg, total nitrogen max. 1.55 %, soluble nitrogen ratio 36–42 and DP 40–65 °IoB. Homogeneity min. 98 %, steely corns max. 2 %, screenings (<2.2 mm) max. 2 %, NDMA max. 5 ppb, beta-glucan in wort max. 120 ppm. The product page marks Golden Promise as a registered trademark.
+sources:
+  - url: https://www.simpsonsmalt.co.uk/our-malts/base-malts/low-colour-golden-promise/
+    title: Simpsons Malt Low Colour Golden Promise - product page
+    publisher: Simpsons Malt Limited
+    retrieved: "2026-11-26"
+verified: true

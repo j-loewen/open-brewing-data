@@ -1,0 +1,20 @@
+name: Munich Malt
+generic: munich-malt
+type: grain
+grain_group: base
+raw_material: barley
+country: GB
+color: { min: 20, max: 28, unit: EBC }
+yield_fine_grind: { min: 80.5, unit: "%" }
+moisture: { max: 4, unit: "%" }
+protein: { max: 11.3, unit: "%" }
+kolbach_index: { max: 45, unit: "%" }
+diastatic_power: { min: 75, unit: WK }
+max_in_batch: { max: 100, unit: "%" }
+notes: Values from the EBC table of the product page. Total soluble nitrogen max. 0.85 %. The ASBC table gives 7.3–9.9 °L, min. 26 °Lintner and S/T max. 47. The IOB table gives colour 18–25 EBC (IOB method), extract min. 305 L°/kg, total nitrogen max. 1.8 %, soluble nitrogen ratio max. 45, friability min. 85 % and DP min. 20 °IoB.
+sources:
+  - url: https://www.simpsonsmalt.co.uk/our-malts/highly-kilned-malts/munich-malt/
+    title: Simpsons Malt Munich Malt - product page
+    publisher: Simpsons Malt Limited
+    retrieved: "2026-11-26"
+verified: true

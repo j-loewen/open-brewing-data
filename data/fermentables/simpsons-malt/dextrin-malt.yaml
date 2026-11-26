@@ -1,0 +1,16 @@
+name: Dextrin Malt
+type: grain
+grain_group: specialty
+raw_material: barley
+country: GB
+color: { max: 3.9, unit: EBC }
+yield_fine_grind: { min: 68, unit: "%" }
+moisture: { max: 7, unit: "%" }
+max_in_batch: { max: 10, unit: "%" }
+notes: Values from the EBC table of the product page. The ASBC table gives max. 1.9 °L. The IOB table gives colour max. 3.5 EBC (IOB method), extract min. 260 L°/kg and total nitrogen 1.3–1.55 %. The ASBC and EBC tables list "total soluble nitrogen" 8.1–9.7 %, which matches the total protein implied by the IOB total nitrogen; it is not used.
+sources:
+  - url: https://www.simpsonsmalt.co.uk/our-malts/special-malts/dextrin-malt/
+    title: Simpsons Malt Dextrin Malt - product page
+    publisher: Simpsons Malt Limited
+    retrieved: "2026-11-26"
+verified: true

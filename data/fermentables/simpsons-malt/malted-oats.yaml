@@ -1,0 +1,17 @@
+name: Malted Oats
+generic: oats-malted
+type: grain
+grain_group: specialty
+raw_material: oats
+country: GB
+color: { max: 4.4, unit: EBC }
+yield_fine_grind: { min: 59, unit: "%" }
+moisture: { max: 7, unit: "%" }
+max_in_batch: { max: 20, unit: "%" }
+notes: Values from the EBC table of the product page. The ASBC table gives max. 2.1 °L. The IOB table gives colour max. 4 EBC (IOB method) and extract min. 230 L°/kg.
+sources:
+  - url: https://www.simpsonsmalt.co.uk/our-malts/special-malts/malted-oats/
+    title: Simpsons Malt Malted Oats - product page
+    publisher: Simpsons Malt Limited
+    retrieved: "2026-11-26"
+verified: true
