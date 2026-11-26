@@ -1,0 +1,25 @@
+name: Pilsen
+aliases:
+  - Pilsen MD
+generic: pilsner-2-row-belgium
+type: grain
+grain_group: base
+raw_material: barley
+country: BE
+color: { max: 3.5, unit: EBC }
+yield_fine_grind: { min: 80, unit: "%" }
+fine_coarse_difference: { min: 1, max: 2.5, unit: "%" }
+moisture: { max: 4.5, unit: "%" }
+protein: { max: 11.5, unit: "%" }
+soluble_protein: { min: 3.8, max: 4.7, unit: "%" }
+kolbach_index: { min: 35, max: 45, unit: "%" }
+friability: { min: 80, unit: "%" }
+viscosity: { max: 1.6, unit: mPa-s }
+max_in_batch: { max: 100, unit: "%" }
+notes: Made from European two-row spring barley. Values from the product page; its specification link points to the Dextrin MD sheet. The product page gives 1.6 °L. Boiled wort colour max. 6.5 EBC, whole unmodified grains max. 3 %, NDMA max. 2.5 ppb. The product page also lists final attenuation, beta-glucans and diastatic power with values that it repeats across many malts; they are not used.
+sources:
+  - url: https://dingemansmout.be/malt/pilsen-md
+    title: Dingemans Pilsen MD - product page
+    publisher: Mouterij Dingemans
+    retrieved: "2026-11-26"
+verified: true

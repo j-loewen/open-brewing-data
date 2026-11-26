@@ -1,0 +1,25 @@
+name: Cara 20
+aliases:
+  - Cara 20 MD
+type: grain
+grain_group: caramel
+raw_material: barley
+country: BE
+color: { min: 15, max: 27, unit: EBC }
+yield_fine_grind: { min: 75, unit: "%" }
+moisture: { max: 9.5, unit: "%" }
+protein: { max: 12.5, unit: "%" }
+wort_ph: { min: 5.3, max: 5.7, unit: pH }
+max_in_batch: { max: 30, unit: "%" }
+notes: Made from six-row winter barley. The product page gives 8 °L. NDMA max. 2.5 ppb.
+sources:
+  - url: https://dingemansmout.be/sites/default/files/downloads/specs/Specifications%20CARA%2020%20MD.pdf
+    title: Dingemans Cara 20 MD - Specifications
+    publisher: Mouterij Dingemans
+    document_version: Valid from 2021-06-01
+    retrieved: "2026-11-26"
+  - url: https://dingemansmout.be/malt/cara-20-md
+    title: Dingemans Cara 20 MD - product page
+    publisher: Mouterij Dingemans
+    retrieved: "2026-11-26"
+verified: true

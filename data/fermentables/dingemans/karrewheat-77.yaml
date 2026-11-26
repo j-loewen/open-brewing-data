@@ -1,0 +1,24 @@
+name: Karrewheat 77
+aliases:
+  - Karrewheat 77 MD
+type: grain
+grain_group: caramel
+raw_material: wheat
+country: BE
+color: { min: 70, max: 100, unit: EBC }
+yield_fine_grind: { min: 74, unit: "%" }
+moisture: { max: 6, unit: "%" }
+protein: { max: 12.5, unit: "%" }
+max_in_batch: { max: 25, unit: "%" }
+notes: The product page gives 30 °L. NDMA max. 2.5 ppb.
+sources:
+  - url: https://dingemansmout.be/sites/default/files/downloads/specs/Specifications%20KARREWHEAT%2077%20MD.pdf
+    title: Dingemans Karrewheat 77 MD - Specifications
+    publisher: Mouterij Dingemans
+    document_version: Valid from 2021-06-01
+    retrieved: "2026-11-26"
+  - url: https://dingemansmout.be/malt/karrewheat-77-md
+    title: Dingemans Karrewheat 77 MD - product page
+    publisher: Mouterij Dingemans
+    retrieved: "2026-11-26"
+verified: true

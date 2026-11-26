@@ -1,0 +1,25 @@
+name: Cara 200
+aliases:
+  - Cara 200 MD
+type: grain
+grain_group: caramel
+raw_material: barley
+country: BE
+color: { min: 180, max: 220, unit: EBC }
+yield_fine_grind: { min: 74, unit: "%" }
+moisture: { max: 5.5, unit: "%" }
+protein: { max: 12.5, unit: "%" }
+wort_ph: { min: 5.2, max: 5.6, unit: pH }
+max_in_batch: { max: 15, unit: "%" }
+notes: Made from six-row winter barley. The product page gives 75 °L. NDMA max. 2.5 ppb.
+sources:
+  - url: https://dingemansmout.be/sites/default/files/downloads/specs/Specifications%20CARA%20200%20MD.pdf
+    title: Dingemans Cara 200 MD - Specifications
+    publisher: Mouterij Dingemans
+    document_version: Valid from 2021-06-01
+    retrieved: "2026-11-26"
+  - url: https://dingemansmout.be/malt/cara-200-md
+    title: Dingemans Cara 200 MD - product page
+    publisher: Mouterij Dingemans
+    retrieved: "2026-11-26"
+verified: true

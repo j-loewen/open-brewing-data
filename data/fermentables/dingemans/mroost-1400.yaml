@@ -1,0 +1,26 @@
+name: Mroost 1400
+aliases:
+  - Mroost 1400 MD
+generic: black-patent-malt
+type: grain
+grain_group: roasted
+raw_material: barley
+country: BE
+color: { min: 1300, max: 1500, unit: EBC }
+yield_fine_grind: { min: 70, unit: "%" }
+moisture: { max: 4.5, unit: "%" }
+protein: { max: 12.5, unit: "%" }
+wort_ph: { min: 4.5, max: 6, unit: pH }
+max_in_batch: { max: 5, unit: "%" }
+notes: Made from six-row barley. The product page gives 530 °L. NDMA max. 2.5 ppb.
+sources:
+  - url: https://dingemansmout.be/sites/default/files/downloads/specs/Specifications%20MROOST%201400%20MD.pdf
+    title: Dingemans Mroost 1400 MD - Specifications
+    publisher: Mouterij Dingemans
+    document_version: Valid from 2021-06-01
+    retrieved: "2026-11-26"
+  - url: https://dingemansmout.be/malt/mroost-1400-md
+    title: Dingemans Mroost 1400 MD - product page
+    publisher: Mouterij Dingemans
+    retrieved: "2026-11-26"
+verified: true

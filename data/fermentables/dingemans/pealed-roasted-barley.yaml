@@ -1,0 +1,26 @@
+name: Pealed Roasted Barley
+aliases:
+  - Pealed Roasted Barley MD
+generic: roasted-barley
+type: grain
+grain_group: roasted
+raw_material: barley
+country: BE
+color: { min: 1000, max: 1400, unit: EBC }
+yield_fine_grind: { min: 70, unit: "%" }
+moisture: { max: 4.5, unit: "%" }
+protein: { max: 12.5, unit: "%" }
+wort_ph: { min: 4, max: 6, unit: pH }
+max_in_batch: { max: 5, unit: "%" }
+notes: Made from pealed (dehusked) barley. The product page gives 450 °L. NDMA max. 2.5 ppb.
+sources:
+  - url: https://dingemansmout.be/sites/default/files/downloads/specs/Specifications%20PEALED%20ROASTED%20BARLEY%20MD.pdf
+    title: Dingemans Pealed Roasted Barley MD - Specifications
+    publisher: Mouterij Dingemans
+    document_version: Valid from 2021-06-01
+    retrieved: "2026-11-26"
+  - url: https://dingemansmout.be/malt/pealed-roasted-barley-md
+    title: Dingemans Pealed Roasted Barley MD - product page
+    publisher: Mouterij Dingemans
+    retrieved: "2026-11-26"
+verified: true

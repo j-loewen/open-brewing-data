@@ -1,0 +1,20 @@
+name: Cara Pilsen
+aliases:
+  - Cara MD Pilsen
+type: grain
+grain_group: caramel
+raw_material: barley
+country: BE
+color: { typical: 6.5, unit: EBC }
+yield_fine_grind: { min: 71, unit: "%" }
+moisture: { max: 6, unit: "%" }
+protein: { max: 11.5, unit: "%" }
+wort_ph: { max: 6.1, unit: pH }
+max_in_batch: { max: 30, unit: "%" }
+notes: Made from two-row summer barley. Values from the product page; the linked product sheet gives no analysis values. The product page gives 3.0 °L. NDMA max. 2.5 ppb. The product page also lists final attenuation, beta-glucans and diastatic power with values that it repeats across many malts; they are not used.
+sources:
+  - url: https://dingemansmout.be/malt/cara-md-pilsen
+    title: Dingemans Cara MD Pilsen - product page
+    publisher: Mouterij Dingemans
+    retrieved: "2026-11-26"
+verified: true

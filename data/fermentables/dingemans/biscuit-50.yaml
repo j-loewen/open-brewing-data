@@ -1,0 +1,26 @@
+name: Biscuit 50
+aliases:
+  - Biscuit 50 MD
+generic: biscuit-malt
+type: grain
+grain_group: roasted
+raw_material: barley
+country: BE
+color: { min: 47, max: 70, unit: EBC }
+yield_fine_grind: { min: 75, unit: "%" }
+moisture: { max: 4.5, unit: "%" }
+protein: { max: 12.5, unit: "%" }
+wort_ph: { min: 4.5, max: 6, unit: pH }
+max_in_batch: { max: 30, unit: "%" }
+notes: Made from six-row winter barley. The product page gives 20 °L. NDMA max. 2.5 ppb. The product page marks Biscuit as a registered trademark.
+sources:
+  - url: https://dingemansmout.be/sites/default/files/downloads/specs/Specifications%20BISCUIT%C2%AE%2050%20MD.pdf
+    title: Dingemans Biscuit 50 MD - Specifications
+    publisher: Mouterij Dingemans
+    document_version: Valid from 2021-06-01
+    retrieved: "2026-11-26"
+  - url: https://dingemansmout.be/malt/biscuit%C2%AE-50%C2%A0md
+    title: Dingemans Biscuit 50 MD - product page
+    publisher: Mouterij Dingemans
+    retrieved: "2026-11-26"
+verified: true

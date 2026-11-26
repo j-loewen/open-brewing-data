@@ -50,6 +50,11 @@ new entries → minor, corrections → patch, renamed/removed fields or changed 
   product pages in `fermentables/simpsons-malt/`. Values come from the EBC table of each page;
   the ASBC and IOB figures are kept in `notes`. Distilling/peated malts and unmalted adjuncts are
   not included.
+- Dingemans (`producers/dingemans`) and its 36 malts, including 8 organic ones, in
+  `fermentables/dingemans/`, from the product specifications (valid from 2021-06-01, three from
+  2025) with °L and grain-bill share from the product pages. Pilsen MD, Cara MD Pilsen and
+  Cara 50 MD use the product page only (their specification links point to other documents).
+  Names leave out the "MD" mark ("Cara 120"); the full name ("Cara 120 MD") is an alias.
 - `enzyme_activity` accepts `very high`.
 - Aliases with Roman numerals for all "… Type N" products (e.g. `CARAFA III`); the rule is in CONTRIBUTING.md.
 

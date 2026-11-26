@@ -15,5 +15,6 @@ outcome and the date here.
 | Canada Malting | | | | |
 | Gambrinus Malting | | | | |
 | Simpsons Malt | | | | |
+| Dingemans | | | | |
 | Fermentis | | | | |
 | Lallemand | | | | |

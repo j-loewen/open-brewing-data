@@ -1,0 +1,22 @@
+name: Toasted Rye 40
+aliases:
+  - Toasted Rye 40 MD
+type: grain
+grain_group: roasted
+raw_material: rye
+country: BE
+color: { min: 30, max: 50, unit: EBC }
+moisture: { max: 6, unit: "%" }
+max_in_batch: { max: 30, unit: "%" }
+notes: The product page gives 15 °L. NDMA max. 2.5 ppb.
+sources:
+  - url: https://dingemansmout.be/sites/default/files/downloads/specs/Specifications%20TOASTED%20RYE%2040%20MD.pdf
+    title: Dingemans Toasted Rye 40 MD - Specifications
+    publisher: Mouterij Dingemans
+    document_version: Valid from 2021-06-01
+    retrieved: "2026-11-26"
+  - url: https://dingemansmout.be/malt/toasted-rye-40-md
+    title: Dingemans Toasted Rye 40 MD - product page
+    publisher: Mouterij Dingemans
+    retrieved: "2026-11-26"
+verified: true
