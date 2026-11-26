@@ -1,0 +1,24 @@
+name: Château Black Nature
+aliases:
+  - Chateau Black Nature
+generic: black-patent-malt
+type: grain
+grain_group: roasted
+raw_material: barley
+country: BE
+color: { min: 1200, max: 1400, unit: EBC }
+yield_fine_grind: { min: 70, unit: "%" }
+moisture: { max: 4.5, unit: "%" }
+max_in_batch: { max: 6, unit: "%" }
+notes: The sheet also gives 450–525.6 °L. Organic malt. The product page marks the name as a registered trademark.
+sources:
+  - url: https://www.castlemalting.com/CastleMaltingMaltSpecification.asp?Command=SpecificationShow&SpecificationID=206&Language=English&FileType=PDF
+    title: Castle Malting Château Black Nature - Specification
+    publisher: La Malterie du Château SA
+    document_version: Crop year 2025
+    retrieved: "2026-11-26"
+  - url: https://www.castlemalting.com/MaltInfo/?CHATEAU-BLACK-NATURE-English
+    title: Castle Malting Château Black Nature - product page
+    publisher: La Malterie du Château SA
+    retrieved: "2026-11-26"
+verified: true

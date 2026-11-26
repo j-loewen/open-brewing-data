@@ -1,0 +1,24 @@
+name: Château Spelt Malt
+aliases:
+  - Chateau Spelt Malt
+type: grain
+grain_group: base
+raw_material: spelt
+country: BE
+color: { min: 3, max: 7, unit: EBC }
+yield_fine_grind: { min: 79.5, unit: "%" }
+moisture: { max: 6, unit: "%" }
+protein: { max: 17, unit: "%" }
+max_in_batch: { max: 15, unit: "%" }
+notes: The sheet also gives 1.7–3.2 °L.
+sources:
+  - url: https://www.castlemalting.com/CastleMaltingMaltSpecification.asp?Command=SpecificationShow&SpecificationID=220&Language=English&FileType=PDF
+    title: Castle Malting Château Spelt Malt - Specification
+    publisher: La Malterie du Château SA
+    document_version: Crop year 2025
+    retrieved: "2026-11-26"
+  - url: https://www.castlemalting.com/MaltInfo/?CHATEAU-SPELT-MALT-English
+    title: Castle Malting Château Spelt Malt - product page
+    publisher: La Malterie du Château SA
+    retrieved: "2026-11-26"
+verified: true

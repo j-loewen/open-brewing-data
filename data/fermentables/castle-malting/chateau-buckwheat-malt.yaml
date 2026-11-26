@@ -1,0 +1,24 @@
+name: Château Buckwheat Malt
+aliases:
+  - Chateau Buckwheat Malt
+type: grain
+grain_group: specialty
+raw_material: buckwheat
+country: BE
+color: { min: 4, max: 9, unit: EBC }
+moisture: { max: 8, unit: "%" }
+protein: { min: 9, max: 11, unit: "%" }
+max_in_batch: { max: 40, unit: "%" }
+enzyme_activity: none
+notes: The product page states that it has no diastatic power. The sheet gives no extract. The sheet also gives 2.1–3.9 °L.
+sources:
+  - url: https://www.castlemalting.com/CastleMaltingMaltSpecification.asp?Command=SpecificationShow&SpecificationID=201&Language=English&FileType=PDF
+    title: Castle Malting Château Buckwheat Malt - Specification
+    publisher: La Malterie du Château SA
+    document_version: Crop year 2025
+    retrieved: "2026-11-26"
+  - url: https://www.castlemalting.com/MaltInfo/?CHATEAU-BUCKWHEAT-MALT-English
+    title: Castle Malting Château Buckwheat Malt - product page
+    publisher: La Malterie du Château SA
+    retrieved: "2026-11-26"
+verified: true

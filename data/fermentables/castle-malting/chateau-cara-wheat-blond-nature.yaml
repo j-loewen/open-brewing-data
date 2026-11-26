@@ -1,0 +1,23 @@
+name: Château Cara Wheat Blond Nature
+aliases:
+  - Chateau Cara Wheat Blond Nature
+type: grain
+grain_group: caramel
+raw_material: wheat
+country: BE
+color: { min: 10, max: 20, unit: EBC }
+yield_fine_grind: { min: 68, unit: "%" }
+moisture: { max: 8, unit: "%" }
+max_in_batch: { max: 30, unit: "%" }
+notes: The sheet also gives 4.3–8.1 °L. Organic malt.
+sources:
+  - url: https://www.castlemalting.com/CastleMaltingMaltSpecification.asp?Command=SpecificationShow&SpecificationID=237&Language=English&FileType=PDF
+    title: Castle Malting Château Cara Wheat Blond Nature - Specification
+    publisher: La Malterie du Château SA
+    document_version: Crop year 2025
+    retrieved: "2026-11-26"
+  - url: https://www.castlemalting.com/MaltInfo/?CHATEAU-CARA-WHEAT-BLOND-NATURE-English
+    title: Castle Malting Château Cara Wheat Blond Nature - product page
+    publisher: La Malterie du Château SA
+    retrieved: "2026-11-26"
+verified: true

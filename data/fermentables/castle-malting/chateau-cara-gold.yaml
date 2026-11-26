@@ -1,0 +1,24 @@
+name: Château Cara Gold
+aliases:
+  - Chateau Cara Gold
+type: grain
+grain_group: caramel
+raw_material: barley
+country: BE
+color: { min: 110, max: 130, unit: EBC }
+yield_fine_grind: { min: 75, unit: "%" }
+moisture: { max: 6, unit: "%" }
+wort_ph: { max: 6, unit: pH }
+max_in_batch: { max: 20, unit: "%" }
+notes: The sheet also gives 41.8–49.3 °L. The product page marks the name as a registered trademark.
+sources:
+  - url: https://www.castlemalting.com/CastleMaltingMaltSpecification.asp?Command=SpecificationShow&SpecificationID=181&Language=English&FileType=PDF
+    title: Castle Malting Château Cara Gold - Specification
+    publisher: La Malterie du Château SA
+    document_version: Crop year 2025
+    retrieved: "2026-11-26"
+  - url: https://www.castlemalting.com/MaltInfo/?CHATEAU-CARA-GOLD-English
+    title: Castle Malting Château Cara Gold - product page
+    publisher: La Malterie du Château SA
+    retrieved: "2026-11-26"
+verified: true

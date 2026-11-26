@@ -1,0 +1,32 @@
+name: Château Diastatic
+aliases:
+  - Chateau Diastatic
+type: grain
+grain_group: base
+raw_material: barley
+country: BE
+color: { min: 2.5, max: 4, unit: EBC }
+yield_fine_grind: { min: 80, unit: "%" }
+fine_coarse_difference: { min: 1, max: 2.5, unit: "%" }
+moisture: { max: 5, unit: "%" }
+protein: { max: 11.5, unit: "%" }
+soluble_protein: { min: 3.5, max: 4.8, unit: "%" }
+kolbach_index: { min: 35, max: 48, unit: "%" }
+diastatic_power: { min: 350, unit: WK }
+friability: { min: 80, unit: "%" }
+glassy: { max: 2.5, unit: "%" }
+viscosity: { max: 1.6, unit: mPa-s }
+saccharification_time: { max: 15, unit: min }
+max_in_batch: { max: 30, unit: "%" }
+notes: The sheet also gives 1.4–2 °L.
+sources:
+  - url: https://www.castlemalting.com/CastleMaltingMaltSpecification.asp?Command=SpecificationShow&SpecificationID=191&Language=English&FileType=PDF
+    title: Castle Malting Château Diastatic - Specification
+    publisher: La Malterie du Château SA
+    document_version: Crop year 2025
+    retrieved: "2026-11-26"
+  - url: https://www.castlemalting.com/MaltInfo/?CHATEAU-DIASTATIC-English
+    title: Castle Malting Château Diastatic - product page
+    publisher: La Malterie du Château SA
+    retrieved: "2026-11-26"
+verified: true

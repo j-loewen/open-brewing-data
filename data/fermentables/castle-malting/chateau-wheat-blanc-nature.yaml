@@ -1,0 +1,26 @@
+name: Château Wheat Blanc Nature
+aliases:
+  - Chateau Wheat Blanc Nature
+generic: wheat-malt-belgium
+type: grain
+grain_group: base
+raw_material: wheat
+country: BE
+color: { max: 5, unit: EBC }
+yield_fine_grind: { min: 83, unit: "%" }
+moisture: { max: 5.5, unit: "%" }
+protein: { max: 13, unit: "%" }
+kolbach_index: { min: 34, max: 44, unit: "%" }
+max_in_batch: { max: 35, unit: "%" }
+notes: The sheet also gives max. 2.4 °L. Organic malt.
+sources:
+  - url: https://www.castlemalting.com/CastleMaltingMaltSpecification.asp?Command=SpecificationShow&SpecificationID=233&Language=English&FileType=PDF
+    title: Castle Malting Château Wheat Blanc Nature - Specification
+    publisher: La Malterie du Château SA
+    document_version: Crop year 2025
+    retrieved: "2026-11-26"
+  - url: https://www.castlemalting.com/MaltInfo/?CHATEAU-WHEAT-BLANC-NATURE-English
+    title: Castle Malting Château Wheat Blanc Nature - product page
+    publisher: La Malterie du Château SA
+    retrieved: "2026-11-26"
+verified: true

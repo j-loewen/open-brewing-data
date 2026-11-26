@@ -1,0 +1,25 @@
+name: Château Melano Nature
+aliases:
+  - Chateau Melano Nature
+generic: melanoiden-malt
+type: grain
+grain_group: specialty
+raw_material: barley
+country: BE
+color: { min: 75, max: 85, unit: EBC }
+yield_fine_grind: { min: 78, unit: "%" }
+moisture: { max: 4.5, unit: "%" }
+wort_ph: { max: 6, unit: pH }
+max_in_batch: { max: 20, unit: "%" }
+notes: The sheet also gives 28.7–32.4 °L. Organic malt. The product page marks the name as a registered trademark.
+sources:
+  - url: https://www.castlemalting.com/CastleMaltingMaltSpecification.asp?Command=SpecificationShow&SpecificationID=267&Language=English&FileType=PDF
+    title: Castle Malting Château Melano Nature - Specification
+    publisher: La Malterie du Château SA
+    document_version: Crop year 2025
+    retrieved: "2026-11-26"
+  - url: https://www.castlemalting.com/MaltInfo/?CHATEAU-MELANO-NATURE-English
+    title: Castle Malting Château Melano Nature - product page
+    publisher: La Malterie du Château SA
+    retrieved: "2026-11-26"
+verified: true

@@ -1,0 +1,23 @@
+name: Château Cara Terra
+aliases:
+  - Chateau Cara Terra
+type: grain
+grain_group: caramel
+raw_material: barley
+country: BE
+color: { min: 170, max: 220, unit: EBC }
+yield_fine_grind: { min: 74, unit: "%" }
+moisture: { max: 6, unit: "%" }
+max_in_batch: { max: 15, unit: "%" }
+notes: The sheet also gives 64.3–83.1 °L. The product page marks the name as a registered trademark.
+sources:
+  - url: https://www.castlemalting.com/CastleMaltingMaltSpecification.asp?Command=SpecificationShow&SpecificationID=265&Language=English&FileType=PDF
+    title: Castle Malting Château Cara Terra - Specification
+    publisher: La Malterie du Château SA
+    document_version: Crop year 2025
+    retrieved: "2026-11-26"
+  - url: https://www.castlemalting.com/MaltInfo/?CHATEAU-CARA-TERRA-English
+    title: Castle Malting Château Cara Terra - product page
+    publisher: La Malterie du Château SA
+    retrieved: "2026-11-26"
+verified: true

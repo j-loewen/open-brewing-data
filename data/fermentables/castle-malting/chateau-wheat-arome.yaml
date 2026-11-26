@@ -1,0 +1,24 @@
+name: Château Wheat Arome
+aliases:
+  - Chateau Wheat Arome
+type: grain
+grain_group: specialty
+raw_material: wheat
+country: BE
+color: { min: 80, max: 100, unit: EBC }
+yield_fine_grind: { min: 78, unit: "%" }
+moisture: { max: 5, unit: "%" }
+wort_ph: { max: 6, unit: pH }
+max_in_batch: { max: 25, unit: "%" }
+notes: The sheet also gives 30.6–38.1 °L. The product page marks the name as a registered trademark.
+sources:
+  - url: https://www.castlemalting.com/CastleMaltingMaltSpecification.asp?Command=SpecificationShow&SpecificationID=271&Language=English&FileType=PDF
+    title: Castle Malting Château Wheat Arome - Specification
+    publisher: La Malterie du Château SA
+    document_version: Crop year 2025
+    retrieved: "2026-11-26"
+  - url: https://www.castlemalting.com/MaltInfo/?CHATEAU-WHEAT-AROME-English
+    title: Castle Malting Château Wheat Arome - product page
+    publisher: La Malterie du Château SA
+    retrieved: "2026-11-26"
+verified: true

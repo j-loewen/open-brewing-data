@@ -1,0 +1,24 @@
+name: Château Cara Blond
+aliases:
+  - Chateau Cara Blond
+type: grain
+grain_group: caramel
+raw_material: barley
+country: BE
+color: { min: 17, max: 24, unit: EBC }
+yield_fine_grind: { min: 78, unit: "%" }
+moisture: { max: 8.5, unit: "%" }
+wort_ph: { max: 6, unit: pH }
+max_in_batch: { max: 30, unit: "%" }
+notes: The sheet also gives 6.9–9.6 °L. The product page marks the name as a registered trademark.
+sources:
+  - url: https://www.castlemalting.com/CastleMaltingMaltSpecification.asp?Command=SpecificationShow&SpecificationID=177&Language=English&FileType=PDF
+    title: Castle Malting Château Cara Blond - Specification
+    publisher: La Malterie du Château SA
+    document_version: Crop year 2025
+    retrieved: "2026-11-26"
+  - url: https://www.castlemalting.com/MaltInfo/?CHATEAU-CARA-BLOND-English
+    title: Castle Malting Château Cara Blond - product page
+    publisher: La Malterie du Château SA
+    retrieved: "2026-11-26"
+verified: true

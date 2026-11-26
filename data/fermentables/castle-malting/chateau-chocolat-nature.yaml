@@ -1,0 +1,24 @@
+name: Château Chocolat Nature
+aliases:
+  - Chateau Chocolat Nature
+generic: chocolate-malt
+type: grain
+grain_group: roasted
+raw_material: barley
+country: BE
+color: { min: 800, max: 1000, unit: EBC }
+yield_fine_grind: { min: 70, unit: "%" }
+moisture: { max: 4, unit: "%" }
+max_in_batch: { max: 7, unit: "%" }
+notes: The sheet also gives 300.6–375.6 °L. Organic malt. The product page marks the name as a registered trademark.
+sources:
+  - url: https://www.castlemalting.com/CastleMaltingMaltSpecification.asp?Command=SpecificationShow&SpecificationID=212&Language=English&FileType=PDF
+    title: Castle Malting Château Chocolat Nature - Specification
+    publisher: La Malterie du Château SA
+    document_version: Crop year 2025
+    retrieved: "2026-11-26"
+  - url: https://www.castlemalting.com/MaltInfo/?CHATEAU-CHOCOLAT-NATURE-English
+    title: Castle Malting Château Chocolat Nature - product page
+    publisher: La Malterie du Château SA
+    retrieved: "2026-11-26"
+verified: true

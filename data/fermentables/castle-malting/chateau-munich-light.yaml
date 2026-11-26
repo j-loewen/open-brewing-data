@@ -1,0 +1,32 @@
+name: Château Munich Light
+aliases:
+  - Chateau Munich Light
+generic: munich-malt
+type: grain
+grain_group: base
+raw_material: barley
+country: BE
+color: { min: 12, max: 18, unit: EBC }
+yield_fine_grind: { min: 80, unit: "%" }
+fine_coarse_difference: { max: 2.5, unit: "%" }
+moisture: { max: 4.5, unit: "%" }
+protein: { max: 11.5, unit: "%" }
+soluble_protein: { min: 3.5, max: 5, unit: "%" }
+diastatic_power: { min: 150, unit: WK }
+friability: { min: 80, unit: "%" }
+glassy: { max: 2.5, unit: "%" }
+viscosity: { max: 1.6, unit: mPa-s }
+saccharification_time: { max: 15, unit: min }
+max_in_batch: { max: 60, unit: "%" }
+notes: The sheet also gives 5.4–6.9 °L. The colour headline on the product page gives 13–18 EBC; the values here are from the specification table. Filtration normal. The product page marks the name as a registered trademark.
+sources:
+  - url: https://www.castlemalting.com/CastleMaltingMaltSpecification.asp?Command=SpecificationShow&SpecificationID=138&Language=English&FileType=PDF
+    title: Castle Malting Château Munich Light - Specification
+    publisher: La Malterie du Château SA
+    document_version: Crop year 2025
+    retrieved: "2026-11-26"
+  - url: https://www.castlemalting.com/MaltInfo/?CHATEAU-MUNICH-LIGHT-English
+    title: Castle Malting Château Munich Light - product page
+    publisher: La Malterie du Château SA
+    retrieved: "2026-11-26"
+verified: true

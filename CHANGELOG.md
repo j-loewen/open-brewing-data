@@ -27,6 +27,12 @@ new entries → minor, corrections → patch, renamed/removed fields or changed 
   diastatic power in Lintner); `max_in_batch` is the highest suggested usage rate. Extracts,
   flakes, flours and distilling malts are not included. The eight roasted products without an
   extract value are left out of BeerJSON.
+- Castle Malting (`producers/castle-malting`, La Malterie du Château SA) and 85 Château malts
+  from their specifications (crop 2025; three sheets are crop 2023/2024) in
+  `fermentables/castle-malting/`, each checked against the spec table on its product page:
+  51 conventional malts and 34 organic "Nature" malts. Bairds malts, distilling and whisky
+  malts and flakes are not included. Château Acid, Acid Nature and the two buckwheat malts have
+  no extract value and are left out of BeerJSON.
 - `enzyme_activity` accepts `very high`.
 - Aliases with Roman numerals for all "… Type N" products (e.g. `CARAFA III`); the rule is in CONTRIBUTING.md.
 

@@ -1,0 +1,28 @@
+name: Château Oat Nature
+aliases:
+  - Chateau Oat Nature
+  - Malt Château Oat Nature
+  - Malt Chateau Oat Nature
+generic: oats-malted
+type: grain
+grain_group: base
+raw_material: oats
+country: BE
+color: { max: 5, unit: EBC }
+yield_fine_grind: { min: 78.5, unit: "%" }
+moisture: { max: 7, unit: "%" }
+protein: { max: 17, unit: "%" }
+saccharification_time: { max: 60, unit: min }
+max_in_batch: { max: 15, unit: "%" }
+notes: The sheet also gives max. 2.4 °L. Organic malt. The product page marks the name as a registered trademark.
+sources:
+  - url: https://www.castlemalting.com/CastleMaltingMaltSpecification.asp?Command=SpecificationShow&SpecificationID=227&Language=English&FileType=PDF
+    title: Castle Malting Château Oat Nature - Specification
+    publisher: La Malterie du Château SA
+    document_version: Crop year 2025
+    retrieved: "2026-11-26"
+  - url: https://www.castlemalting.com/MaltInfo/?MALT-CHATEAU-OAT-NATURE-English
+    title: Castle Malting Château Oat Nature - product page
+    publisher: La Malterie du Château SA
+    retrieved: "2026-11-26"
+verified: true

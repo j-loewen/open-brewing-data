@@ -1,0 +1,29 @@
+name: Château Red Intense
+aliases:
+  - Chateau Red Intense
+type: grain
+grain_group: base
+raw_material: barley
+country: BE
+color: { min: 34, max: 38, unit: EBC }
+yield_fine_grind: { min: 78, unit: "%" }
+moisture: { max: 4.5, unit: "%" }
+protein: { min: 10, max: 13.5, unit: "%" }
+kolbach_index: { min: 35, max: 45, unit: "%" }
+diastatic_power: { min: 200, unit: WK }
+friability: { min: 80, unit: "%" }
+viscosity: { max: 1.6, unit: mPa-s }
+saccharification_time: { max: 20, unit: min }
+max_in_batch: { max: 100, unit: "%" }
+notes: The sheet also gives 13.3–14.8 °L. Beta-glucans max. 180 mg/l.
+sources:
+  - url: https://www.castlemalting.com/CastleMaltingMaltSpecification.asp?Command=SpecificationShow&SpecificationID=300&Language=English&FileType=PDF
+    title: Castle Malting Château Red Intense - Specification
+    publisher: La Malterie du Château SA
+    document_version: Crop year 2025
+    retrieved: "2026-11-26"
+  - url: https://www.castlemalting.com/MaltInfo/?CHATEAU-RED-INTENSE-English
+    title: Castle Malting Château Red Intense - product page
+    publisher: La Malterie du Château SA
+    retrieved: "2026-11-26"
+verified: true

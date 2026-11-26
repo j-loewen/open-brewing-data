@@ -1,0 +1,23 @@
+name: Château Cara Crystal Nature
+aliases:
+  - Chateau Cara Crystal Nature
+type: grain
+grain_group: caramel
+raw_material: barley
+country: BE
+color: { min: 140, max: 160, unit: EBC }
+yield_fine_grind: { min: 74, unit: "%" }
+moisture: { max: 6, unit: "%" }
+max_in_batch: { max: 15, unit: "%" }
+notes: The sheet also gives 53–60.6 °L. Organic malt.
+sources:
+  - url: https://www.castlemalting.com/CastleMaltingMaltSpecification.asp?Command=SpecificationShow&SpecificationID=276&Language=English&FileType=PDF
+    title: Castle Malting Château Cara Crystal Nature - Specification
+    publisher: La Malterie du Château SA
+    document_version: Crop year 2025
+    retrieved: "2026-11-26"
+  - url: https://www.castlemalting.com/MaltInfo/?CHATEAU-CARA-CRYSTAL-NATURE-English
+    title: Castle Malting Château Cara Crystal Nature - product page
+    publisher: La Malterie du Château SA
+    retrieved: "2026-11-26"
+verified: true

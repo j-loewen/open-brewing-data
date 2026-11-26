@@ -1,0 +1,25 @@
+name: Château Wheat Munich Light
+aliases:
+  - Chateau Wheat Munich Light
+type: grain
+grain_group: base
+raw_material: wheat
+country: BE
+color: { min: 14, max: 18, unit: EBC }
+yield_fine_grind: { min: 83, unit: "%" }
+moisture: { max: 5, unit: "%" }
+protein: { max: 14, unit: "%" }
+viscosity: { max: 1.85, unit: mPa-s }
+max_in_batch: { max: 30, unit: "%" }
+notes: The sheet also gives 5.8–7.3 °L.
+sources:
+  - url: https://www.castlemalting.com/CastleMaltingMaltSpecification.asp?Command=SpecificationShow&SpecificationID=195&Language=English&FileType=PDF
+    title: Castle Malting Château Wheat Munich Light - Specification
+    publisher: La Malterie du Château SA
+    document_version: Crop year 2025
+    retrieved: "2026-11-26"
+  - url: https://www.castlemalting.com/MaltInfo/?CHATEAU-WHEAT-MUNICH-LIGHT-16-EBC-English
+    title: Castle Malting Château Wheat Munich Light - product page
+    publisher: La Malterie du Château SA
+    retrieved: "2026-11-26"
+verified: true

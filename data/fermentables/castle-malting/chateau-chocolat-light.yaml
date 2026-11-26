@@ -1,0 +1,23 @@
+name: Château Chocolat Light
+aliases:
+  - Chateau Chocolat Light
+type: grain
+grain_group: roasted
+raw_material: barley
+country: BE
+color: { min: 550, max: 650, unit: EBC }
+yield_fine_grind: { min: 76, unit: "%" }
+moisture: { max: 4.5, unit: "%" }
+max_in_batch: { max: 7, unit: "%" }
+notes: The sheet also gives 206.8–244.3 °L. The product page marks the name as a registered trademark.
+sources:
+  - url: https://www.castlemalting.com/CastleMaltingMaltSpecification.asp?Command=SpecificationShow&SpecificationID=273&Language=English&FileType=PDF
+    title: Castle Malting Château Chocolat Light - Specification
+    publisher: La Malterie du Château SA
+    document_version: Crop year 2023
+    retrieved: "2026-11-26"
+  - url: https://www.castlemalting.com/MaltInfo/?CHATEAU-CHOCOLAT-LIGHT-English
+    title: Castle Malting Château Chocolat Light - product page
+    publisher: La Malterie du Château SA
+    retrieved: "2026-11-26"
+verified: true

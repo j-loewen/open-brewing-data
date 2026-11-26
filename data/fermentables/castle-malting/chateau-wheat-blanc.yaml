@@ -1,0 +1,28 @@
+name: Château Wheat Blanc
+aliases:
+  - Chateau Wheat Blanc
+generic: wheat-malt-belgium
+type: grain
+grain_group: base
+raw_material: wheat
+country: BE
+color: { max: 4.5, unit: EBC }
+yield_fine_grind: { min: 84.5, unit: "%" }
+moisture: { max: 5.5, unit: "%" }
+protein: { max: 13.2, unit: "%" }
+soluble_protein: { min: 4.5, max: 6, unit: "%" }
+viscosity: { max: 1.95, unit: mPa-s }
+wort_ph: { min: 5.8, max: 6.1, unit: pH }
+max_in_batch: { max: 35, unit: "%" }
+notes: The sheet also gives max. 2.2 °L. The colour headline on the product page gives max. 5.5 EBC; the values here are from the specification table. Postcoloration max. 7.0 EBC (3.2 °L); PDMS max. 5. The product page marks the name as a registered trademark.
+sources:
+  - url: https://www.castlemalting.com/CastleMaltingMaltSpecification.asp?Command=SpecificationShow&SpecificationID=135&Language=English&FileType=PDF
+    title: Castle Malting Château Wheat Blanc - Specification
+    publisher: La Malterie du Château SA
+    document_version: Crop year 2025
+    retrieved: "2026-11-26"
+  - url: https://www.castlemalting.com/MaltInfo/?CHATEAU-WHEAT-BLANC-English
+    title: Castle Malting Château Wheat Blanc - product page
+    publisher: La Malterie du Château SA
+    retrieved: "2026-11-26"
+verified: true

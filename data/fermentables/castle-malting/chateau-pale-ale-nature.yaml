@@ -1,0 +1,31 @@
+name: Château Pale Ale Nature
+aliases:
+  - Chateau Pale Ale Nature
+generic: pale-malt-2-row-belgium
+type: grain
+grain_group: base
+raw_material: barley
+country: BE
+color: { min: 7, max: 10, unit: EBC }
+yield_fine_grind: { min: 80, unit: "%" }
+fine_coarse_difference: { min: 0.8, max: 2.5, unit: "%" }
+moisture: { max: 4.5, unit: "%" }
+protein: { max: 11.5, unit: "%" }
+soluble_protein: { min: 3.5, max: 4.8, unit: "%" }
+kolbach_index: { min: 35, max: 48, unit: "%" }
+diastatic_power: { min: 200, unit: WK }
+friability: { min: 80, unit: "%" }
+viscosity: { max: 1.6, unit: mPa-s }
+max_in_batch: { max: 100, unit: "%" }
+notes: The sheet also gives 3.2–4.3 °L. Filtration normal. Organic malt.
+sources:
+  - url: https://www.castlemalting.com/CastleMaltingMaltSpecification.asp?Command=SpecificationShow&SpecificationID=208&Language=English&FileType=PDF
+    title: Castle Malting Château Pale Ale Nature - Specification
+    publisher: La Malterie du Château SA
+    document_version: Crop year 2025
+    retrieved: "2026-11-26"
+  - url: https://www.castlemalting.com/MaltInfo/?CHATEAU-PALE-ALE-NATURE-English
+    title: Castle Malting Château Pale Ale Nature - product page
+    publisher: La Malterie du Château SA
+    retrieved: "2026-11-26"
+verified: true

@@ -1,0 +1,29 @@
+name: Château Smoked
+aliases:
+  - Chateau Smoked
+generic: smoked-malt
+type: grain
+grain_group: smoked
+raw_material: barley
+country: BE
+color: { min: 2.9, max: 12, unit: EBC }
+yield_fine_grind: { min: 77, unit: "%" }
+moisture: { max: 5, unit: "%" }
+protein: { max: 11.5, unit: "%" }
+diastatic_power: { min: 250, unit: WK }
+friability: { min: 75, unit: "%" }
+glassy: { max: 3, unit: "%" }
+viscosity: { max: 1.6, unit: mPa-s }
+max_in_batch: { max: 15, unit: "%" }
+notes: The sheet also gives 1.6–5 °L. Phenols 3–15 ppm.
+sources:
+  - url: https://www.castlemalting.com/CastleMaltingMaltSpecification.asp?Command=SpecificationShow&SpecificationID=217&Language=English&FileType=PDF
+    title: Castle Malting Château Smoked - Specification
+    publisher: La Malterie du Château SA
+    document_version: Crop year 2025
+    retrieved: "2026-11-26"
+  - url: https://www.castlemalting.com/MaltInfo/?CHATEAU-SMOKED-English
+    title: Castle Malting Château Smoked - product page
+    publisher: La Malterie du Château SA
+    retrieved: "2026-11-26"
+verified: true

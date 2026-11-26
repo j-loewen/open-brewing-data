@@ -1,0 +1,23 @@
+name: Château Cara Belgium
+aliases:
+  - Chateau Cara Belgium
+type: grain
+grain_group: caramel
+raw_material: barley
+country: BE
+color: { min: 30, max: 35, unit: EBC }
+yield_fine_grind: { min: 76, unit: "%" }
+moisture: { max: 8, unit: "%" }
+max_in_batch: { max: 30, unit: "%" }
+notes: The sheet also gives 11.8–13.7 °L.
+sources:
+  - url: https://www.castlemalting.com/CastleMaltingMaltSpecification.asp?Command=SpecificationShow&SpecificationID=261&Language=English&FileType=PDF
+    title: Castle Malting Château Cara Belgium - Specification
+    publisher: La Malterie du Château SA
+    document_version: Crop year 2025
+    retrieved: "2026-11-26"
+  - url: https://www.castlemalting.com/MaltInfo/?CHATEAU-CARA-BELGA-English
+    title: Castle Malting Château Cara Belgium - product page
+    publisher: La Malterie du Château SA
+    retrieved: "2026-11-26"
+verified: true

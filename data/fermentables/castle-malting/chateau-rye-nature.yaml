@@ -1,0 +1,28 @@
+name: Château Rye Nature
+aliases:
+  - Chateau Rye Nature
+  - Malt Château Rye Nature
+  - Malt Chateau Rye Nature
+generic: rye-malt
+type: grain
+grain_group: base
+raw_material: rye
+country: BE
+color: { min: 3, max: 8, unit: EBC }
+yield_fine_grind: { min: 81, unit: "%" }
+moisture: { max: 6, unit: "%" }
+protein: { max: 11, unit: "%" }
+glassy: { max: 3, unit: "%" }
+max_in_batch: { max: 30, unit: "%" }
+notes: The sheet also gives 1.7–3.6 °L. The colour headline on the product page gives 4–10 EBC; the values here are from the specification table. Organic malt. The product page marks the name as a registered trademark.
+sources:
+  - url: https://www.castlemalting.com/CastleMaltingMaltSpecification.asp?Command=SpecificationShow&SpecificationID=228&Language=English&FileType=PDF
+    title: Castle Malting Château Rye Nature - Specification
+    publisher: La Malterie du Château SA
+    document_version: Crop year 2025
+    retrieved: "2026-11-26"
+  - url: https://www.castlemalting.com/MaltInfo/?MALT-CHATEAU-RYE-NATURE-English
+    title: Castle Malting Château Rye Nature - product page
+    publisher: La Malterie du Château SA
+    retrieved: "2026-11-26"
+verified: true

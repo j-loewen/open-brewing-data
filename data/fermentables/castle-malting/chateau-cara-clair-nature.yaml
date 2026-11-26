@@ -1,0 +1,26 @@
+name: Château Cara Clair Nature
+aliases:
+  - Chateau Cara Clair Nature
+generic: cara-pils-dextrine
+type: grain
+grain_group: caramel
+raw_material: barley
+country: BE
+color: { max: 9, unit: EBC }
+yield_fine_grind: { min: 78, unit: "%" }
+moisture: { max: 8.5, unit: "%" }
+protein: { max: 11.5, unit: "%" }
+wort_ph: { max: 6, unit: pH }
+max_in_batch: { max: 30, unit: "%" }
+notes: The sheet also gives max. 3.94 °L. Organic malt.
+sources:
+  - url: https://www.castlemalting.com/CastleMaltingMaltSpecification.asp?Command=SpecificationShow&SpecificationID=252&Language=English&FileType=PDF
+    title: Castle Malting Château Cara Clair Nature - Specification
+    publisher: La Malterie du Château SA
+    document_version: Crop year 2025
+    retrieved: "2026-11-26"
+  - url: https://www.castlemalting.com/MaltInfo/?CHATEAU-CARA-CLAIR-NATURE-English
+    title: Castle Malting Château Cara Clair Nature - product page
+    publisher: La Malterie du Château SA
+    retrieved: "2026-11-26"
+verified: true

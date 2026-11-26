@@ -1,0 +1,24 @@
+name: Château Roasted Barley
+aliases:
+  - Chateau Roasted Barley
+generic: roasted-barley
+type: grain
+grain_group: roasted
+raw_material: barley
+country: BE
+color: { min: 1200, unit: EBC }
+yield_fine_grind: { min: 65, unit: "%" }
+moisture: { max: 3, unit: "%" }
+max_in_batch: { max: 10, unit: "%" }
+notes: The sheet also gives min. 450.6 °L.
+sources:
+  - url: https://www.castlemalting.com/CastleMaltingMaltSpecification.asp?Command=SpecificationShow&SpecificationID=199&Language=English&FileType=PDF
+    title: Castle Malting Château Roasted Barley - Specification
+    publisher: La Malterie du Château SA
+    document_version: Crop year 2025
+    retrieved: "2026-11-26"
+  - url: https://www.castlemalting.com/MaltInfo/?CHATEAU-ROASTED-BARLEY-English
+    title: Castle Malting Château Roasted Barley - product page
+    publisher: La Malterie du Château SA
+    retrieved: "2026-11-26"
+verified: true

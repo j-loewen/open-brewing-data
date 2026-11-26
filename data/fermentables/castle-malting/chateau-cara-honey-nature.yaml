@@ -1,0 +1,23 @@
+name: Château Cara Honey Nature
+aliases:
+  - Chateau Cara Honey Nature
+type: grain
+grain_group: caramel
+raw_material: barley
+country: BE
+color: { min: 60, max: 80, unit: EBC }
+yield_fine_grind: { min: 75, unit: "%" }
+moisture: { max: 6.5, unit: "%" }
+max_in_batch: { max: 20, unit: "%" }
+notes: The sheet also gives 23.1–30.5 °L. Organic malt.
+sources:
+  - url: https://www.castlemalting.com/CastleMaltingMaltSpecification.asp?Command=SpecificationShow&SpecificationID=288&Language=English&FileType=PDF
+    title: Castle Malting Château Cara Honey Nature - Specification
+    publisher: La Malterie du Château SA
+    document_version: Crop year 2025
+    retrieved: "2026-11-26"
+  - url: https://www.castlemalting.com/MaltInfo/?CHATEAU-CARA-HONEY-NATURE-English
+    title: Castle Malting Château Cara Honey Nature - product page
+    publisher: La Malterie du Château SA
+    retrieved: "2026-11-26"
+verified: true

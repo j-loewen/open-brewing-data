@@ -1,0 +1,24 @@
+name: Château Biscuit Nature
+aliases:
+  - Chateau Biscuit Nature
+generic: biscuit-malt
+type: grain
+grain_group: roasted
+raw_material: barley
+country: BE
+color: { min: 45, max: 55, unit: EBC }
+yield_fine_grind: { min: 76, unit: "%" }
+moisture: { max: 4.5, unit: "%" }
+max_in_batch: { max: 25, unit: "%" }
+notes: The sheet also gives 17.4–21.2 °L. Organic malt.
+sources:
+  - url: https://www.castlemalting.com/CastleMaltingMaltSpecification.asp?Command=SpecificationShow&SpecificationID=205&Language=English&FileType=PDF
+    title: Castle Malting Château Biscuit Nature - Specification
+    publisher: La Malterie du Château SA
+    document_version: Crop year 2025
+    retrieved: "2026-11-26"
+  - url: https://www.castlemalting.com/MaltInfo/?CHATEAU-BISCUIT-NATURE-English
+    title: Castle Malting Château Biscuit Nature - product page
+    publisher: La Malterie du Château SA
+    retrieved: "2026-11-26"
+verified: true

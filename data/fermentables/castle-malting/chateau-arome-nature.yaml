@@ -1,0 +1,25 @@
+name: Château Arome Nature
+aliases:
+  - Chateau Arome Nature
+generic: aromatic-malt
+type: grain
+grain_group: specialty
+raw_material: barley
+country: BE
+color: { min: 95, max: 105, unit: EBC }
+yield_fine_grind: { min: 78, unit: "%" }
+moisture: { max: 4.5, unit: "%" }
+wort_ph: { max: 6, unit: pH }
+max_in_batch: { max: 20, unit: "%" }
+notes: The sheet also gives 36.2–39.6 °L. Organic malt.
+sources:
+  - url: https://www.castlemalting.com/CastleMaltingMaltSpecification.asp?Command=SpecificationShow&SpecificationID=270&Language=English&FileType=PDF
+    title: Castle Malting Château Arome Nature - Specification
+    publisher: La Malterie du Château SA
+    document_version: Crop year 2025
+    retrieved: "2026-11-26"
+  - url: https://www.castlemalting.com/MaltInfo/?CHATEAU-AROME-NATURE-English
+    title: Castle Malting Château Arome Nature - product page
+    publisher: La Malterie du Château SA
+    retrieved: "2026-11-26"
+verified: true

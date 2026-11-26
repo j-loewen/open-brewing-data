@@ -1,0 +1,34 @@
+name: Château Pilsen Nature
+aliases:
+  - Chateau Pilsen Nature
+generic: pilsner-2-row-belgium
+type: grain
+grain_group: base
+raw_material: barley
+country: BE
+color: { max: 4, unit: EBC }
+yield_fine_grind: { min: 81.5, unit: "%" }
+fine_coarse_difference: { min: 0.8, max: 2.5, unit: "%" }
+moisture: { max: 4.5, unit: "%" }
+protein: { max: 11.5, unit: "%" }
+soluble_protein: { min: 3.5, max: 4.8, unit: "%" }
+kolbach_index: { min: 35, max: 48, unit: "%" }
+diastatic_power: { min: 250, unit: WK }
+friability: { min: 80, unit: "%" }
+glassy: { max: 2.5, unit: "%" }
+viscosity: { max: 1.6, unit: mPa-s }
+saccharification_time: { max: 15, unit: min }
+wort_ph: { min: 5.6, max: 6.1, unit: pH }
+max_in_batch: { max: 100, unit: "%" }
+notes: The sheet also gives max. 2.1 °L. The colour headline on the product page gives 3–3.5 EBC; the values here are from the specification table. Postcoloration max. 7.0 EBC (3.2 °L); beta-glucans max. 250 mg/l; PDMS max. 5; calibration above 2.5 mm min. 90 %, rejected max. 2 %; filtration normal, clear wort. Organic malt. The product page marks the name as a registered trademark.
+sources:
+  - url: https://www.castlemalting.com/CastleMaltingMaltSpecification.asp?Command=SpecificationShow&SpecificationID=186&Language=English&FileType=PDF
+    title: Castle Malting Château Pilsen Nature - Specification
+    publisher: La Malterie du Château SA
+    document_version: Crop year 2025
+    retrieved: "2026-11-26"
+  - url: https://www.castlemalting.com/MaltInfo/?CHATEAU-PILSEN-NATURE-English
+    title: Castle Malting Château Pilsen Nature - product page
+    publisher: La Malterie du Château SA
+    retrieved: "2026-11-26"
+verified: true

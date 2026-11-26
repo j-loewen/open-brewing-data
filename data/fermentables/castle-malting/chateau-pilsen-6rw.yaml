@@ -1,0 +1,32 @@
+name: Château Pilsen 6RW
+aliases:
+  - Chateau Pilsen 6RW
+type: grain
+grain_group: base
+raw_material: barley
+country: BE
+color: { max: 4, unit: EBC }
+yield_fine_grind: { min: 79, unit: "%" }
+moisture: { max: 4.5, unit: "%" }
+protein: { max: 11.5, unit: "%" }
+soluble_protein: { max: 4.9, unit: "%" }
+kolbach_index: { min: 35, max: 46, unit: "%" }
+diastatic_power: { min: 300, unit: WK }
+friability: { min: 80, unit: "%" }
+glassy: { max: 2, unit: "%" }
+viscosity: { max: 1.6, unit: mPa-s }
+saccharification_time: { max: 15, unit: min }
+wort_ph: { max: 6.3, unit: pH }
+max_in_batch: { max: 50, unit: "%" }
+notes: Made from six-row winter barley. The sheet also gives max. 2 °L. Postcoloration max. 7.0 EBC; beta-glucans max. 220 mg/l; PDMS max. 5; calibration above 2.5 mm min. 90 %, rejected max. 2 %; filtration normal, clear wort.
+sources:
+  - url: https://www.castlemalting.com/CastleMaltingMaltSpecification.asp?Command=SpecificationShow&SpecificationID=134&Language=English&FileType=PDF
+    title: Castle Malting Château Pilsen 6RW - Specification
+    publisher: La Malterie du Château SA
+    document_version: Crop year 2025
+    retrieved: "2026-11-26"
+  - url: https://www.castlemalting.com/MaltInfo/?CHATEAU-PILSEN-6RW-English
+    title: Castle Malting Château Pilsen 6RW - product page
+    publisher: La Malterie du Château SA
+    retrieved: "2026-11-26"
+verified: true

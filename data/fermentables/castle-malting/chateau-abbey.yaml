@@ -1,0 +1,26 @@
+name: Château Abbey
+aliases:
+  - Chateau Abbey
+  - Château Monastique
+  - Chateau Monastique
+type: grain
+grain_group: specialty
+raw_material: barley
+country: BE
+color: { min: 41, max: 49, unit: EBC }
+yield_fine_grind: { min: 78, unit: "%" }
+moisture: { max: 4.5, unit: "%" }
+wort_ph: { max: 6, unit: pH }
+max_in_batch: { max: 25, unit: "%" }
+notes: Sold as Château Monastique in the US. The sheet also gives 15.9–18.9 °L. The product page marks the name as a registered trademark.
+sources:
+  - url: https://www.castlemalting.com/CastleMaltingMaltSpecification.asp?Command=SpecificationShow&SpecificationID=137&Language=English&FileType=PDF
+    title: Castle Malting Château Abbey - Specification
+    publisher: La Malterie du Château SA
+    document_version: Crop year 2025
+    retrieved: "2026-11-26"
+  - url: https://www.castlemalting.com/MaltInfo/?CHATEAU-ABBEY-English
+    title: Castle Malting Château Abbey - product page
+    publisher: La Malterie du Château SA
+    retrieved: "2026-11-26"
+verified: true

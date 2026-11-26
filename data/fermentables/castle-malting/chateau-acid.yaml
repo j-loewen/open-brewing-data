@@ -1,0 +1,24 @@
+name: Château Acid
+aliases:
+  - Chateau Acid
+generic: acid-malt
+type: grain
+grain_group: specialty
+raw_material: barley
+country: BE
+color: { min: 6, max: 16, unit: EBC }
+moisture: { max: 10, unit: "%" }
+protein: { max: 11.5, unit: "%" }
+wort_ph: { max: 5, unit: pH }
+notes: The sheet gives no extract and no usage rate. The sheet also gives 2.8–6.6 °L. The colour headline on the product page gives 6–13 EBC; the values here are from the specification table. Acidity min. 40 %.
+sources:
+  - url: https://www.castlemalting.com/CastleMaltingMaltSpecification.asp?Command=SpecificationShow&SpecificationID=143&Language=English&FileType=PDF
+    title: Castle Malting Château Acid - Specification
+    publisher: La Malterie du Château SA
+    document_version: Crop year 2025
+    retrieved: "2026-11-26"
+  - url: https://www.castlemalting.com/MaltInfo/?CHATEAU-ACID-English
+    title: Castle Malting Château Acid - product page
+    publisher: La Malterie du Château SA
+    retrieved: "2026-11-26"
+verified: true

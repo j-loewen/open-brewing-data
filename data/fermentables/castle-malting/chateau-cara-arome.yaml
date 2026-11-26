@@ -1,0 +1,23 @@
+name: Château Cara Arome
+aliases:
+  - Chateau Cara Arome
+type: grain
+grain_group: caramel
+raw_material: barley
+country: BE
+color: { min: 80, max: 100, unit: EBC }
+yield_fine_grind: { min: 75, unit: "%" }
+moisture: { max: 6.5, unit: "%" }
+max_in_batch: { max: 15, unit: "%" }
+notes: The sheet also gives 30.5–38.1 °L.
+sources:
+  - url: https://www.castlemalting.com/CastleMaltingMaltSpecification.asp?Command=SpecificationShow&SpecificationID=263&Language=English&FileType=PDF
+    title: Castle Malting Château Cara Arome - Specification
+    publisher: La Malterie du Château SA
+    document_version: Crop year 2025
+    retrieved: "2026-11-26"
+  - url: https://www.castlemalting.com/MaltInfo/?CHATEAU-CARA-AROME-English
+    title: Castle Malting Château Cara Arome - product page
+    publisher: La Malterie du Château SA
+    retrieved: "2026-11-26"
+verified: true

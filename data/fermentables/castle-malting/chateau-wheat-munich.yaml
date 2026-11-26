@@ -1,0 +1,25 @@
+name: Château Wheat Munich
+aliases:
+  - Chateau Wheat Munich
+type: grain
+grain_group: base
+raw_material: wheat
+country: BE
+color: { min: 21, max: 28, unit: EBC }
+yield_fine_grind: { min: 83, unit: "%" }
+moisture: { max: 5, unit: "%" }
+protein: { max: 14, unit: "%" }
+viscosity: { max: 1.85, unit: mPa-s }
+max_in_batch: { max: 30, unit: "%" }
+notes: The sheet also gives 8.4–11.1 °L. The product page marks the name as a registered trademark.
+sources:
+  - url: https://www.castlemalting.com/CastleMaltingMaltSpecification.asp?Command=SpecificationShow&SpecificationID=236&Language=English&FileType=PDF
+    title: Castle Malting Château Wheat Munich - Specification
+    publisher: La Malterie du Château SA
+    document_version: Crop year 2025
+    retrieved: "2026-11-26"
+  - url: https://www.castlemalting.com/MaltInfo/?CHATEAU-WHEAT-MUNICH-25-English
+    title: Castle Malting Château Wheat Munich - product page
+    publisher: La Malterie du Château SA
+    retrieved: "2026-11-26"
+verified: true

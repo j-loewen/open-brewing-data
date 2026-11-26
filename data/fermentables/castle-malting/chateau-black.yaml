@@ -1,0 +1,24 @@
+name: Château Black
+aliases:
+  - Chateau Black
+generic: black-patent-malt
+type: grain
+grain_group: roasted
+raw_material: barley
+country: BE
+color: { min: 1200, max: 1500, unit: EBC }
+yield_fine_grind: { min: 70, unit: "%" }
+moisture: { max: 4, unit: "%" }
+max_in_batch: { max: 6, unit: "%" }
+notes: The sheet also gives 450.6–563.1 °L.
+sources:
+  - url: https://www.castlemalting.com/CastleMaltingMaltSpecification.asp?Command=SpecificationShow&SpecificationID=185&Language=English&FileType=PDF
+    title: Castle Malting Château Black - Specification
+    publisher: La Malterie du Château SA
+    document_version: Crop year 2025
+    retrieved: "2026-11-26"
+  - url: https://www.castlemalting.com/MaltInfo/?CHATEAU-BLACK-English
+    title: Castle Malting Château Black - product page
+    publisher: La Malterie du Château SA
+    retrieved: "2026-11-26"
+verified: true

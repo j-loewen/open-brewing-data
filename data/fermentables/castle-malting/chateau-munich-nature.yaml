@@ -1,0 +1,25 @@
+name: Château Munich Nature
+aliases:
+  - Chateau Munich Nature
+generic: munich-malt
+type: grain
+grain_group: base
+raw_material: barley
+country: BE
+color: { min: 21, max: 28, unit: EBC }
+yield_fine_grind: { min: 80, unit: "%" }
+moisture: { max: 4.5, unit: "%" }
+protein: { max: 11.5, unit: "%" }
+max_in_batch: { max: 60, unit: "%" }
+notes: The sheet also gives 8.4–11.1 °L. Organic malt. The product page marks the name as a registered trademark.
+sources:
+  - url: https://www.castlemalting.com/CastleMaltingMaltSpecification.asp?Command=SpecificationShow&SpecificationID=200&Language=English&FileType=PDF
+    title: Castle Malting Château Munich Nature - Specification
+    publisher: La Malterie du Château SA
+    document_version: Crop year 2025
+    retrieved: "2026-11-26"
+  - url: https://www.castlemalting.com/MaltInfo/?CHATEAU-MUNICH-NATURE-English
+    title: Castle Malting Château Munich Nature - product page
+    publisher: La Malterie du Château SA
+    retrieved: "2026-11-26"
+verified: true

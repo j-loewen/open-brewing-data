@@ -10,5 +10,6 @@ outcome and the date here.
 | BESTMALZ | | | | |
 | Thomas Fawcett & Sons | | | | |
 | Briess | | | | |
+| Castle Malting | | | | |
 | Fermentis | | | | |
 | Lallemand | | | | |
