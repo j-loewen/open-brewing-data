@@ -11,5 +11,6 @@ outcome and the date here.
 | Thomas Fawcett & Sons | | | | |
 | Briess | | | | |
 | Castle Malting | | | | |
+| Great Western Malting | | | | |
 | Fermentis | | | | |
 | Lallemand | | | | |

@@ -1,0 +1,22 @@
+name: Brumalt
+generic: brumalt
+type: grain
+grain_group: specialty
+raw_material: barley
+country: US
+color: { min: 15, max: 25, unit: SRM }
+yield_fine_grind: { typical: 80, unit: "%" }
+moisture: { typical: 6.5, unit: "%" }
+protein: { typical: 12.5, unit: "%" }
+max_in_batch: { max: 15, unit: "%" }
+notes: Typical analysis (average values, not a specification). The sheet gives the extract without stating grind or basis.
+sources:
+  - url: https://www.greatwesternmalting.com/wp-content/uploads/2025/05/GWM-Sell-Sheet-Brumalt.pdf
+    title: Great Western Malting Brumalt - sell sheet
+    publisher: Great Western Malting
+    retrieved: "2026-11-26"
+  - url: https://www.greatwesternmalting.com/product/brumalt/
+    title: Great Western Malting Brumalt - product page
+    publisher: Great Western Malting
+    retrieved: "2026-11-26"
+verified: true

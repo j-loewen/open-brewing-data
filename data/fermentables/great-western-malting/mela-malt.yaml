@@ -1,0 +1,22 @@
+name: Mela Malt
+generic: melanoiden-malt
+type: grain
+grain_group: specialty
+raw_material: barley
+country: US
+color: { min: 25, max: 35, unit: SRM }
+yield_fine_grind: { typical: 80, unit: "%" }
+moisture: { typical: 4, unit: "%" }
+protein: { typical: 12.5, unit: "%" }
+max_in_batch: { max: 40, unit: "%" }
+notes: Typical analysis (average values, not a specification). The sheet gives the extract without stating grind or basis.
+sources:
+  - url: https://www.greatwesternmalting.com/wp-content/uploads/2025/05/GWM-Sell-Sheet-Mela.pdf
+    title: Great Western Malting Mela Malt - sell sheet
+    publisher: Great Western Malting
+    retrieved: "2026-11-26"
+  - url: https://www.greatwesternmalting.com/product/mela-malt/
+    title: Great Western Malting Mela Malt - product page
+    publisher: Great Western Malting
+    retrieved: "2026-11-26"
+verified: true

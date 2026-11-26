@@ -1,0 +1,20 @@
+name: Crystal 15 Malt
+type: grain
+grain_group: caramel
+raw_material: barley
+country: US
+color: { min: 12, max: 18, unit: SRM }
+yield_fine_grind: { typical: 77, unit: "%" }
+moisture: { typical: 7.8, unit: "%" }
+max_in_batch: { max: 25, unit: "%" }
+notes: Made from Pacific Northwest barley. Typical analysis (average values, not a specification). The sheet gives the extract without stating grind or basis.
+sources:
+  - url: https://www.greatwesternmalting.com/wp-content/uploads/2025/06/GW-C15M-GWM-Sell-Sheet-Crystal-15.pdf
+    title: Great Western Malting Crystal 15 Malt - sell sheet
+    publisher: Great Western Malting
+    retrieved: "2026-11-26"
+  - url: https://www.greatwesternmalting.com/product/crystal-15-malt/
+    title: Great Western Malting Crystal 15 Malt - product page
+    publisher: Great Western Malting
+    retrieved: "2026-11-26"
+verified: true

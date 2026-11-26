@@ -1,0 +1,21 @@
+name: Low Color Wheat Malt
+type: grain
+grain_group: base
+raw_material: wheat
+country: US
+color: { max: 2, unit: SRM }
+yield_fine_grind: { typical: 85, unit: "%" }
+moisture: { typical: 5, unit: "%" }
+protein: { typical: 11.5, unit: "%" }
+max_in_batch: { max: 80, unit: "%" }
+notes: Typical analysis (average values, not a specification). The sheet gives the extract without stating grind or basis.
+sources:
+  - url: https://www.greatwesternmalting.com/wp-content/uploads/2025/05/GWM-Sell-Sheet-Low-Color-Wheat.pdf
+    title: Great Western Malting Low Color Wheat Malt - sell sheet
+    publisher: Great Western Malting
+    retrieved: "2026-11-26"
+  - url: https://www.greatwesternmalting.com/product/low-color-wheat/
+    title: Great Western Malting Low Color Wheat Malt - product page
+    publisher: Great Western Malting
+    retrieved: "2026-11-26"
+verified: true

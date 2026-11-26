@@ -1,0 +1,22 @@
+name: Light Munich Malt
+generic: munich-malt
+type: grain
+grain_group: base
+raw_material: barley
+country: US
+color: { min: 5, max: 7, unit: SRM }
+yield_fine_grind: { typical: 80, unit: "%" }
+moisture: { typical: 4, unit: "%" }
+protein: { typical: 12.5, unit: "%" }
+max_in_batch: { max: 100, unit: "%" }
+notes: Typical analysis (average values, not a specification). The sheet gives the extract without stating grind or basis. DP 80 (no unit given).
+sources:
+  - url: https://www.greatwesternmalting.com/wp-content/uploads/2025/05/GWM-Sell-Sheet-Light-Munich.pdf
+    title: Great Western Malting Light Munich Malt - sell sheet
+    publisher: Great Western Malting
+    retrieved: "2026-11-26"
+  - url: https://www.greatwesternmalting.com/product/light-munich/
+    title: Great Western Malting Light Munich Malt - product page
+    publisher: Great Western Malting
+    retrieved: "2026-11-26"
+verified: true

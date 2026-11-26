@@ -1,0 +1,22 @@
+name: Vienna Malt
+generic: vienna-malt
+type: grain
+grain_group: base
+raw_material: barley
+country: US
+color: { min: 3.5, max: 4.5, unit: SRM }
+yield_fine_grind: { typical: 80, unit: "%" }
+moisture: { typical: 4.2, unit: "%" }
+protein: { typical: 12.5, unit: "%" }
+max_in_batch: { max: 100, unit: "%" }
+notes: Typical analysis (average values, not a specification). The sheet gives the extract without stating grind or basis. DP 100 (no unit given).
+sources:
+  - url: https://www.greatwesternmalting.com/wp-content/uploads/2025/05/GWM-Sell-Sheet-Vienna.pdf
+    title: Great Western Malting Vienna Malt - sell sheet
+    publisher: Great Western Malting
+    retrieved: "2026-11-26"
+  - url: https://www.greatwesternmalting.com/product/vienna-malt/
+    title: Great Western Malting Vienna Malt - product page
+    publisher: Great Western Malting
+    retrieved: "2026-11-26"
+verified: true

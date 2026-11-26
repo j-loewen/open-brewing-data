@@ -33,6 +33,11 @@ new entries → minor, corrections → patch, renamed/removed fields or changed 
   51 conventional malts and 34 organic "Nature" malts. Bairds malts, distilling and whisky
   malts and flakes are not included. Château Acid, Acid Nature and the two buckwheat malts have
   no extract value and are left out of BeerJSON.
+- Great Western Malting (`producers/great-western-malting`) and 19 malts from their sell sheets
+  (typical analysis) in `fermentables/great-western-malting/`, checked against the product
+  pages. Colour in SRM; DP is in `notes` because the sheets give no unit. Distilling malts and
+  unmalted wheat are not included. Chit Malt (no readable sheet) and Dextra Pils have no
+  extract value and are left out of BeerJSON.
 - `enzyme_activity` accepts `very high`.
 - Aliases with Roman numerals for all "… Type N" products (e.g. `CARAFA III`); the rule is in CONTRIBUTING.md.
 

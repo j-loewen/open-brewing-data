@@ -1,0 +1,20 @@
+name: Pink Boots Malt
+type: grain
+grain_group: base
+raw_material: barley
+country: US
+color: { typical: 1.6, unit: SRM }
+yield_fine_grind: { typical: 83, unit: "%" }
+moisture: { typical: 4.5, unit: "%" }
+protein: { typical: 10.5, unit: "%" }
+notes: Limited-edition malt sold through Country Malt Group; the barley variety changes each year (the 2024 edition uses Odyssey). Typical analysis (average values, not a specification). The sheet gives the extract without stating grind or basis. PSY min. 400 LA/tonne, GN max. 0.5 g/tonne.
+sources:
+  - url: https://files-us-prod.cms.commerce.dynamics.com/cms/api/vrfhxzgvnl/binary/MA7ds0
+    title: Great Western Malting Pink Boots Malt - sell sheet
+    publisher: Great Western Malting
+    retrieved: "2026-11-26"
+  - url: https://www.greatwesternmalting.com/product/pink-boots-malt/
+    title: Great Western Malting Pink Boots Malt - product page
+    publisher: Great Western Malting
+    retrieved: "2026-11-26"
+verified: true

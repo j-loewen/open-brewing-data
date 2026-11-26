@@ -1,0 +1,22 @@
+name: Dextra Pils Malt
+aliases:
+  - Dextra Pils
+generic: cara-pils-dextrine
+type: grain
+grain_group: caramel
+raw_material: barley
+country: US
+color: { max: 1.5, unit: SRM }
+moisture: { typical: 7, unit: "%" }
+max_in_batch: { max: 5, unit: "%" }
+notes: Typical analysis (average values, not a specification). The product page marks Dextra Pils as a registered trademark.
+sources:
+  - url: https://www.greatwesternmalting.com/wp-content/uploads/2025/05/GWM-Sell-Sheet-Dextra-Malt.pdf
+    title: Great Western Malting Dextra Pils Malt - sell sheet
+    publisher: Great Western Malting
+    retrieved: "2026-11-26"
+  - url: https://www.greatwesternmalting.com/product/dextra-pils/
+    title: Great Western Malting Dextra Pils Malt - product page
+    publisher: Great Western Malting
+    retrieved: "2026-11-26"
+verified: true

@@ -1,0 +1,16 @@
+name: Chit Malt
+type: grain
+grain_group: specialty
+raw_material: barley
+country: US
+color: { typical: 2, unit: SRM }
+moisture: { typical: 5, unit: "%" }
+protein: { typical: 12, unit: "%" }
+max_in_batch: { max: 10, unit: "%" }
+notes: Values from the product page; its spec sheet could not be read. Typical analysis (average values, not a specification).
+sources:
+  - url: https://www.greatwesternmalting.com/product/chit-malt/
+    title: Great Western Malting Chit Malt - product page
+    publisher: Great Western Malting
+    retrieved: "2026-11-26"
+verified: true

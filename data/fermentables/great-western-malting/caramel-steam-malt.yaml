@@ -1,0 +1,20 @@
+name: Caramel Steam Malt
+type: grain
+grain_group: caramel
+raw_material: barley
+country: US
+color: { min: 35, max: 45, unit: SRM }
+yield_fine_grind: { typical: 77, unit: "%" }
+moisture: { typical: 4.5, unit: "%" }
+max_in_batch: { max: 20, unit: "%" }
+notes: Typical analysis (average values, not a specification). The sheet gives the extract without stating grind or basis.
+sources:
+  - url: https://www.greatwesternmalting.com/wp-content/uploads/2025/05/GWM-Sell-Sheet-Caramel-Steam.pdf
+    title: Great Western Malting Caramel Steam Malt - sell sheet
+    publisher: Great Western Malting
+    retrieved: "2026-11-26"
+  - url: https://www.greatwesternmalting.com/product/caramel-steam-malt/
+    title: Great Western Malting Caramel Steam Malt - product page
+    publisher: Great Western Malting
+    retrieved: "2026-11-26"
+verified: true

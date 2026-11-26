@@ -1,0 +1,22 @@
+name: White Wheat Malt
+generic: white-wheat-malt
+type: grain
+grain_group: base
+raw_material: wheat
+country: US
+color: { min: 3, max: 4.4, unit: SRM }
+yield_fine_grind: { typical: 86, unit: "%" }
+moisture: { typical: 5, unit: "%" }
+protein: { typical: 11.5, unit: "%" }
+max_in_batch: { max: 100, unit: "%" }
+notes: Made from Pacific Northwest wheat. Typical analysis (average values, not a specification). The sheet gives the extract without stating grind or basis. DP 135 (no unit given).
+sources:
+  - url: https://www.greatwesternmalting.com/wp-content/uploads/2025/05/GWM-Sell-Sheet-White-Wheat.pdf
+    title: Great Western Malting White Wheat Malt - sell sheet
+    publisher: Great Western Malting
+    retrieved: "2026-11-26"
+  - url: https://www.greatwesternmalting.com/product/white-wheat-malt/
+    title: Great Western Malting White Wheat Malt - product page
+    publisher: Great Western Malting
+    retrieved: "2026-11-26"
+verified: true
