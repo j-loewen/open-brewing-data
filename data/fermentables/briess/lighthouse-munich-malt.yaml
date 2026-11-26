@@ -1,0 +1,24 @@
+name: Lighthouse Munich Malt
+generic: munich-malt
+type: grain
+grain_group: base
+raw_material: barley
+country: US
+color: { typical: 6, unit: SRM }
+yield_fine_grind: { typical: 80, unit: "%" }
+moisture: { typical: 3.5, unit: "%" }
+protein: { typical: 11.7, unit: "%" }
+diastatic_power: { typical: 85, unit: Lintner }
+max_in_batch: { max: 100, unit: "%" }
+notes: Typical analysis (average values, not a specification). S/T 42.0, alpha amylase 45, mealy/half/glassy 100 / 0 / 0 %, plump 80 %, thru 2 %. The sheet marks Lighthouse as a trademark.
+sources:
+  - url: https://brewingwithbriess.com/wp-content/uploads/documents/Briess-PISB-Lighthouse-Munich-Malt-040524.pdf
+    title: Briess Lighthouse Munich Malt - Product Information Sheet
+    publisher: Briess Malt & Ingredients Co.
+    document_version: Rev. 2024-04-05
+    retrieved: "2026-11-26"
+  - url: https://brewingwithbriess.com/products/munich-malts/
+    title: Briess Munich Malts - product overview
+    publisher: Briess Malt & Ingredients Co.
+    retrieved: "2026-11-26"
+verified: true

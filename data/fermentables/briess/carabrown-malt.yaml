@@ -1,0 +1,21 @@
+name: Carabrown Malt
+type: grain
+grain_group: roasted
+raw_material: barley
+country: US
+color: { typical: 55, unit: SRM }
+yield_fine_grind: { typical: 79, unit: "%" }
+moisture: { typical: 2.2, unit: "%" }
+max_in_batch: { max: 25, unit: "%" }
+notes: Typical analysis (average values, not a specification). The sheet marks Carabrown as a registered trademark.
+sources:
+  - url: https://brewingwithbriess.com/wp-content/uploads/documents/Briess-PISB-Carabrown-Malt.pdf
+    title: Briess Carabrown Malt - Product Information Sheet
+    publisher: Briess Malt & Ingredients Co.
+    document_version: Rev. 2021-04-25
+    retrieved: "2026-11-26"
+  - url: https://brewingwithbriess.com/products/roasted-malts/
+    title: Briess Roasted Malts - product overview
+    publisher: Briess Malt & Ingredients Co.
+    retrieved: "2026-11-26"
+verified: true

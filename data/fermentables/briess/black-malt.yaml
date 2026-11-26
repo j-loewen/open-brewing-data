@@ -1,0 +1,21 @@
+name: Black Malt
+generic: black-patent-malt
+type: grain
+grain_group: roasted
+raw_material: barley
+country: US
+color: { typical: 500, unit: SRM }
+moisture: { typical: 6, unit: "%" }
+max_in_batch: { max: 10, unit: "%" }
+notes: Typical analysis (average values, not a specification).
+sources:
+  - url: https://brewingwithbriess.com/wp-content/uploads/documents/Briess-PISB-Black-Malt.pdf
+    title: Briess Black Malt - Product Information Sheet
+    publisher: Briess Malt & Ingredients Co.
+    document_version: Rev. 2021-04-25
+    retrieved: "2026-11-26"
+  - url: https://brewingwithbriess.com/products/dark-roasted-malts/
+    title: Briess Dark Roasted Malts - product overview
+    publisher: Briess Malt & Ingredients Co.
+    retrieved: "2026-11-26"
+verified: true

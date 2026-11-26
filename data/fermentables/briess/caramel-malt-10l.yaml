@@ -1,0 +1,22 @@
+name: Caramel Malt 10L
+generic: caramel-crystal-malt-10l
+type: grain
+grain_group: caramel
+raw_material: barley
+country: US
+color: { typical: 10, unit: SRM }
+yield_fine_grind: { typical: 77, unit: "%" }
+moisture: { typical: 7, unit: "%" }
+max_in_batch: { max: 15, unit: "%" }
+notes: Typical analysis (average values, not a specification). Mealy/half/glassy 0 / 5 / 95 %, plump 70 %, thru 5 %.
+sources:
+  - url: https://brewingwithbriess.com/wp-content/uploads/documents/Briess-PISB-Caramel-Malt-10L.pdf
+    title: Briess Caramel Malt 10L - Product Information Sheet
+    publisher: Briess Malt & Ingredients Co.
+    document_version: Rev. 2021-04-25
+    retrieved: "2026-11-26"
+  - url: https://brewingwithbriess.com/products/roasted-caramel-malts/
+    title: Briess Roasted Caramel Malts - product overview
+    publisher: Briess Malt & Ingredients Co.
+    retrieved: "2026-11-26"
+verified: true

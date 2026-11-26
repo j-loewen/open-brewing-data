@@ -1,0 +1,25 @@
+name: Organic Brewers Malt
+generic: pale-malt-2-row-usa
+type: grain
+grain_group: base
+raw_material: barley
+country: US
+color: { typical: 2.1, unit: SRM }
+yield_fine_grind: { typical: 81, unit: "%" }
+yield_coarse_grind: { typical: 80, unit: "%" }
+moisture: { typical: 4.2, unit: "%" }
+protein: { typical: 11, unit: "%" }
+diastatic_power: { typical: 140, unit: Lintner }
+max_in_batch: { max: 100, unit: "%" }
+notes: Typical analysis (average values, not a specification). S/T 42.0, alpha amylase 60, mealy/half/glassy 100 / 0 / 0 %, plump 80 %, thru 2 %. The product card gives an 80 % yield; the sheet gives 81.0 % (fine grind).
+sources:
+  - url: https://brewingwithbriess.com/wp-content/uploads/documents/Briess-PISB-Organic-Brewers-Malt.pdf
+    title: Briess Organic Brewers Malt - Product Information Sheet
+    publisher: Briess Malt & Ingredients Co.
+    document_version: Rev. 2021-04-26
+    retrieved: "2026-11-26"
+  - url: https://brewingwithbriess.com/products/organic-malts/
+    title: Briess Organic Malts - product overview
+    publisher: Briess Malt & Ingredients Co.
+    retrieved: "2026-11-26"
+verified: true

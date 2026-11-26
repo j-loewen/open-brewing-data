@@ -1,0 +1,24 @@
+name: Synergy Select Pilsen MaltGems
+type: grain
+grain_group: base
+raw_material: barley
+country: US
+color: { typical: 1.8, unit: SRM }
+yield_fine_grind: { typical: 83.3, unit: "%" }
+yield_coarse_grind: { typical: 82.4, unit: "%" }
+moisture: { typical: 4.4, unit: "%" }
+protein: { typical: 10.9, unit: "%" }
+diastatic_power: { typical: 100, unit: Lintner }
+max_in_batch: { max: 100, unit: "%" }
+notes: Typical analysis (average values, not a specification). S/T 42.0, alpha amylase 58, mealy/half/glassy 100 / 0 / 0 %. The sheet marks MaltGems as a registered trademark.
+sources:
+  - url: https://brewingwithbriess.com/wp-content/uploads/documents/Briess-PISB-Synergy-Select-Pilsen-MaltGems.pdf
+    title: Briess Synergy Select Pilsen MaltGems - Product Information Sheet
+    publisher: Briess Malt & Ingredients Co.
+    document_version: Rev. 2021-04-26
+    retrieved: "2026-11-26"
+  - url: https://brewingwithbriess.com/products/base-malts/
+    title: Briess Base/Specialty Base Malts - product overview
+    publisher: Briess Malt & Ingredients Co.
+    retrieved: "2026-11-26"
+verified: true

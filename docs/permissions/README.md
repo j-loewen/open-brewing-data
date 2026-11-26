@@ -9,5 +9,6 @@ outcome and the date here.
 | Weyermann | | | | |
 | BESTMALZ | | | | |
 | Thomas Fawcett & Sons | | | | |
+| Briess | | | | |
 | Fermentis | | | | |
 | Lallemand | | | | |

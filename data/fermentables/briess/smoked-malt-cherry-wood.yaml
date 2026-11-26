@@ -1,0 +1,25 @@
+name: Smoked Malt, Cherry Wood
+aliases:
+  - Cherry Wood Smoked Malt
+type: grain
+grain_group: smoked
+raw_material: barley
+country: US
+color: { typical: 5, unit: SRM }
+yield_fine_grind: { typical: 80.5, unit: "%" }
+moisture: { typical: 6, unit: "%" }
+protein: { typical: 11, unit: "%" }
+diastatic_power: { typical: 90, unit: Lintner }
+max_in_batch: { max: 60, unit: "%" }
+notes: Typical analysis (average values, not a specification). S/T 45.0, alpha amylase 45, mealy/half/glassy 100 / 0 / 0 %, plump 80 %, thru 2 %, phenols 15–30 ppm.
+sources:
+  - url: https://brewingwithbriess.com/wp-content/uploads/documents/Briess-PISB-Smoked-Malt-Cherry-Wood.pdf
+    title: Briess Smoked Malt, Cherry Wood - Product Information Sheet
+    publisher: Briess Malt & Ingredients Co.
+    document_version: Rev. 2022-09-16
+    retrieved: "2026-11-26"
+  - url: https://brewingwithbriess.com/products/kilned-malts/
+    title: Briess Kilned Malts - product overview
+    publisher: Briess Malt & Ingredients Co.
+    retrieved: "2026-11-26"
+verified: true

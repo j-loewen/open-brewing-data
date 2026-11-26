@@ -1,0 +1,21 @@
+name: Crystal Red Malt
+type: grain
+grain_group: caramel
+raw_material: barley
+country: US
+color: { typical: 200, unit: SRM }
+yield_fine_grind: { typical: 75, unit: "%" }
+moisture: { typical: 2.5, unit: "%" }
+max_in_batch: { max: 15, unit: "%" }
+notes: Typical analysis (average values, not a specification). Mealy/half/glassy 0 / 5 / 95 %, plump 70 %, thru 5 %. The product card gives 3 % moisture; the sheet gives 2.5 %. The sheet marks Crystal Red as a registered trademark.
+sources:
+  - url: https://brewingwithbriess.com/wp-content/uploads/documents/Briess-PISB-Crystal-Red-Malt-040424.pdf
+    title: Briess Crystal Red Malt - Product Information Sheet
+    publisher: Briess Malt & Ingredients Co.
+    document_version: Rev. 2024-04-04
+    retrieved: "2026-11-26"
+  - url: https://brewingwithbriess.com/products/roasted-caramel-malts/
+    title: Briess Roasted Caramel Malts - product overview
+    publisher: Briess Malt & Ingredients Co.
+    retrieved: "2026-11-26"
+verified: true

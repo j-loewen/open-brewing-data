@@ -1,0 +1,26 @@
+name: Wheat Malt, White
+aliases:
+  - White Wheat Malt
+generic: white-wheat-malt
+type: grain
+grain_group: base
+raw_material: wheat
+country: US
+color: { typical: 2.8, unit: SRM }
+yield_fine_grind: { typical: 83, unit: "%" }
+yield_coarse_grind: { typical: 81.5, unit: "%" }
+moisture: { typical: 5, unit: "%" }
+protein: { typical: 11.5, unit: "%" }
+diastatic_power: { typical: 120, unit: Lintner }
+notes: Typical analysis (average values, not a specification). S/T 41.0, alpha amylase 20, mealy/half/glassy 100 / 0 / 0 %, plump 75 %, thru 3 %. The suggested usage rates go up to 50 % or more.
+sources:
+  - url: https://brewingwithbriess.com/wp-content/uploads/documents/Briess-PISB-Wheat-Malt-White.pdf
+    title: Briess Wheat Malt, White - Product Information Sheet
+    publisher: Briess Malt & Ingredients Co.
+    document_version: Rev. 2021-04-26
+    retrieved: "2026-11-26"
+  - url: https://brewingwithbriess.com/products/wheat-malts/
+    title: Briess Wheat Malts - product overview
+    publisher: Briess Malt & Ingredients Co.
+    retrieved: "2026-11-26"
+verified: true

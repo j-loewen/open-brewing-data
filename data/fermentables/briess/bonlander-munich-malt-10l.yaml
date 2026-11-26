@@ -1,0 +1,24 @@
+name: Bonlander Munich Malt 10L
+generic: munich-malt-10l
+type: grain
+grain_group: base
+raw_material: barley
+country: US
+color: { typical: 10, unit: SRM }
+yield_fine_grind: { typical: 78, unit: "%" }
+moisture: { typical: 3.3, unit: "%" }
+protein: { typical: 11.7, unit: "%" }
+diastatic_power: { typical: 60, unit: Lintner }
+max_in_batch: { max: 50, unit: "%" }
+notes: Typical analysis (average values, not a specification). S/T 40.0, alpha amylase 35, mealy/half/glassy 100 / 0 / 0 %, plump 80 %, thru 2 %. The sheet marks Bonlander as a registered trademark.
+sources:
+  - url: https://brewingwithbriess.com/wp-content/uploads/documents/Briess-PISB-Bonlander-Munich-Malt-10L.pdf
+    title: Briess Bonlander Munich Malt 10L - Product Information Sheet
+    publisher: Briess Malt & Ingredients Co.
+    document_version: Rev. 2021-04-25
+    retrieved: "2026-11-26"
+  - url: https://brewingwithbriess.com/products/munich-malts/
+    title: Briess Munich Malts - product overview
+    publisher: Briess Malt & Ingredients Co.
+    retrieved: "2026-11-26"
+verified: true

@@ -21,6 +21,12 @@ new entries → minor, corrections → patch, renamed/removed fields or changed 
   list them; the full name (e.g. "BEST Pilsen Malt") is an alias. Roasted Barley has no extract
   value on its sheet, so it is left out of BeerJSON. The BESTMALZ producer entry now has its
   legal name (Palatia Malz GmbH).
+- Briess (`producers/briess`) and 48 Briess malts and roasted barleys from their Product
+  Information Sheets in `fermentables/briess/`, checked against the product cards on the
+  category pages. Briess publishes typical analyses, so values are `typical` (colour in SRM,
+  diastatic power in Lintner); `max_in_batch` is the highest suggested usage rate. Extracts,
+  flakes, flours and distilling malts are not included. The eight roasted products without an
+  extract value are left out of BeerJSON.
 - `enzyme_activity` accepts `very high`.
 - Aliases with Roman numerals for all "… Type N" products (e.g. `CARAFA III`); the rule is in CONTRIBUTING.md.
 

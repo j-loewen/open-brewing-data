@@ -1,0 +1,24 @@
+name: Pilsen Malt
+type: grain
+grain_group: base
+raw_material: barley
+country: US
+color: { typical: 1.5, unit: SRM }
+yield_fine_grind: { typical: 81, unit: "%" }
+yield_coarse_grind: { typical: 79.5, unit: "%" }
+moisture: { typical: 4.5, unit: "%" }
+protein: { typical: 11.3, unit: "%" }
+diastatic_power: { typical: 170, unit: Lintner }
+max_in_batch: { max: 100, unit: "%" }
+notes: Typical analysis (average values, not a specification). S/T 37.0, alpha amylase 80, mealy/half/glassy 100 / 0 / 0 %, plump 90 %, thru 2 %.
+sources:
+  - url: https://brewingwithbriess.com/wp-content/uploads/documents/Briess-PISB-Pilsen-Malt-1.pdf
+    title: Briess Pilsen Malt - Product Information Sheet
+    publisher: Briess Malt & Ingredients Co.
+    document_version: Rev. 2023-07-21
+    retrieved: "2026-11-26"
+  - url: https://brewingwithbriess.com/products/base-malts/
+    title: Briess Base/Specialty Base Malts - product overview
+    publisher: Briess Malt & Ingredients Co.
+    retrieved: "2026-11-26"
+verified: true

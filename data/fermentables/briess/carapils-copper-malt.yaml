@@ -1,0 +1,21 @@
+name: Carapils Copper Malt
+type: grain
+grain_group: caramel
+raw_material: barley
+country: US
+color: { typical: 30, unit: SRM }
+yield_fine_grind: { typical: 75, unit: "%" }
+moisture: { typical: 5.5, unit: "%" }
+max_in_batch: { max: 30, unit: "%" }
+notes: Typical analysis (average values, not a specification). Mealy/half/glassy 0 / 0 / 100 %, plump 75 %, thru 5 %. The sheet marks Carapils as a registered trademark.
+sources:
+  - url: https://brewingwithbriess.com/wp-content/uploads/documents/Briess-PISB-Carapils-Copper-Malt-1.pdf
+    title: Briess Carapils Copper Malt - Product Information Sheet
+    publisher: Briess Malt & Ingredients Co.
+    document_version: Rev. 2023-07-21
+    retrieved: "2026-11-26"
+  - url: https://brewingwithbriess.com/products/carapils-malts/
+    title: Briess Carapils Dextrin Malts - product overview
+    publisher: Briess Malt & Ingredients Co.
+    retrieved: "2026-11-26"
+verified: true
