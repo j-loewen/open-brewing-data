@@ -16,6 +16,11 @@ new entries → minor, corrections → patch, renamed/removed fields or changed 
   ASBC-specified Crystal I (45), Crystal II (65), Dark Crystal I (85) and Dark Crystal II (120).
   Values come from the EBC tab of each page; the IOB and ASBC figures are kept in `notes`.
   The two distilling-only malts are not included.
+- 43 BESTMALZ malts from their crop-2025 product specifications in `fermentables/bestmalz/`,
+  each checked against its product page. Names leave out the "BEST" brand prefix, as stores
+  list them; the full name (e.g. "BEST Pilsen Malt") is an alias. Roasted Barley has no extract
+  value on its sheet, so it is left out of BeerJSON. The BESTMALZ producer entry now has its
+  legal name (Palatia Malz GmbH).
 - `enzyme_activity` accepts `very high`.
 - Aliases with Roman numerals for all "… Type N" products (e.g. `CARAFA III`); the rule is in CONTRIBUTING.md.
 

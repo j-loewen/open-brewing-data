@@ -1,0 +1,28 @@
+name: Beechwood Smoked
+aliases:
+  - BEST Beechwood Smoked
+generic: smoked-malt
+type: grain
+grain_group: smoked
+raw_material: barley
+country: DE
+color: { min: 3, max: 8, unit: EBC }
+yield_fine_grind: { min: 77.5, unit: "%" }
+fine_coarse_difference: { max: 2.5, unit: "%" }
+moisture: { max: 5.8, unit: "%" }
+protein: { min: 9.5, max: 13, unit: "%" }
+diastatic_power: { min: 250, unit: WK }
+wort_ph: { min: 5.6, max: 6.1, unit: pH }
+max_in_batch: { max: 100, unit: "%" }
+notes: The sheet also gives 1.6–3.5 °L. Phenols 38–45 ppm.
+sources:
+  - url: https://bestmalz.de/wp-content/uploads/pdfs/produktspezifikationen/en/2025/Product_Specification_BEST-Beechwood-Smoked_en_2025.pdf
+    title: BESTMALZ BEST Beechwood Smoked - Product Specification
+    publisher: Palatia Malz GmbH
+    document_version: Crop 2025, February 2025
+    retrieved: "2026-11-26"
+  - url: https://bestmalz.de/en/malts/best-beechwood-smoked/
+    title: BESTMALZ BEST Beechwood Smoked - product page
+    publisher: Palatia Malz GmbH
+    retrieved: "2026-11-26"
+verified: true

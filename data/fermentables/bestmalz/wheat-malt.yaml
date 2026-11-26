@@ -1,0 +1,30 @@
+name: Wheat Malt
+aliases:
+  - BEST Wheat Malt
+generic: wheat-malt-germany
+type: grain
+grain_group: base
+raw_material: wheat
+country: DE
+color: { min: 3.5, max: 6, unit: EBC }
+yield_fine_grind: { min: 82, unit: "%" }
+fine_coarse_difference: { max: 2.5, unit: "%" }
+moisture: { max: 5.5, unit: "%" }
+protein: { max: 13.5, unit: "%" }
+kolbach_index: { min: 36, max: 46, unit: "%" }
+diastatic_power: { min: 250, unit: WK }
+viscosity: { max: 1.99, unit: mPa-s }
+wort_ph: { min: 5.6, max: 6.1, unit: pH }
+max_in_batch: { max: 60, unit: "%" }
+notes: The sheet also gives 1.8–2.7 °L. Viscosity is measured on an 8.6 % wort. Soluble nitrogen 680–850 mg/100 g, grading < 2.2 mm max. 2 %. Also available in organic quality.
+sources:
+  - url: https://bestmalz.de/wp-content/uploads/pdfs/produktspezifikationen/en/2025/Product_Specification_BEST-Wheat-Malt_en_2025.pdf
+    title: BESTMALZ BEST Wheat Malt - Product Specification
+    publisher: Palatia Malz GmbH
+    document_version: Crop 2025, February 2025
+    retrieved: "2026-11-26"
+  - url: https://bestmalz.de/en/malts/best-wheat-malt/
+    title: BESTMALZ BEST Wheat Malt - product page
+    publisher: Palatia Malz GmbH
+    retrieved: "2026-11-26"
+verified: true

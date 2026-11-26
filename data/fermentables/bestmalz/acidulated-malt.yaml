@@ -1,0 +1,26 @@
+name: Acidulated Malt
+aliases:
+  - BEST Acidulated Malt
+generic: acid-malt
+type: grain
+grain_group: specialty
+raw_material: barley
+country: DE
+color: { min: 3, max: 8, unit: EBC }
+yield_fine_grind: { min: 76, unit: "%" }
+moisture: { max: 8, unit: "%" }
+protein: { max: 12, unit: "%" }
+wort_ph: { min: 3.5, max: 4.5, unit: pH }
+max_in_batch: { max: 5, unit: "%" }
+notes: The sheet also gives 1.6–3.5 °L. Acidity 40–50 %. Also available in organic quality.
+sources:
+  - url: https://bestmalz.de/wp-content/uploads/pdfs/produktspezifikationen/en/2025/Product_Specification_BEST-Acidulated-Malt_en_2025.pdf
+    title: BESTMALZ BEST Acidulated Malt - Product Specification
+    publisher: Palatia Malz GmbH
+    document_version: Crop 2025, February 2025
+    retrieved: "2026-11-26"
+  - url: https://bestmalz.de/en/malts/best-acidulated-malt/
+    title: BESTMALZ BEST Acidulated Malt - product page
+    publisher: Palatia Malz GmbH
+    retrieved: "2026-11-26"
+verified: true

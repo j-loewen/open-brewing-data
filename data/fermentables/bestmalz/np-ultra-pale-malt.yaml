@@ -1,0 +1,31 @@
+name: NP Ultra-Pale Malt
+aliases:
+  - BEST NP Ultra-Pale Malt
+type: grain
+grain_group: base
+raw_material: barley
+country: DE
+color: { min: 2, max: 2.3, unit: EBC }
+yield_fine_grind: { min: 80.5, unit: "%" }
+fine_coarse_difference: { max: 2, unit: "%" }
+moisture: { max: 4.9, unit: "%" }
+protein: { min: 9, max: 11.5, unit: "%" }
+kolbach_index: { min: 36, max: 43, unit: "%" }
+diastatic_power: { min: 250, unit: WK }
+friability: { min: 81, unit: "%" }
+glassy: { max: 2.5, unit: "%" }
+viscosity: { max: 1.6, unit: mPa-s }
+wort_ph: { min: 5.7, max: 6.1, unit: pH }
+max_in_batch: { max: 100, unit: "%" }
+notes: The sheet also gives 1.2–1.3 °L. Viscosity is measured on an 8.6 % wort. Soluble nitrogen 610–750 mg/100 g, grading > 2.5 mm min. 90 %, β-glucan (65 °C) max. 350 (no unit given).
+sources:
+  - url: https://bestmalz.de/wp-content/uploads/pdfs/produktspezifikationen/en/2025/Product_Specification_BEST-NP-Ultra-Pale-Malt_en_2025.pdf
+    title: BESTMALZ BEST NP Ultra-Pale Malt - Product Specification
+    publisher: Palatia Malz GmbH
+    document_version: Crop 2025, March 2025
+    retrieved: "2026-11-26"
+  - url: https://bestmalz.de/en/malts/best-np-ultra-pale-malt/
+    title: BESTMALZ BEST NP Ultra-Pale Malt - product page
+    publisher: Palatia Malz GmbH
+    retrieved: "2026-11-26"
+verified: true

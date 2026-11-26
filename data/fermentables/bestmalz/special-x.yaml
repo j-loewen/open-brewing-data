@@ -1,0 +1,24 @@
+name: Special X
+aliases:
+  - BEST Special X
+type: grain
+grain_group: caramel
+raw_material: barley
+country: DE
+color: { min: 300, max: 400, unit: EBC }
+yield_fine_grind: { min: 75, unit: "%" }
+moisture: { max: 4.5, unit: "%" }
+wort_ph: { max: 5.8, unit: pH }
+max_in_batch: { max: 20, unit: "%" }
+notes: The sheet also gives 115–150 °L. Also available in organic quality. The sheet marks Special X as a registered trademark.
+sources:
+  - url: https://bestmalz.de/wp-content/uploads/pdfs/produktspezifikationen/en/2025/Product_Specification_BEST-Special-X%C2%AE_en_2025.pdf
+    title: BESTMALZ BEST Special X - Product Specification
+    publisher: Palatia Malz GmbH
+    document_version: Crop 2025, February 2025
+    retrieved: "2026-11-26"
+  - url: https://bestmalz.de/en/malts/best-special-x/
+    title: BESTMALZ BEST Special X - product page
+    publisher: Palatia Malz GmbH
+    retrieved: "2026-11-26"
+verified: true

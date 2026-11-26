@@ -1,0 +1,24 @@
+name: Roasted Wheat Dark
+aliases:
+  - BEST Roasted Wheat Dark
+generic: wheat-roasted
+type: grain
+grain_group: roasted
+raw_material: wheat
+country: DE
+color: { min: 60, max: 250, unit: EBC }
+yield_fine_grind: { min: 73, unit: "%" }
+moisture: { max: 4, unit: "%" }
+max_in_batch: { max: 5, unit: "%" }
+notes: Wheat roasted without malting. The sheet also gives 23.1–94.8 °L.
+sources:
+  - url: https://bestmalz.de/wp-content/uploads/pdfs/produktspezifikationen/en/2025/Product_Specification_BEST-Roasted-Wheat-Dark_en_2025.pdf
+    title: BESTMALZ BEST Roasted Wheat Dark - Product Specification
+    publisher: Palatia Malz GmbH
+    document_version: Crop 2025, February 2025
+    retrieved: "2026-11-26"
+  - url: https://bestmalz.de/en/malts/best-roasted-wheat-dark/
+    title: BESTMALZ BEST Roasted Wheat Dark - product page
+    publisher: Palatia Malz GmbH
+    retrieved: "2026-11-26"
+verified: true

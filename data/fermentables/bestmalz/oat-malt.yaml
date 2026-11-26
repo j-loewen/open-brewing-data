@@ -1,0 +1,25 @@
+name: Oat Malt
+aliases:
+  - BEST Oat Malt
+generic: oats-malted
+type: grain
+grain_group: base
+raw_material: oats
+country: DE
+color: { min: 3, max: 8, unit: EBC }
+yield_fine_grind: { min: 79.3, unit: "%" }
+moisture: { max: 4.4, unit: "%" }
+protein: { max: 16.1, unit: "%" }
+max_in_batch: { max: 50, unit: "%" }
+notes: Made from dehulled naked oats. The sheet also gives 1.6–3.5 °L.
+sources:
+  - url: https://bestmalz.de/wp-content/uploads/pdfs/produktspezifikationen/en/2025/Product_Specification_BEST-Oat-malt_en_2025.pdf
+    title: BESTMALZ BEST Oat Malt - Product Specification
+    publisher: Palatia Malz GmbH
+    document_version: Crop 2025, February 2025
+    retrieved: "2026-11-26"
+  - url: https://bestmalz.de/en/malts/best-oat-malt/
+    title: BESTMALZ BEST Oat Malt - product page
+    publisher: Palatia Malz GmbH
+    retrieved: "2026-11-26"
+verified: true

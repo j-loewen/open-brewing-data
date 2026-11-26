@@ -1,0 +1,24 @@
+name: Rye Malt
+aliases:
+  - BEST Rye Malt
+generic: rye-malt
+type: grain
+grain_group: base
+raw_material: rye
+country: DE
+color: { min: 5, max: 10, unit: EBC }
+yield_fine_grind: { min: 84.9, unit: "%" }
+moisture: { max: 5, unit: "%" }
+max_in_batch: { max: 50, unit: "%" }
+notes: The sheet gives the European Union as the source of the rye. The sheet also gives 2.3–4.2 °L.
+sources:
+  - url: https://bestmalz.de/wp-content/uploads/pdfs/produktspezifikationen/en/2025/Product_Specification_BEST-Rye-Malt_en_2025.pdf
+    title: BESTMALZ BEST Rye Malt - Product Specification
+    publisher: Palatia Malz GmbH
+    document_version: Crop 2025, February 2025
+    retrieved: "2026-11-26"
+  - url: https://bestmalz.de/en/malts/best-rye-malt/
+    title: BESTMALZ BEST Rye Malt - product page
+    publisher: Palatia Malz GmbH
+    retrieved: "2026-11-26"
+verified: true

@@ -1,0 +1,25 @@
+name: Biscuit
+aliases:
+  - BEST Biscuit
+generic: biscuit-malt
+type: grain
+grain_group: specialty
+raw_material: barley
+country: DE
+color: { min: 45, max: 55, unit: EBC }
+yield_fine_grind: { min: 75, unit: "%" }
+moisture: { max: 4.5, unit: "%" }
+protein: { max: 12.5, unit: "%" }
+max_in_batch: { max: 20, unit: "%" }
+notes: The sheet also gives 17.4–21.2 °L. Also available in organic quality.
+sources:
+  - url: https://bestmalz.de/wp-content/uploads/pdfs/produktspezifikationen/en/2025/Product_Specification_BEST-Biscuit_en_2025.pdf
+    title: BESTMALZ BEST Biscuit - Product Specification
+    publisher: Palatia Malz GmbH
+    document_version: Crop 2025, February 2025
+    retrieved: "2026-11-26"
+  - url: https://bestmalz.de/en/malts/best-biscuit/
+    title: BESTMALZ BEST Biscuit - product page
+    publisher: Palatia Malz GmbH
+    retrieved: "2026-11-26"
+verified: true

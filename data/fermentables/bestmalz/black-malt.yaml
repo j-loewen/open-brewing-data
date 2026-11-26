@@ -1,0 +1,24 @@
+name: Black Malt
+aliases:
+  - BEST Black Malt
+generic: black-patent-malt
+type: grain
+grain_group: roasted
+raw_material: barley
+country: DE
+color: { min: 1100, max: 1200, unit: EBC }
+yield_fine_grind: { min: 65, unit: "%" }
+moisture: { max: 4.5, unit: "%" }
+max_in_batch: { max: 5, unit: "%" }
+notes: The sheet also gives 415–450 °L. The sheet allows a colour deviation of ±10 %. Also available in organic quality.
+sources:
+  - url: https://bestmalz.de/wp-content/uploads/pdfs/produktspezifikationen/en/2025/Product_Specification_BEST-Black-Malt_en_2025.pdf
+    title: BESTMALZ BEST Black Malt - Product Specification
+    publisher: Palatia Malz GmbH
+    document_version: Crop 2025, February 2025
+    retrieved: "2026-11-26"
+  - url: https://bestmalz.de/en/malts/best-black-malt/
+    title: BESTMALZ BEST Black Malt - product page
+    publisher: Palatia Malz GmbH
+    retrieved: "2026-11-26"
+verified: true

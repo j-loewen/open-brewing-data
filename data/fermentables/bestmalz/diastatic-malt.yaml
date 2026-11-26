@@ -1,0 +1,25 @@
+name: Diastatic Malt
+aliases:
+  - BEST Diastatic Malt
+type: grain
+grain_group: base
+raw_material: barley
+country: DE
+color: { min: 2.5, max: 4.5, unit: EBC }
+yield_fine_grind: { min: 81.5, unit: "%" }
+moisture: { max: 7, unit: "%" }
+protein: { min: 10, max: 12.5, unit: "%" }
+diastatic_power: { min: 520, max: 580, unit: WK }
+wort_ph: { min: 5.7, max: 6, unit: pH }
+notes: The sheet recommends it for bakeries and the food industry and gives no share of the grain bill. The sheet gives the colour as 2.5/1.4–4.5/2.2 under the unit EBC; the second figures are presumably °L.
+sources:
+  - url: https://bestmalz.de/wp-content/uploads/pdfs/produktspezifikationen/en/2025/Product_Specification_BEST-Diastatic-Malt_en_2025.pdf
+    title: BESTMALZ BEST Diastatic Malt - Product Specification
+    publisher: Palatia Malz GmbH
+    document_version: Crop 2025, February 2025
+    retrieved: "2026-11-26"
+  - url: https://bestmalz.de/en/malts/best-diastatic-malt/
+    title: BESTMALZ BEST Diastatic Malt - product page
+    publisher: Palatia Malz GmbH
+    retrieved: "2026-11-26"
+verified: true

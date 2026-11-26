@@ -1,0 +1,25 @@
+name: Chit Malt
+aliases:
+  - BEST Chit Malt
+type: grain
+grain_group: specialty
+raw_material: barley
+country: DE
+color: { min: 2, max: 3, unit: EBC }
+yield_fine_grind: { min: 50, unit: "%" }
+moisture: { max: 4.9, unit: "%" }
+protein: { max: 12, unit: "%" }
+kolbach_index: { max: 34, unit: "%" }
+max_in_batch: { max: 15, unit: "%" }
+notes: The sheet also gives 1.2–1.6 °L.
+sources:
+  - url: https://bestmalz.de/wp-content/uploads/pdfs/produktspezifikationen/en/2025/Product_Specification_BEST-Chit-Malt_en_2025.pdf
+    title: BESTMALZ BEST Chit Malt - Product Specification
+    publisher: Palatia Malz GmbH
+    document_version: Crop 2025, February 2025
+    retrieved: "2026-11-26"
+  - url: https://bestmalz.de/en/malts/best-chit-malt/
+    title: BESTMALZ BEST Chit Malt - product page
+    publisher: Palatia Malz GmbH
+    retrieved: "2026-11-26"
+verified: true

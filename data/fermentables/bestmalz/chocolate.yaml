@@ -1,0 +1,24 @@
+name: Chocolate
+aliases:
+  - BEST Chocolate
+generic: chocolate-malt
+type: grain
+grain_group: roasted
+raw_material: barley
+country: DE
+color: { min: 800, max: 1000, unit: EBC }
+yield_fine_grind: { min: 75, unit: "%" }
+moisture: { max: 4.5, unit: "%" }
+max_in_batch: { max: 10, unit: "%" }
+notes: The sheet also gives 300–380 °L. The sheet allows a colour deviation of ±10 %. Also available in organic quality.
+sources:
+  - url: https://bestmalz.de/wp-content/uploads/pdfs/produktspezifikationen/en/2025/Product_Specification_BEST-Chocolate_en_2025.pdf
+    title: BESTMALZ BEST Chocolate - Product Specification
+    publisher: Palatia Malz GmbH
+    document_version: Crop 2025, February 2025
+    retrieved: "2026-11-26"
+  - url: https://bestmalz.de/en/malts/best-chocolate/
+    title: BESTMALZ BEST Chocolate - product page
+    publisher: Palatia Malz GmbH
+    retrieved: "2026-11-26"
+verified: true

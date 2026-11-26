@@ -1,0 +1,32 @@
+name: Munich
+aliases:
+  - BEST Munich
+generic: munich-malt
+type: grain
+grain_group: base
+raw_material: barley
+country: DE
+color: { min: 11, max: 20, unit: EBC }
+yield_fine_grind: { min: 80.5, unit: "%" }
+fine_coarse_difference: { max: 2.5, unit: "%" }
+moisture: { max: 4.9, unit: "%" }
+protein: { min: 9, max: 12, unit: "%" }
+kolbach_index: { min: 36, max: 47, unit: "%" }
+diastatic_power: { min: 230, unit: WK }
+friability: { min: 78, unit: "%" }
+glassy: { max: 2.5, unit: "%" }
+viscosity: { max: 1.6, unit: mPa-s }
+wort_ph: { min: 5.6, max: 6.1, unit: pH }
+max_in_batch: { max: 100, unit: "%" }
+notes: The sheet also gives 4.6–8 °L. Viscosity is measured on an 8.6 % wort. Soluble nitrogen 650–800 mg/100 g, grading > 2.5 mm min. 90 %, β-glucan (65 °C) max. 350 (no unit given). Also available in organic quality.
+sources:
+  - url: https://bestmalz.de/wp-content/uploads/pdfs/produktspezifikationen/en/2025/Product_Specification_BEST-Munich_en_2025.pdf
+    title: BESTMALZ BEST Munich - Product Specification
+    publisher: Palatia Malz GmbH
+    document_version: Crop 2025, February 2025
+    retrieved: "2026-11-26"
+  - url: https://bestmalz.de/en/malts/best-munich/
+    title: BESTMALZ BEST Munich - product page
+    publisher: Palatia Malz GmbH
+    retrieved: "2026-11-26"
+verified: true

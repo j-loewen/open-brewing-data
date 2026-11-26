@@ -1,0 +1,23 @@
+name: Roasted Wheat Medium
+aliases:
+  - BEST Roasted Wheat Medium
+type: grain
+grain_group: roasted
+raw_material: wheat
+country: DE
+color: { min: 5.5, max: 55, unit: EBC }
+yield_fine_grind: { min: 74, unit: "%" }
+moisture: { max: 6, unit: "%" }
+max_in_batch: { max: 5, unit: "%" }
+notes: Wheat roasted without malting. The sheet also gives 2.5–21.2 °L.
+sources:
+  - url: https://bestmalz.de/wp-content/uploads/pdfs/produktspezifikationen/en/2025/Product_Specification_BEST-Roasted-Wheat-Medium_en_2025.pdf
+    title: BESTMALZ BEST Roasted Wheat Medium - Product Specification
+    publisher: Palatia Malz GmbH
+    document_version: Crop 2025, February 2025
+    retrieved: "2026-11-26"
+  - url: https://bestmalz.de/en/malts/best-rostaed-wheat-medium/
+    title: BESTMALZ BEST Roasted Wheat Medium - product page
+    publisher: Palatia Malz GmbH
+    retrieved: "2026-11-26"
+verified: true

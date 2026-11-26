@@ -1,0 +1,25 @@
+name: Caramel Hell
+aliases:
+  - BEST Caramel Hell
+type: grain
+grain_group: caramel
+raw_material: barley
+country: DE
+color: { min: 20, max: 40, unit: EBC }
+yield_fine_grind: { min: 75, unit: "%" }
+moisture: { max: 4.5, unit: "%" }
+protein: { max: 12, unit: "%" }
+wort_ph: { min: 5, max: 5.8, unit: pH }
+max_in_batch: { max: 50, unit: "%" }
+notes: The sheet also gives 8–16 °L. Also available in organic quality. The sheet marks Caramel as a registered trademark.
+sources:
+  - url: https://bestmalz.de/wp-content/uploads/pdfs/produktspezifikationen/en/2025/Product_Specification_BEST-Caramel%C2%AE-Hell_en_2025.pdf
+    title: BESTMALZ BEST Caramel Hell - Product Specification
+    publisher: Palatia Malz GmbH
+    document_version: Crop 2025, February 2025
+    retrieved: "2026-11-26"
+  - url: https://bestmalz.de/en/malts/best-caramel-hell/
+    title: BESTMALZ BEST Caramel Hell - product page
+    publisher: Palatia Malz GmbH
+    retrieved: "2026-11-26"
+verified: true

@@ -1,0 +1,25 @@
+name: Caramel Wheat Malt
+aliases:
+  - BEST Caramel Wheat Malt
+type: grain
+grain_group: caramel
+raw_material: wheat
+country: DE
+color: { min: 80, max: 150, unit: EBC }
+yield_fine_grind: { min: 69, unit: "%" }
+moisture: { max: 4.5, unit: "%" }
+protein: { max: 12.9, unit: "%" }
+wort_ph: { min: 5, max: 5.8, unit: pH }
+max_in_batch: { max: 30, unit: "%" }
+notes: The sheet also gives 31–55 °L. The sheet marks Caramel as a registered trademark.
+sources:
+  - url: https://bestmalz.de/wp-content/uploads/pdfs/produktspezifikationen/en/2025/Product_Specification_BEST-Caramel%C2%AE-Wheat-Malt_en_2025.pdf
+    title: BESTMALZ BEST Caramel Wheat Malt - Product Specification
+    publisher: Palatia Malz GmbH
+    document_version: Crop 2025, February 2025
+    retrieved: "2026-11-26"
+  - url: https://bestmalz.de/en/malts/best-caramel-wheat-malt/
+    title: BESTMALZ BEST Caramel Wheat Malt - product page
+    publisher: Palatia Malz GmbH
+    retrieved: "2026-11-26"
+verified: true

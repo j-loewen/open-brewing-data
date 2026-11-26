@@ -1,0 +1,26 @@
+name: Melanoidin
+aliases:
+  - BEST Melanoidin
+generic: melanoiden-malt
+type: grain
+grain_group: specialty
+raw_material: barley
+country: DE
+color: { min: 61, max: 80, unit: EBC }
+yield_fine_grind: { min: 75, unit: "%" }
+moisture: { max: 4.9, unit: "%" }
+protein: { max: 12, unit: "%" }
+wort_ph: { min: 5, max: 5.8, unit: pH }
+max_in_batch: { max: 50, unit: "%" }
+notes: The sheet also gives 23–31 °L. Grading > 2.5 mm min. 90 %.
+sources:
+  - url: https://bestmalz.de/wp-content/uploads/pdfs/produktspezifikationen/en/2025/Product_Specification_BEST-Melanoidin_en_2025.pdf
+    title: BESTMALZ BEST Melanoidin - Product Specification
+    publisher: Palatia Malz GmbH
+    document_version: Crop 2025, February 2025
+    retrieved: "2026-11-26"
+  - url: https://bestmalz.de/en/malts/best-melanoidin/
+    title: BESTMALZ BEST Melanoidin - product page
+    publisher: Palatia Malz GmbH
+    retrieved: "2026-11-26"
+verified: true

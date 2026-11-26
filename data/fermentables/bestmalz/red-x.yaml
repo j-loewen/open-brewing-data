@@ -1,0 +1,28 @@
+name: Red X
+aliases:
+  - BEST Red X
+type: grain
+grain_group: base
+raw_material: barley
+country: DE
+color: { min: 28, max: 32, unit: EBC }
+yield_fine_grind: { min: 79, unit: "%" }
+moisture: { max: 4.9, unit: "%" }
+protein: { max: 12, unit: "%" }
+diastatic_power: { min: 200, unit: WK }
+friability: { min: 76, unit: "%" }
+glassy: { max: 2.5, unit: "%" }
+wort_ph: { min: 5.4, max: 6.1, unit: pH }
+max_in_batch: { max: 100, unit: "%" }
+notes: The sheet also gives 11–13 °L. Soluble nitrogen max. 750 mg/100 g. The sheet marks Red X as a registered trademark.
+sources:
+  - url: https://bestmalz.de/wp-content/uploads/pdfs/produktspezifikationen/en/2025/Product_Specification_BEST-Red-X%C2%AE_en_2025.pdf
+    title: BESTMALZ BEST Red X - Product Specification
+    publisher: Palatia Malz GmbH
+    document_version: Crop 2025, February 2025
+    retrieved: "2026-11-26"
+  - url: https://bestmalz.de/en/malts/best-red-x/
+    title: BESTMALZ BEST Red X - product page
+    publisher: Palatia Malz GmbH
+    retrieved: "2026-11-26"
+verified: true

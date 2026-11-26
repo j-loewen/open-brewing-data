@@ -1,0 +1,24 @@
+name: Roasted Barley
+aliases:
+  - BEST Roasted Barley
+generic: roasted-barley
+type: grain
+grain_group: roasted
+raw_material: barley
+country: DE
+color: { min: 1200, max: 1400, unit: EBC }
+moisture: { max: 5.5, unit: "%" }
+wort_ph: { min: 5.6, max: 6.1, unit: pH }
+max_in_batch: { max: 5, unit: "%" }
+notes: Barley roasted without malting. The sheet also gives 450–529 °L. Also available in organic quality.
+sources:
+  - url: https://bestmalz.de/wp-content/uploads/pdfs/produktspezifikationen/en/2025/Product_Specification_BEST-Roasted-Barley_en_2025.pdf
+    title: BESTMALZ BEST Roasted Barley - Product Specification
+    publisher: Palatia Malz GmbH
+    document_version: Crop 2025, February 2025
+    retrieved: "2026-11-26"
+  - url: https://bestmalz.de/en/malts/best-roasted-barley/
+    title: BESTMALZ BEST Roasted Barley - product page
+    publisher: Palatia Malz GmbH
+    retrieved: "2026-11-26"
+verified: true

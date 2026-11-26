@@ -1,0 +1,23 @@
+name: Roasted Wheat Light
+aliases:
+  - BEST Roasted Wheat Light
+type: grain
+grain_group: roasted
+raw_material: wheat
+country: DE
+color: { min: 2.8, max: 5, unit: EBC }
+yield_fine_grind: { min: 75, unit: "%" }
+moisture: { max: 8, unit: "%" }
+max_in_batch: { max: 5, unit: "%" }
+notes: Wheat roasted without malting. The sheet also gives 1.5–2.3 °L. Also available in organic quality.
+sources:
+  - url: https://bestmalz.de/wp-content/uploads/pdfs/produktspezifikationen/en/2025/Product_Specification_BEST-Roasted-Wheat-Light_en_2025.pdf
+    title: BESTMALZ BEST Roasted Wheat Light - Product Specification
+    publisher: Palatia Malz GmbH
+    document_version: Crop 2025, February 2025
+    retrieved: "2026-11-26"
+  - url: https://bestmalz.de/en/malts/best-roasted-wheat-light/
+    title: BESTMALZ BEST Roasted Wheat Light - product page
+    publisher: Palatia Malz GmbH
+    retrieved: "2026-11-26"
+verified: true
