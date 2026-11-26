@@ -5,6 +5,8 @@ new entries → minor, corrections → patch, renamed/removed fields or changed 
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-11-26
+
 ### Added
 
 - 57 Weyermann products from their current spec sheets (crop 2026): 48 malts, 8 liquid malt
