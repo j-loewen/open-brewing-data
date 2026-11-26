@@ -1,0 +1,17 @@
+name: Calcium chloride
+aliases:
+  - Calcium chloride dihydrate
+type: water agent
+use_for: Adds calcium and chloride to brewing water.
+chemical_formula: CaCl2·2H2O
+notes: How to Brew calls it more appropriate than gypsum for lagers.
+sources:
+  - url: https://pubchem.ncbi.nlm.nih.gov/compound/6093260
+    title: "PubChem: Calcium chloride, dihydrate (CID 6093260)"
+    publisher: National Center for Biotechnology Information
+    retrieved: "2026-11-26"
+  - url: https://howtobrew.com/section-3/chapter-15/
+    title: "How to Brew, Chapter 15"
+    publisher: John Palmer
+    retrieved: "2026-11-26"
+verified: true

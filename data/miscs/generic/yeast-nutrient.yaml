@@ -1,0 +1,9 @@
+name: Yeast nutrient
+type: other
+use_for: Supports yeast in worts made mostly from light extract or with a large share of sugar or adjuncts.
+sources:
+  - url: https://howtobrew.com/section-1/chapter-8/
+    title: "How to Brew, Chapter 8"
+    publisher: John Palmer
+    retrieved: "2026-11-26"
+verified: true

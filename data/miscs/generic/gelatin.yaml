@@ -1,0 +1,14 @@
+name: Gelatin
+type: fining
+use_for: Fining agent added after fermentation to help clear the beer.
+dosage: { min: 0.06, max: 0.09, unit: g/l }
+sources:
+  - url: https://howtobrew.com/brewing-with-malt-extract-3/appendix-c/
+    title: "How to Brew, Appendix C: Beer Clarity"
+    publisher: John Palmer
+    retrieved: "2026-11-26"
+  - url: https://howtobrew.com/section-1/chapter-8/
+    title: "How to Brew, Chapter 8"
+    publisher: John Palmer
+    retrieved: "2026-11-26"
+verified: true

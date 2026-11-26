@@ -1,0 +1,17 @@
+name: Gypsum
+aliases:
+  - Calcium sulfate dihydrate
+  - Calcium sulfate
+type: water agent
+use_for: Adds calcium and sulfate to brewing water.
+chemical_formula: CaSO4·2H2O
+sources:
+  - url: https://pubchem.ncbi.nlm.nih.gov/compound/24928
+    title: "PubChem: Calcium Sulfate Dihydrate (CID 24928)"
+    publisher: National Center for Biotechnology Information
+    retrieved: "2026-11-26"
+  - url: https://howtobrew.com/section-3/chapter-15/
+    title: "How to Brew, Chapter 15"
+    publisher: John Palmer
+    retrieved: "2026-11-26"
+verified: true

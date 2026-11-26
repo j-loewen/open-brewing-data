@@ -1,0 +1,12 @@
+name: Chalk
+aliases:
+  - Calcium carbonate
+type: water agent
+use_for: Adds calcium and carbonate to brewing water.
+chemical_formula: CaCO3
+sources:
+  - url: https://pubchem.ncbi.nlm.nih.gov/compound/10112
+    title: "PubChem: Calcium Carbonate (CID 10112)"
+    publisher: National Center for Biotechnology Information
+    retrieved: "2026-11-26"
+verified: true

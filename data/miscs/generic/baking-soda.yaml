@@ -1,0 +1,16 @@
+name: Baking soda
+aliases:
+  - Sodium bicarbonate
+type: water agent
+use_for: Adds sodium and bicarbonate, raising the alkalinity of brewing water.
+chemical_formula: NaHCO3
+sources:
+  - url: https://pubchem.ncbi.nlm.nih.gov/compound/516892
+    title: "PubChem: Sodium Bicarbonate (CID 516892)"
+    publisher: National Center for Biotechnology Information
+    retrieved: "2026-11-26"
+  - url: https://howtobrew.com/section-3/chapter-15/
+    title: "How to Brew, Chapter 15"
+    publisher: John Palmer
+    retrieved: "2026-11-26"
+verified: true

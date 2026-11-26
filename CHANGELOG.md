@@ -70,6 +70,10 @@ new entries → minor, corrections → patch, renamed/removed fields or changed 
   `fermentables/rahr-malting/` (info sheets cited where their text could be checked). Names leave
   out "Rahr" ("Premium Pilsner"); the full name is an alias. Distilling malts (GN Zero, High DP)
   and unmalted wheat are not included.
+- 13 generic miscellaneous ingredients in `miscs/generic/`: brewing salts (gypsum, calcium and
+  magnesium chloride, Epsom salt, sodium chloride, baking soda, chalk), lactic and phosphoric acid,
+  Campden tablets, Irish moss, gelatin and yeast nutrient. Chemical formulas from PubChem; uses
+  and doses from John Palmer's How to Brew.
 - `enzyme_activity` accepts `very high`.
 - Aliases with Roman numerals for all "… Type N" products (e.g. `CARAFA III`); the rule is in CONTRIBUTING.md.
 

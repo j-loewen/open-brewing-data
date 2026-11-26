@@ -1,0 +1,13 @@
+name: Irish moss
+aliases:
+  - Carrageen
+type: fining
+use_for: Kettle fining, added in the last 20 minutes of the boil.
+dosage: { typical: 0.125, unit: g/l }
+notes: A red seaweed (carrageen) that binds proteins. How to Brew gives about 1/8 g per litre of boil volume and advises against it for malt extract or adjunct worts.
+sources:
+  - url: https://howtobrew.com/brewing-with-malt-extract-3/appendix-c/
+    title: "How to Brew, Appendix C: Beer Clarity"
+    publisher: John Palmer
+    retrieved: "2026-11-26"
+verified: true

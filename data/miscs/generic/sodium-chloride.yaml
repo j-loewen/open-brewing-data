@@ -1,0 +1,13 @@
+name: Sodium chloride
+aliases:
+  - Table salt
+  - Salt
+type: water agent
+use_for: Adds sodium and chloride to brewing water.
+chemical_formula: NaCl
+sources:
+  - url: https://pubchem.ncbi.nlm.nih.gov/compound/5234
+    title: "PubChem: Sodium Chloride (CID 5234)"
+    publisher: National Center for Biotechnology Information
+    retrieved: "2026-11-26"
+verified: true

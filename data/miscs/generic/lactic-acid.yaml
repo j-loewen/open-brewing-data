@@ -1,0 +1,15 @@
+name: Lactic acid
+type: water agent
+use_for: Lowers mash and sparge pH.
+chemical_formula: C3H6O3
+notes: Sold in various strengths; How to Brew lists 88 % lactic acid at 11.8 mEq/ml.
+sources:
+  - url: https://pubchem.ncbi.nlm.nih.gov/compound/612
+    title: "PubChem: Lactic Acid (CID 612)"
+    publisher: National Center for Biotechnology Information
+    retrieved: "2026-11-26"
+  - url: https://howtobrew.com/section-3/chapter-15/
+    title: "How to Brew, Chapter 15"
+    publisher: John Palmer
+    retrieved: "2026-11-26"
+verified: true

@@ -1,0 +1,22 @@
+name: Campden tablet
+aliases:
+  - Potassium metabisulfite
+  - Sodium metabisulfite
+type: water agent
+use_for: Removes chlorine and chloramine from brewing water.
+chemical_formula: K2S2O5 or Na2S2O5
+notes: Tablets are potassium or sodium metabisulfite. How to Brew gives one tablet per 20 US gallons (about 76 litres).
+sources:
+  - url: https://howtobrew.com/section-1/chapter-4/
+    title: "How to Brew, Chapter 4"
+    publisher: John Palmer
+    retrieved: "2026-11-26"
+  - url: https://pubchem.ncbi.nlm.nih.gov/compound/28019
+    title: "PubChem: Potassium Metabisulfite (CID 28019)"
+    publisher: National Center for Biotechnology Information
+    retrieved: "2026-11-26"
+  - url: https://pubchem.ncbi.nlm.nih.gov/compound/656671
+    title: "PubChem: Sodium Pyrosulfite (CID 656671)"
+    publisher: National Center for Biotechnology Information
+    retrieved: "2026-11-26"
+verified: true

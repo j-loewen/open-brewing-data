@@ -1,0 +1,13 @@
+name: Epsom salt
+aliases:
+  - Magnesium sulfate heptahydrate
+  - Magnesium sulfate
+type: water agent
+use_for: Adds magnesium and sulfate to brewing water.
+chemical_formula: MgSO4·7H2O
+sources:
+  - url: https://pubchem.ncbi.nlm.nih.gov/compound/24843
+    title: "PubChem: Magnesium Sulfate Heptahydrate (CID 24843)"
+    publisher: National Center for Biotechnology Information
+    retrieved: "2026-11-26"
+verified: true

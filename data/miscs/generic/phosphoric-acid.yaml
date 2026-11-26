@@ -1,0 +1,15 @@
+name: Phosphoric acid
+type: water agent
+use_for: Lowers mash and sparge pH.
+chemical_formula: H3PO4
+notes: Sold in various strengths; How to Brew lists 10 % phosphoric acid at 1.1 mEq/ml and notes that it reacts with calcium in the mash.
+sources:
+  - url: https://pubchem.ncbi.nlm.nih.gov/compound/1004
+    title: "PubChem: Phosphoric Acid (CID 1004)"
+    publisher: National Center for Biotechnology Information
+    retrieved: "2026-11-26"
+  - url: https://howtobrew.com/section-3/chapter-15/
+    title: "How to Brew, Chapter 15"
+    publisher: John Palmer
+    retrieved: "2026-11-26"
+verified: true

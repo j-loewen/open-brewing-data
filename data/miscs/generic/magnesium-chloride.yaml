@@ -1,0 +1,12 @@
+name: Magnesium chloride
+aliases:
+  - Magnesium chloride hexahydrate
+type: water agent
+use_for: Adds magnesium and chloride to brewing water.
+chemical_formula: MgCl2·6H2O
+sources:
+  - url: https://pubchem.ncbi.nlm.nih.gov/compound/24644
+    title: "PubChem: Magnesium chloride hexahydrate (CID 24644)"
+    publisher: National Center for Biotechnology Information
+    retrieved: "2026-11-26"
+verified: true
