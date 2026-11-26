@@ -1,0 +1,19 @@
+name: American IPA
+code: 21A
+category: IPA
+category_number: 21
+style_letter: A
+type: beer
+fermentation: ale
+original_gravity: { min: 1.056, max: 1.070, unit: sg }
+final_gravity: { min: 1.008, max: 1.014, unit: sg }
+bitterness: { min: 40, max: 70, unit: IBUs }
+color: { min: 6, max: 14, unit: SRM }
+abv: { min: 5.5, max: 7.5, unit: "%" }
+tags: [bitter, craft-style, high-strength, hoppy, ipa-family, north-america, pale-color, top-fermented]
+sources:
+  - url: https://www.bjcp.org/style/2021/21/21A/american-ipa/
+    title: "BJCP 2021: 21A American IPA"
+    publisher: Beer Judge Certification Program
+    retrieved: "2026-11-26"
+verified: true

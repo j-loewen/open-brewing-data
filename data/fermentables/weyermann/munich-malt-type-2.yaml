@@ -1,0 +1,28 @@
+name: Munich Malt Type 2
+aliases: [Munich Malt Type II]
+generic: munich-malt
+type: grain
+grain_group: base
+raw_material: barley
+country: DE
+description: The darker of Weyermann's two Munich malts. Has enough enzymes to make up the whole grist.
+color: { min: 20, max: 25, unit: EBC }
+yield_fine_grind: { min: 78, unit: "%" }
+moisture: { max: 4, unit: "%" }
+protein: { min: 9, max: 12.5, unit: "%" }
+kolbach_index: { min: 38, max: 47, unit: "%" }
+saccharification_time: { max: 20, unit: min }
+viscosity: { max: 1.69, unit: mPa-s }
+friability: { min: 75, unit: "%" }
+glassy: { max: 3.5, unit: "%" }
+max_in_batch: { max: 100, unit: "%" }
+recommend_mash: true
+enzyme_activity: medium
+notes: Spec sheet values per crop year. The yield is the sheet's "Extract (dry substance)". Viscosity is measured on an 8.6 % wort. The sheet also gives 8-9.9 °L.
+sources:
+  - url: https://www.weyermann.de/wp-content/uploads/2021/01/Weyermann%C2%AE-Munich-Malt-Type-2_Specification.pdf
+    title: Weyermann Munich Malt Type 2 - Product Specification
+    publisher: Mich. Weyermann GmbH & Co. KG
+    document_version: Crop 2026, valid after 2026-09-03
+    retrieved: "2026-11-26"
+verified: true

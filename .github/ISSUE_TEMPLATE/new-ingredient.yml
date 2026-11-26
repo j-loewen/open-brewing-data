@@ -1,0 +1,38 @@
+name: Add or correct an ingredient
+description: Suggest a product, variety, yeast, water profile or style, or report a wrong value.
+labels: [data]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type
+      options: [Fermentable / malt, Hop, Yeast / culture, Misc. ingredient, Water profile, Style, Producer]
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Product name and producer
+      placeholder: "e.g. CARAMUNICH Type 2 by Weyermann"
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Link to the source
+      description: Spec sheet, technical data sheet or product page from the producer. Please don't attach PDFs.
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Values or correction
+      description: The values you want added or changed, with units. Numbers only, no copied descriptions.
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Sourcing rules
+      options:
+        - label: I only included factual values (numbers, categories), no copied marketing text.
+          required: true

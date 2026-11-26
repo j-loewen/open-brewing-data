@@ -1,0 +1,19 @@
+name: Märzen
+code: 6A
+category: Amber Malty European Lager
+category_number: 6
+style_letter: A
+type: beer
+fermentation: lager
+original_gravity: { min: 1.054, max: 1.06, unit: sg }
+final_gravity: { min: 1.01, max: 1.014, unit: sg }
+bitterness: { min: 18, max: 24, unit: IBUs }
+color: { min: 8, max: 17, unit: SRM }
+abv: { min: 5.8, max: 6.3, unit: "%" }
+sources:
+  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/styles.json
+    title: "common-beer-data: styles.json"
+    publisher: Wall Brew Co (MIT License)
+    document_version: f769eaca36a3
+    retrieved: "2026-11-26"
+verified: false

@@ -1,0 +1,19 @@
+name: Australian Sparkling Ale
+code: 12B
+category: Pale Commonwealth Beer
+category_number: 12
+style_letter: B
+type: beer
+fermentation: ale
+original_gravity: { min: 1.038, max: 1.05, unit: sg }
+final_gravity: { min: 1.004, max: 1.006, unit: sg }
+bitterness: { min: 20, max: 35, unit: IBUs }
+color: { min: 4, max: 7, unit: SRM }
+abv: { min: 4.5, max: 6, unit: "%" }
+sources:
+  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/styles.json
+    title: "common-beer-data: styles.json"
+    publisher: Wall Brew Co (MIT License)
+    document_version: f769eaca36a3
+    retrieved: "2026-11-26"
+verified: false

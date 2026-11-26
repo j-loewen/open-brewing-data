@@ -1,0 +1,8 @@
+node_modules/
+dist/
+packages/js/data/
+packages/js/types.generated.d.ts
+packages/js/LICENSE*
+packages/js/NOTICE.md
+*.log
+.DS_Store

@@ -1,0 +1,19 @@
+name: Burton-on-Trent
+city: Burton upon Trent
+country: GB
+unit: ppm
+calcium: 352
+magnesium: 24
+bicarbonate: 320
+sulfate: 820
+sodium: 54
+chloride: 16
+associated_styles: [India Pale Ale]
+notes: Historical published values. The source warns that several of these profiles are not ion-balanced and should be treated as rough guides.
+sources:
+  - url: https://howtobrew.com/section-3/chapter-15/
+    title: "How to Brew, Chapter 15, Table 21: Water Profiles from Notable Brewing Cities"
+    publisher: John Palmer
+    note: "Palmer cites: Malting and Brewing Science Vol. 1"
+    retrieved: "2026-11-26"
+verified: true

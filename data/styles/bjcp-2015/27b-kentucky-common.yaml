@@ -1,0 +1,19 @@
+name: Kentucky Common
+code: 27B
+category: Historical Beer
+category_number: 27
+style_letter: B
+type: beer
+fermentation: ale
+original_gravity: { min: 1.044, max: 1.055, unit: sg }
+final_gravity: { min: 1.01, max: 1.018, unit: sg }
+bitterness: { min: 15, max: 30, unit: IBUs }
+color: { min: 11, max: 20, unit: SRM }
+abv: { min: 4, max: 5.5, unit: "%" }
+sources:
+  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/styles.json
+    title: "common-beer-data: styles.json"
+    publisher: Wall Brew Co (MIT License)
+    document_version: f769eaca36a3
+    retrieved: "2026-11-26"
+verified: false

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "style.schema.json",
+  "title": "Style",
+  "description": "Identifiers and vital statistics of a style. Description texts of style guides are not stored. File: data/styles/<style-guide>/<slug>.yaml",
+  "type": "object",
+  "allOf": [{ "$ref": "defs.schema.json#/$defs/entry" }],
+  "required": ["code", "category", "type"],
+  "unevaluatedProperties": false,
+  "properties": {
+    "code": { "type": "string", "description": "e.g. '21A'" },
+    "category": { "type": "string" },
+    "category_number": { "type": "integer" },
+    "style_letter": { "type": "string", "pattern": "^[A-Z]$" },
+    "type": { "enum": ["beer", "cider", "kombucha", "mead", "other", "soda", "wine"] },
+    "fermentation": { "enum": ["ale", "lager", "mixed", "other"] },
+    "original_gravity": { "$ref": "defs.schema.json#/$defs/gravity" },
+    "final_gravity": { "$ref": "defs.schema.json#/$defs/gravity" },
+    "bitterness": { "$ref": "defs.schema.json#/$defs/bitterness" },
+    "color": { "$ref": "defs.schema.json#/$defs/color" },
+    "abv": { "$ref": "defs.schema.json#/$defs/percent" },
+    "carbonation": { "$ref": "defs.schema.json#/$defs/carbonation" }
+  }
+}

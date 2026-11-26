@@ -1,0 +1,19 @@
+name: Imperial Stout
+code: 20C
+category: American Porter And Stout
+category_number: 20
+style_letter: C
+type: beer
+fermentation: ale
+original_gravity: { min: 1.075, max: 1.115, unit: sg }
+final_gravity: { min: 1.018, max: 1.03, unit: sg }
+bitterness: { min: 50, max: 90, unit: IBUs }
+color: { min: 30, max: 40, unit: SRM }
+abv: { min: 8, max: 12, unit: "%" }
+sources:
+  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/styles.json
+    title: "common-beer-data: styles.json"
+    publisher: Wall Brew Co (MIT License)
+    document_version: f769eaca36a3
+    retrieved: "2026-11-26"
+verified: false

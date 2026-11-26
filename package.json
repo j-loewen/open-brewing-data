@@ -1,0 +1,31 @@
+{
+  "name": "open-brewing-data-workspace",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Tooling for open-brewing-data: validation, build and import scripts. The published package lives in packages/js.",
+  "type": "module",
+  "license": "AGPL-3.0-only",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "validate": "tsx tools/validate.ts",
+    "build": "tsx tools/build.ts",
+    "new": "tsx tools/new.ts",
+    "import:common-beer-data": "tsx tools/import-common-beer-data.ts",
+    "test": "vitest run",
+    "test:package": "tsx tools/check-package.ts",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run validate && npm run build && npm run typecheck && npm test && npm run test:package"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "ajv": "^8.20.0",
+    "ajv-formats": "^3.0.1",
+    "json-schema-to-typescript": "^16.0.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2",
+    "yaml": "^2.9.1"
+  }
+}

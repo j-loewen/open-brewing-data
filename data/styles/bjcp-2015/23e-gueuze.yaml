@@ -1,0 +1,19 @@
+name: Gueuze
+code: 23E
+category: European Sour Ale
+category_number: 23
+style_letter: E
+type: beer
+fermentation: ale
+original_gravity: { min: 1.04, max: 1.06, unit: sg }
+final_gravity: { min: 1, max: 1.006, unit: sg }
+bitterness: { min: 0, max: 10, unit: IBUs }
+color: { min: 3, max: 7, unit: SRM }
+abv: { min: 5, max: 8, unit: "%" }
+sources:
+  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/styles.json
+    title: "common-beer-data: styles.json"
+    publisher: Wall Brew Co (MIT License)
+    document_version: f769eaca36a3
+    retrieved: "2026-11-26"
+verified: false

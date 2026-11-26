@@ -1,0 +1,26 @@
+name: SafAle US-05
+product_id: US-05
+type: ale
+form: dry
+species: Saccharomyces cerevisiae
+description: Neutral American ale yeast. Can be pitched directly or rehydrated first.
+attenuation: { min: 78, max: 82, unit: "%" }
+temperature: { min: 18, max: 26, unit: C }
+alcohol_tolerance: { min: 9, max: 11, unit: "%" }
+sedimentation: medium
+esters: low
+higher_alcohols: medium
+dosage: { min: 50, max: 80, unit: g/hl }
+viable_cells: { min: 10000000000, unit: cfu/g }
+notes: Fermentis measured attenuation in standard wort at 18 °P and 20 °C. The data sheet gives flocculation as "+/-", which is not stored. Alcohol tolerance is from the product page.
+sources:
+  - url: https://cdn.bfldr.com/G7S7MSWL/as/38n9np39rf7xfhs5ccmf845/SafAle_US-05_TDS_-_Technical_Data_Sheet
+    title: SafAle US-05 - Technical Data Sheet
+    publisher: Fermentis
+    document_version: REV Feb21
+    retrieved: "2026-11-26"
+  - url: https://fermentis.com/en/product/safale-us-05/
+    title: SafAle US-05 - product page
+    publisher: Fermentis
+    retrieved: "2026-11-26"
+verified: true

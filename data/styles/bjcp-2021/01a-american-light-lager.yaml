@@ -1,0 +1,19 @@
+name: American Light Lager
+code: 1A
+category: Standard American Beer
+category_number: 1
+style_letter: A
+type: beer
+fermentation: lager
+original_gravity: { min: 1.028, max: 1.040, unit: sg }
+final_gravity: { min: 0.998, max: 1.008, unit: sg }
+bitterness: { min: 8, max: 12, unit: IBUs }
+color: { min: 2, max: 3, unit: SRM }
+abv: { min: 2.8, max: 4.2, unit: "%" }
+tags: [balanced, bottom-fermented, lagered, north-america, pale-color, pale-lager-family, session-strength, traditional-style]
+sources:
+  - url: https://www.bjcp.org/style/2021/1/1A/american-light-lager/
+    title: "BJCP 2021: 1A American Light Lager"
+    publisher: Beer Judge Certification Program
+    retrieved: "2026-11-26"
+verified: true

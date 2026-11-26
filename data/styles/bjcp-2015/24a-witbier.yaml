@@ -1,0 +1,19 @@
+name: Witbier
+code: 24A
+category: Belgian Ale
+category_number: 24
+style_letter: A
+type: beer
+fermentation: ale
+original_gravity: { min: 1.044, max: 1.052, unit: sg }
+final_gravity: { min: 1.008, max: 1.012, unit: sg }
+bitterness: { min: 8, max: 20, unit: IBUs }
+color: { min: 2, max: 4, unit: SRM }
+abv: { min: 4.5, max: 5.5, unit: "%" }
+sources:
+  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/styles.json
+    title: "common-beer-data: styles.json"
+    publisher: Wall Brew Co (MIT License)
+    document_version: f769eaca36a3
+    retrieved: "2026-11-26"
+verified: false

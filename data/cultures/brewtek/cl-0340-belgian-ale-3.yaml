@@ -1,0 +1,13 @@
+name: "CL-0340 Belgian Ale #3"
+product_id: CL-0340
+type: ale
+form: liquid
+temperature: { min: 16.7, max: 22.2, unit: C }
+flocculation: medium
+sources:
+  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/yeasts.json
+    title: "common-beer-data: yeasts.json"
+    publisher: Wall Brew Co (MIT License)
+    document_version: f769eaca36a3
+    retrieved: "2026-11-26"
+verified: false

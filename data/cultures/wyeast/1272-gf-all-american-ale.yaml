@@ -1,0 +1,13 @@
+name: 1272 GF All American Ale
+type: ale
+form: liquid
+temperature: { min: 15.6, max: 22.2, unit: C }
+flocculation: high
+notes: Upstream gives product id "1272" to more than one wyeast product. Left out until checked against the producer.
+sources:
+  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/yeasts.json
+    title: "common-beer-data: yeasts.json"
+    publisher: Wall Brew Co (MIT License)
+    document_version: f769eaca36a3
+    retrieved: "2026-11-26"
+verified: false

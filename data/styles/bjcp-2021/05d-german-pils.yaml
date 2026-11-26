@@ -1,0 +1,19 @@
+name: German Pils
+code: 5D
+category: Pale Bitter European Beer
+category_number: 5
+style_letter: D
+type: beer
+fermentation: lager
+original_gravity: { min: 1.044, max: 1.050, unit: sg }
+final_gravity: { min: 1.008, max: 1.013, unit: sg }
+bitterness: { min: 22, max: 40, unit: IBUs }
+color: { min: 2, max: 4, unit: SRM }
+abv: { min: 4.4, max: 5.2, unit: "%" }
+tags: [bitter, bottom-fermented, central-europe, hoppy, lagered, pale-color, pilsner-family, standard-strength, traditional-style]
+sources:
+  - url: https://www.bjcp.org/style/2021/5/5D/german-pils/
+    title: "BJCP 2021: 5D German Pils"
+    publisher: Beer Judge Certification Program
+    retrieved: "2026-11-26"
+verified: true

@@ -1,0 +1,14 @@
+name: Invert Sugar
+type: sugar
+color: { typical: 0, unit: SRM }
+yield_fine_grind: { typical: 100, unit: "%" }
+potential: { typical: 1.046, unit: sg }
+max_in_batch: { max: 10, unit: "%" }
+recommend_mash: false
+sources:
+  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/fermentables.json
+    title: "common-beer-data: fermentables.json"
+    publisher: Wall Brew Co (MIT License)
+    document_version: f769eaca36a3
+    retrieved: "2026-11-26"
+verified: false

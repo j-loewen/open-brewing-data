@@ -1,0 +1,25 @@
+name: CARAMUNICH Type 3
+aliases: [Caramunich Type III, Caramunich III]
+generic: caramunich-malt
+type: grain
+grain_group: caramel
+raw_material: barley
+country: DE
+description: The darkest of the three CARAMUNICH caramel malts, for amber to dark copper beers. No enzyme activity.
+color: { min: 140, max: 160, unit: EBC }
+yield_fine_grind: { min: 73, unit: "%" }
+moisture: { max: 8, unit: "%" }
+max_in_batch: { max: 10, unit: "%" }
+enzyme_activity: none
+notes: Weyermann recommends up to 10 % of the grist and notes that more may be needed. The sheet also gives 53.2-60.8 °L. CARAMUNICH is a registered trademark of Mich. Weyermann GmbH & Co. KG.
+sources:
+  - url: https://www.weyermann.de/wp-content/uploads/2021/01/Weyermann%C2%AE-CARAMUNICH%C2%AE-Type-3_Specification.pdf
+    title: Weyermann CARAMUNICH Type 3 - Product Specification
+    publisher: Mich. Weyermann GmbH & Co. KG
+    document_version: Crop 2026, valid after 2026-09-03
+    retrieved: "2026-11-26"
+  - url: https://www.weyermann.de/en-us/product/weyermann-caramunich-type-3/
+    title: Weyermann CARAMUNICH Type 3 - product page
+    publisher: Mich. Weyermann GmbH & Co. KG
+    retrieved: "2026-11-26"
+verified: true

@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hop.schema.json",
+  "title": "Hop",
+  "description": "A hop variety (data/hops/varieties/<slug>.yaml) or a producer's hop product (data/hops/<producer>/<slug>.yaml).",
+  "type": "object",
+  "allOf": [{ "$ref": "defs.schema.json#/$defs/entry" }],
+  "required": ["alpha_acid"],
+  "unevaluatedProperties": false,
+  "properties": {
+    "product_id": { "type": "string" },
+    "variety": { "$ref": "defs.schema.json#/$defs/slug", "description": "Slug of the variety in data/hops/varieties. Only for producer products." },
+    "country": { "$ref": "defs.schema.json#/$defs/country" },
+    "type": { "enum": ["aroma", "bittering", "flavor", "aroma/bittering", "bittering/flavor", "aroma/flavor", "aroma/bittering/flavor"] },
+    "form": { "enum": ["extract", "leaf", "leaf (wet)", "pellet", "powder", "plug"] },
+    "crop_year": { "type": "integer" },
+    "alpha_acid": { "$ref": "defs.schema.json#/$defs/percent" },
+    "beta_acid": { "$ref": "defs.schema.json#/$defs/percent" },
+    "cohumulone": { "$ref": "defs.schema.json#/$defs/percent", "description": "Share of the alpha acids." },
+    "total_oil": { "$ref": "defs.schema.json#/$defs/oil_content" },
+    "oils": {
+      "type": "object",
+      "description": "Share of the total oil.",
+      "additionalProperties": false,
+      "properties": {
+        "myrcene": { "$ref": "defs.schema.json#/$defs/percent" },
+        "humulene": { "$ref": "defs.schema.json#/$defs/percent" },
+        "caryophyllene": { "$ref": "defs.schema.json#/$defs/percent" },
+        "farnesene": { "$ref": "defs.schema.json#/$defs/percent" },
+        "linalool": { "$ref": "defs.schema.json#/$defs/percent" },
+        "geraniol": { "$ref": "defs.schema.json#/$defs/percent" },
+        "b_pinene": { "$ref": "defs.schema.json#/$defs/percent" },
+        "limonene": { "$ref": "defs.schema.json#/$defs/percent" }
+      }
+    },
+    "storage_loss": { "$ref": "defs.schema.json#/$defs/percent", "description": "Alpha acid lost after 6 months at 20 °C (hop storage index expressed as %)." },
+    "substitutes": { "type": "array", "uniqueItems": true, "items": { "$ref": "defs.schema.json#/$defs/slug" }, "description": "Slugs of varieties in data/hops/varieties." }
+  }
+}

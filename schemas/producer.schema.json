@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "producer.schema.json",
+  "title": "Producer",
+  "description": "A maltster, hop grower or merchant, yeast lab or other supplier. File: data/producers/<slug>.yaml",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["name", "country", "kinds"],
+  "properties": {
+    "name": { "type": "string", "minLength": 1 },
+    "legal_name": { "type": "string" },
+    "aliases": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+    "country": { "$ref": "defs.schema.json#/$defs/country" },
+    "website": { "type": "string", "format": "uri" },
+    "kinds": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "enum": ["maltster", "hop-grower", "hop-merchant", "hop-processor", "yeast-lab", "sugar", "adjunct", "brewing-aids", "other"] }
+    },
+    "parent": { "$ref": "defs.schema.json#/$defs/slug", "description": "Slug of a parent company that is also listed in data/producers." },
+    "notes": { "type": "string" }
+  }
+}

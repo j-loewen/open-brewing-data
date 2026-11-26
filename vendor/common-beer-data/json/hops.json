@@ -1,0 +1,1030 @@
+{
+  "hops": [
+    {
+      "hop": {
+        "amount": 0,
+        "beta": 0.06,
+        "use": "Boil",
+        "name": "Summit",
+        "cohumulone": 0.3,
+        "time": 0,
+        "type": "Bittering",
+        "myrcene": 0.4,
+        "humulene": 0.2,
+        "hsi": 0.85,
+        "caryophyllene": 0.13,
+        "alpha": 0.18,
+        "form": "Pellet",
+        "version": 1,
+        "substitutes": "Columbus, Simcoe, Apollo"
+      }
+    },
+    {
+      "hop": {
+        "amount": 0,
+        "beta": 0.053,
+        "use": "Boil",
+        "name": "Columbus",
+        "cohumulone": 0.32,
+        "time": 0,
+        "type": "Both",
+        "myrcene": 0.34,
+        "humulene": 0.17,
+        "hsi": 0.55,
+        "caryophyllene": 0.09,
+        "alpha": 0.16,
+        "form": "Pellet",
+        "version": 1,
+        "substitutes": "Chinook, Northern Brewer, Nugget"
+      }
+    },
+    {
+      "hop": {
+        "amount": 0,
+        "beta": 0.08,
+        "use": "Boil",
+        "name": "El Dorado",
+        "cohumulone": 0.3,
+        "time": 0,
+        "type": "Both",
+        "myrcene": 0.57,
+        "humulene": 0.1,
+        "hsi": 0.75,
+        "caryophyllene": 0.06,
+        "alpha": 0.16,
+        "form": "Pellet",
+        "version": 1,
+        "substitutes": "Galena, Simcoe"
+      }
+    },
+    {
+      "hop": {
+        "amount": 0,
+        "beta": 0.035,
+        "use": "Boil",
+        "name": "Celeia",
+        "cohumulone": 0.25,
+        "time": 0,
+        "type": "Both",
+        "myrcene": 0.5,
+        "humulene": 0.17,
+        "hsi": 0.56,
+        "caryophyllene": 0.07,
+        "alpha": 0.055,
+        "form": "Pellet",
+        "version": 1,
+        "substitutes": "Saaz US"
+      }
+    },
+    {
+      "hop": {
+        "amount": 0,
+        "beta": 0.065,
+        "use": "Boil",
+        "name": "Crystal",
+        "cohumulone": 0.25,
+        "time": 0,
+        "type": "Aroma",
+        "myrcene": 0.45,
+        "humulene": 0.25,
+        "hsi": 0.65,
+        "caryophyllene": 0.07,
+        "alpha": 0.055,
+        "form": "Pellet",
+        "version": 1,
+        "substitutes": "Liberty, Mt Hood, Hallertau"
+      }
+    },
+    {
+      "hop": {
+        "amount": 0,
+        "beta": 0.098,
+        "use": "Boil",
+        "name": "Chelan",
+        "cohumulone": 0.34,
+        "time": 0,
+        "type": "Bittering",
+        "myrcene": 0.5,
+        "humulene": 0.13,
+        "hsi": 0.8,
+        "caryophyllene": 0.11,
+        "alpha": 0.15,
+        "form": "Pellet",
+        "version": 1,
+        "substitutes": "Galena, Nugget"
+      }
+    },
+    {
+      "hop": {
+        "amount": 0,
+        "beta": 0.04,
+        "use": "Boil",
+        "name": "Liberty",
+        "cohumulone": 0.25,
+        "time": 0,
+        "type": "Aroma",
+        "myrcene": 0.45,
+        "humulene": 0.31,
+        "hsi": 0.45,
+        "caryophyllene": 0.1,
+        "alpha": 0.05,
+        "form": "Pellet",
+        "version": 1,
+        "substitutes": "Mt Hood, Hallertau"
+      }
+    },
+    {
+      "hop": {
+        "amount": 0,
+        "beta": 0.055,
+        "use": "Boil",
+        "name": "Cluster",
+        "cohumulone": 0.39,
+        "time": 0,
+        "type": "Bittering",
+        "myrcene": 0.45,
+        "humulene": 0.17,
+        "hsi": 0.83,
+        "caryophyllene": 0.08,
+        "alpha": 0.085,
+        "form": "Pellet",
+        "version": 1,
+        "substitutes": "Galena, Eroica"
+      }
+    },
+    {
+      "hop": {
+        "amount": 0,
+        "beta": 0.05,
+        "use": "Boil",
+        "name": "Perle US",
+        "cohumulone": 0.28,
+        "time": 0,
+        "type": "Both",
+        "myrcene": 0.45,
+        "humulene": 0.3,
+        "hsi": 0.7,
+        "caryophyllene": 0.1,
+        "alpha": 0.095,
+        "form": "Pellet",
+        "version": 1,
+        "substitutes": "Northern Brewer"
+      }
+    },
+    {
+      "hop": {
+        "amount": 0,
+        "beta": 0.11,
+        "use": "Boil",
+        "name": "Tillicum",
+        "cohumulone": 0.34,
+        "time": 0,
+        "type": "Bittering",
+        "myrcene": 0.39,
+        "humulene": 0.15,
+        "hsi": 0.8,
+        "caryophyllene": 0.07,
+        "alpha": 0.15,
+        "form": "Pellet",
+        "version": 1,
+        "substitutes": "Galena, Chelan"
+      }
+    },
+    {
+      "hop": {
+        "amount": 0,
+        "beta": 0.082,
+        "use": "Boil",
+        "name": "Glacier",
+        "cohumulone": 0.13,
+        "time": 0,
+        "type": "Aroma",
+        "myrcene": 0.45,
+        "humulene": 0.3,
+        "hsi": 0.7,
+        "caryophyllene": 0.1,
+        "alpha": 0.055,
+        "form": "Pellet",
+        "version": 1,
+        "substitutes": "Willamette"
+      }
+    },
+    {
+      "hop": {
+        "amount": 0,
+        "beta": 0.08,
+        "use": "Boil",
+        "name": "Mt. Hood",
+        "cohumulone": 0.22,
+        "time": 0,
+        "type": "Aroma",
+        "myrcene": 0.35,
+        "humulene": 0.2,
+        "hsi": 0.55,
+        "caryophyllene": 0.11,
+        "alpha": 0.07,
+        "form": "Pellet",
+        "version": 1,
+        "substitutes": "Crystal"
+      }
+    },
+    {
+      "hop": {
+        "amount": 0,
+        "beta": 0.05,
+        "use": "Boil",
+        "name": "Simcoe",
+        "cohumulone": 0.17,
+        "time": 0,
+        "type": "Aroma",
+        "myrcene": 0.65,
+        "humulene": 0.15,
+        "hsi": 0.75,
+        "caryophyllene": 0.07,
+        "alpha": 0.14,
+        "form": "Pellet",
+        "version": 1,
+        "substitutes": "Summit"
+      }
+    },
+    {
+      "hop": {
+        "amount": 0,
+        "beta": 0.07,
+        "use": "Boil",
+        "name": "Cascade",
+        "cohumulone": 0.35,
+        "time": 0,
+        "type": "Aroma",
+        "myrcene": 0.5,
+        "humulene": 0.12,
+        "hsi": 0.5,
+        "caryophyllene": 0.05,
+        "alpha": 0.07,
+        "form": "Pellet",
+        "version": 1,
+        "substitutes": "Centennial, Amarillo, Columbus"
+      }
+    },
+    {
+      "hop": {
+        "amount": 0,
+        "beta": 0.045,
+        "use": "Boil",
+        "name": "Willamette",
+        "cohumulone": 0.3,
+        "time": 0,
+        "type": "Aroma",
+        "myrcene": 0.45,
+        "humulene": 0.25,
+        "hsi": 0.6,
+        "caryophyllene": 0.07,
+        "alpha": 0.06,
+        "form": "Pellet",
+        "version": 1,
+        "substitutes": "Fuggle, Glacier"
+      }
+    },
+    {
+      "hop": {
+        "amount": 0,
+        "beta": 0.04,
+        "use": "Boil",
+        "name": "Spalt",
+        "cohumulone": 0.25,
+        "time": 0,
+        "type": "Aroma",
+        "myrcene": 0.3,
+        "humulene": 0.025,
+        "hsi": 0.55,
+        "caryophyllene": 0.1,
+        "alpha": 0.041,
+        "form": "Pellet",
+        "version": 1,
+        "substitutes": "Saaz, Hallertau, Sterling"
+      }
+    },
+    {
+      "hop": {
+        "amount": 0,
+        "beta": 0.06,
+        "use": "Boil",
+        "name": "Sterling",
+        "cohumulone": 0.25,
+        "time": 0,
+        "type": "Aroma",
+        "myrcene": 0.45,
+        "humulene": 0.2,
+        "hsi": 0.65,
+        "caryophyllene": 0.06,
+        "alpha": 0.05,
+        "form": "Pellet",
+        "version": 1,
+        "substitutes": "Saaz"
+      }
+    },
+    {
+      "hop": {
+        "amount": 0,
+        "beta": 0.045,
+        "use": "Boil",
+        "name": "Eroica",
+        "cohumulone": 0.4,
+        "time": 0,
+        "type": "Bittering",
+        "myrcene": 0.6,
+        "humulene": 0.005,
+        "hsi": 0.8,
+        "caryophyllene": 0.09,
+        "alpha": 0.12,
+        "form": "Pellet",
+        "version": 1,
+        "substitutes": "Galena, Cluster, Brewer's Gold"
+      }
+    },
+    {
+      "hop": {
+        "amount": 0,
+        "beta": 0.048,
+        "use": "Boil",
+        "name": "Northdown",
+        "cohumulone": 0.3,
+        "time": 0,
+        "type": "Both",
+        "myrcene": 0.25,
+        "humulene": 0.4,
+        "hsi": 0.65,
+        "caryophyllene": 0.15,
+        "alpha": 0.085,
+        "form": "Pellet",
+        "version": 1,
+        "substitutes": "Challenger"
+      }
+    },
+    {
+      "hop": {
+        "amount": 0,
+        "beta": 0.045,
+        "use": "Boil",
+        "name": "Strisselspalt",
+        "cohumulone": 0.25,
+        "time": 0,
+        "type": "Aroma",
+        "myrcene": 0.42,
+        "humulene": 0.22,
+        "hsi": 0.65,
+        "caryophyllene": 0.09,
+        "alpha": 0.045,
+        "form": "Pellet",
+        "version": 1,
+        "substitutes": "Hallertau, Mt Hood"
+      }
+    },
+    {
+      "hop": {
+        "amount": 0,
+        "beta": 0.045,
+        "use": "Boil",
+        "name": "Brewer's Gold US",
+        "cohumulone": 0.4,
+        "time": 0,
+        "type": "Bittering",
+        "myrcene": 0.4,
+        "humulene": 0.35,
+        "hsi": 0.1,
+        "caryophyllene": 0.35,
+        "alpha": 0.1,
+        "form": "Pellet",
+        "version": 1,
+        "substitutes": "Cascade, Galena"
+      }
+    },
+    {
+      "hop": {
+        "amount": 0,
+        "beta": 0.06,
+        "use": "Boil",
+        "name": "Nugget",
+        "cohumulone": 0.26,
+        "time": 0,
+        "type": "Bittering",
+        "myrcene": 0.54,
+        "humulene": 0.17,
+        "hsi": 0.75,
+        "caryophyllene": 0.08,
+        "alpha": 0.14,
+        "form": "Pellet",
+        "version": 1,
+        "substitutes": "Galena"
+      }
+    },
+    {
+      "hop": {
+        "amount": 0,
+        "beta": 0.05,
+        "use": "Boil",
+        "name": "Horizon",
+        "cohumulone": 0.2,
+        "time": 0,
+        "type": "Both",
+        "myrcene": 0.65,
+        "humulene": 0.12,
+        "hsi": 0.85,
+        "caryophyllene": 0.1,
+        "alpha": 0.1,
+        "form": "Pellet",
+        "version": 1,
+        "substitutes": "Magnum"
+      }
+    },
+    {
+      "hop": {
+        "amount": 0,
+        "beta": 0.045,
+        "use": "Boil",
+        "name": "Ultra",
+        "cohumulone": 0.3,
+        "time": 0,
+        "type": "Aroma",
+        "myrcene": 0.3,
+        "humulene": 0.35,
+        "hsi": 0.65,
+        "caryophyllene": 0.1,
+        "alpha": 0.035,
+        "form": "Pellet",
+        "version": 1,
+        "substitutes": "Hallertau, Saaz"
+      }
+    },
+    {
+      "hop": {
+        "amount": 0,
+        "beta": 0.05,
+        "use": "Boil",
+        "name": "Ahtanum",
+        "cohumulone": 0.3,
+        "time": 0,
+        "type": "Aroma",
+        "myrcene": 0.5,
+        "humulene": 0.18,
+        "hsi": 0.5,
+        "caryophyllene": 0.1,
+        "alpha": 0.057,
+        "form": "Pellet",
+        "version": 1,
+        "substitutes": "Willamette, Centennial, Cascade"
+      }
+    },
+    {
+      "hop": {
+        "amount": 0,
+        "beta": 0.04,
+        "use": "Boil",
+        "name": "Mosaic",
+        "cohumulone": 0.22,
+        "time": 0,
+        "type": "Aroma",
+        "myrcene": 0.5,
+        "humulene": 0.1,
+        "hsi": 0.75,
+        "caryophyllene": 0.05,
+        "alpha": 0.135,
+        "form": "Pellet",
+        "version": 1,
+        "substitutes": "Citra"
+      }
+    },
+    {
+      "hop": {
+        "amount": 0,
+        "beta": 0.05,
+        "use": "Boil",
+        "name": "Bravo",
+        "cohumulone": 0.32,
+        "time": 0,
+        "type": "Bittering",
+        "myrcene": 0.38,
+        "humulene": 0.2,
+        "hsi": 0.7,
+        "caryophyllene": 0.1,
+        "alpha": 0.18,
+        "form": "Pellet",
+        "version": 1,
+        "substitutes": "Columbus, CTZ, Nugget"
+      }
+    },
+    {
+      "hop": {
+        "amount": 0,
+        "beta": 0.037,
+        "use": "Boil",
+        "name": "Challenger",
+        "cohumulone": 0.2,
+        "time": 0,
+        "type": "Both",
+        "myrcene": 0.36,
+        "humulene": 0.3,
+        "hsi": 0.8,
+        "caryophyllene": 0.09,
+        "alpha": 0.021,
+        "form": "Pellet",
+        "version": 1,
+        "substitutes": "Admiral, Perle"
+      }
+    },
+    {
+      "hop": {
+        "amount": 0,
+        "beta": 0.03,
+        "use": "Boil",
+        "name": "Golding US",
+        "cohumulone": 0.2,
+        "time": 0,
+        "type": "Aroma",
+        "myrcene": 0.3,
+        "humulene": 0.4,
+        "hsi": 0.65,
+        "caryophyllene": 0.15,
+        "alpha": 0.06,
+        "form": "Pellet",
+        "version": 1,
+        "substitutes": "Fuggle, East Kent Golding"
+      }
+    },
+    {
+      "hop": {
+        "amount": 0,
+        "beta": 0.06,
+        "use": "Boil",
+        "name": "Magnum US",
+        "cohumulone": 0.25,
+        "time": 0,
+        "type": "Bittering",
+        "myrcene": 0.3,
+        "humulene": 0.35,
+        "hsi": 0.85,
+        "caryophyllene": 0.1,
+        "alpha": 0.14,
+        "form": "Pellet",
+        "version": 1,
+        "substitutes": "Hallertau, Columbus, Nugget"
+      }
+    },
+    {
+      "hop": {
+        "amount": 0,
+        "beta": 0.055,
+        "use": "Boil",
+        "name": "Galaxy",
+        "cohumulone": 0.36,
+        "time": 0,
+        "type": "Both",
+        "myrcene": 0.5,
+        "humulene": 0.01,
+        "hsi": 0.55,
+        "caryophyllene": 0.06,
+        "alpha": 0.13,
+        "form": "Pellet",
+        "version": 1,
+        "substitutes": "Topaz, Citra, Cascade"
+      }
+    },
+    {
+      "hop": {
+        "amount": 0,
+        "beta": 0.08,
+        "use": "Boil",
+        "name": "Apollo",
+        "cohumulone": 0.25,
+        "time": 0,
+        "type": "Bittering",
+        "myrcene": 0.4,
+        "humulene": 0.3,
+        "hsi": 0.85,
+        "caryophyllene": 0.18,
+        "alpha": 0.2,
+        "form": "Pellet",
+        "version": 1,
+        "substitutes": "Nugget, Columbus, CTZ"
+      }
+    },
+    {
+      "hop": {
+        "amount": 0,
+        "beta": 0.05,
+        "use": "Boil",
+        "name": "CTZ",
+        "cohumulone": 0.35,
+        "time": 0,
+        "type": "Bittering",
+        "myrcene": 0.5,
+        "humulene": 0.12,
+        "hsi": 0.8,
+        "caryophyllene": 0.07,
+        "alpha": 0.17,
+        "form": "Pellet",
+        "version": 1,
+        "substitutes": "Columbus, Apollo"
+      }
+    },
+    {
+      "hop": {
+        "amount": 0,
+        "beta": 0.02,
+        "use": "Boil",
+        "name": "Fuggle US",
+        "cohumulone": 0.27,
+        "time": 0,
+        "type": "Aroma",
+        "myrcene": 0.4,
+        "humulene": 0.25,
+        "hsi": 0.5,
+        "caryophyllene": 0.09,
+        "alpha": 0.055,
+        "form": "Pellet",
+        "version": 1,
+        "substitutes": "Willamette, Newport"
+      }
+    },
+    {
+      "hop": {
+        "amount": 0,
+        "beta": 0.08,
+        "use": "Boil",
+        "name": "Santiam",
+        "cohumulone": 0.2,
+        "time": 0,
+        "type": "Aroma",
+        "myrcene": 0.3,
+        "humulene": 0.25,
+        "hsi": 0.45,
+        "caryophyllene": 0.055,
+        "alpha": 0.07,
+        "form": "Pellet",
+        "version": 1,
+        "substitutes": "Spalt, Hallertau, Liberty"
+      }
+    },
+    {
+      "hop": {
+        "amount": 0,
+        "beta": 0.07,
+        "use": "Boil",
+        "name": "Delta",
+        "cohumulone": 0.23,
+        "time": 0,
+        "type": "Aroma",
+        "myrcene": 0.35,
+        "humulene": 0.3,
+        "hsi": 0.85,
+        "caryophyllene": 0.12,
+        "alpha": 0.07,
+        "form": "Pellet",
+        "version": 1,
+        "substitutes": "Fuggle, Willamette"
+      }
+    },
+    {
+      "hop": {
+        "amount": 0,
+        "beta": 0.1,
+        "use": "Boil",
+        "name": "Super Galena",
+        "cohumulone": 0.4,
+        "time": 0,
+        "type": "Bittering",
+        "myrcene": 0.5,
+        "humulene": 0.35,
+        "hsi": 0.7,
+        "caryophyllene": 0.1,
+        "alpha": 0.16,
+        "form": "Pellet",
+        "version": 1,
+        "substitutes": "Galena, Columbus, CTZ, Eroica"
+      }
+    },
+    {
+      "hop": {
+        "amount": 0,
+        "beta": 0.06,
+        "use": "Boil",
+        "name": "Bullion",
+        "cohumulone": 0.4,
+        "time": 0,
+        "type": "Bittering",
+        "myrcene": 0.5,
+        "humulene": 0.25,
+        "hsi": 0.45,
+        "caryophyllene": 0.1,
+        "alpha": 0.08,
+        "form": "Pellet",
+        "version": 1,
+        "substitutes": "Columbus, Chinook, Galena"
+      }
+    },
+    {
+      "hop": {
+        "amount": 0,
+        "beta": 0.04,
+        "use": "Boil",
+        "name": "Tettnanger",
+        "cohumulone": 0.2,
+        "time": 0,
+        "type": "Both",
+        "myrcene": 0.24,
+        "humulene": 0.2,
+        "hsi": 0.55,
+        "caryophyllene": 0.06,
+        "alpha": 0.05,
+        "form": "Pellet",
+        "version": 1,
+        "substitutes": "Spalt, Saaz"
+      }
+    },
+    {
+      "hop": {
+        "amount": 0,
+        "beta": 0.045,
+        "use": "Boil",
+        "name": "Citra",
+        "cohumulone": 0.3,
+        "time": 0,
+        "type": "Both",
+        "myrcene": 0.65,
+        "humulene": 0.1,
+        "hsi": 0.75,
+        "caryophyllene": 0.05,
+        "alpha": 0.13,
+        "form": "Pellet",
+        "version": 1,
+        "substitutes": "Cascade, Simcoe"
+      }
+    },
+    {
+      "hop": {
+        "amount": 0,
+        "beta": 0.045,
+        "use": "Boil",
+        "name": "Saaz US",
+        "cohumulone": 0.25,
+        "time": 0,
+        "type": "Aroma",
+        "myrcene": 0.3,
+        "humulene": 0.2,
+        "hsi": 0.5,
+        "caryophyllene": 0.06,
+        "alpha": 0.045,
+        "form": "Pellet",
+        "version": 1,
+        "substitutes": "Centennial, Amarillo"
+      }
+    },
+    {
+      "hop": {
+        "amount": 0,
+        "beta": 0.03,
+        "use": "Boil",
+        "name": "East Kent Golding",
+        "cohumulone": 0.3,
+        "time": 0,
+        "type": "Aroma",
+        "myrcene": 0.3,
+        "humulene": 0.3,
+        "hsi": 0.75,
+        "caryophyllene": 0.1,
+        "alpha": 0.06,
+        "form": "Pellet",
+        "version": 1,
+        "substitutes": "Fuggle, Golding"
+      }
+    },
+    {
+      "hop": {
+        "amount": 0,
+        "beta": 0.055,
+        "use": "Boil",
+        "name": "Warrior",
+        "cohumulone": 0.26,
+        "time": 0,
+        "type": "Bittering",
+        "myrcene": 0.45,
+        "humulene": 0.17,
+        "hsi": 0.76,
+        "caryophyllene": 0.1,
+        "alpha": 0.18,
+        "form": "Pellet",
+        "version": 1,
+        "substitutes": "Nugget, Columbus"
+      }
+    },
+    {
+      "hop": {
+        "amount": 0,
+        "beta": 0.053,
+        "use": "Boil",
+        "name": "Millennium",
+        "cohumulone": 0.3,
+        "time": 0,
+        "type": "Bittering",
+        "myrcene": 0.35,
+        "humulene": 0.25,
+        "hsi": 0.75,
+        "caryophyllene": 0.1,
+        "alpha": 0.165,
+        "form": "Pellet",
+        "version": 1,
+        "substitutes": "CTZ, Nugget"
+      }
+    },
+    {
+      "hop": {
+        "amount": 0,
+        "beta": 0.04,
+        "use": "Boil",
+        "name": "Chinook",
+        "cohumulone": 0.3,
+        "time": 0,
+        "type": "Bittering",
+        "myrcene": 0.35,
+        "humulene": 0.2,
+        "hsi": 0.7,
+        "caryophyllene": 0.1,
+        "alpha": 0.14,
+        "form": "Pellet",
+        "version": 1,
+        "substitutes": "Galena, Eroica, Nugget"
+      }
+    },
+    {
+      "hop": {
+        "amount": 0,
+        "beta": 0.09,
+        "use": "Boil",
+        "name": "Newport",
+        "cohumulone": 0.37,
+        "time": 0,
+        "type": "Bittering",
+        "myrcene": 0.5,
+        "humulene": 0.09,
+        "hsi": 0.6,
+        "caryophyllene": 0.5,
+        "alpha": 0.17,
+        "form": "Pellet",
+        "version": 1,
+        "substitutes": "Galena, Nugget"
+      }
+    },
+    {
+      "hop": {
+        "amount": 0,
+        "beta": 0.08,
+        "use": "Boil",
+        "name": "Palisade",
+        "cohumulone": 0.25,
+        "time": 0,
+        "type": "Aroma",
+        "myrcene": 0.09,
+        "humulene": 0.2,
+        "hsi": 0.65,
+        "caryophyllene": 0.17,
+        "alpha": 0.095,
+        "form": "Pellet",
+        "version": 1,
+        "substitutes": "Golding, Chinook"
+      }
+    },
+    {
+      "hop": {
+        "amount": 0,
+        "beta": 0.045,
+        "use": "Boil",
+        "name": "Centennial",
+        "cohumulone": 0.3,
+        "time": 0,
+        "type": "Aroma",
+        "myrcene": 0.5,
+        "humulene": 0.14,
+        "hsi": 0.6,
+        "caryophyllene": 0.05,
+        "alpha": 0.115,
+        "form": "Pellet",
+        "version": 1,
+        "substitutes": "Chinook, Galena, CTZ"
+      }
+    },
+    {
+      "hop": {
+        "amount": 0,
+        "beta": 0.055,
+        "use": "Boil",
+        "name": "Hallertau US",
+        "cohumulone": 0.23,
+        "time": 0,
+        "type": "Aroma",
+        "myrcene": 0.4,
+        "humulene": 0.45,
+        "hsi": 0.55,
+        "caryophyllene": 0.1,
+        "alpha": 0.055,
+        "form": "Pellet",
+        "version": 1,
+        "substitutes": "Liberty"
+      }
+    },
+    {
+      "hop": {
+        "amount": 0,
+        "beta": 0.04,
+        "use": "Boil",
+        "name": "Northern Brewer",
+        "cohumulone": 0.25,
+        "time": 0,
+        "type": "Both",
+        "myrcene": 0.55,
+        "humulene": 0.2,
+        "hsi": 0.75,
+        "caryophyllene": 0.07,
+        "alpha": 0.095,
+        "form": "Pellet",
+        "version": 1,
+        "substitutes": "Perle US, Columbus"
+      }
+    },
+    {
+      "hop": {
+        "amount": 0,
+        "beta": 0.07,
+        "use": "Boil",
+        "name": "Amarillo",
+        "cohumulone": 0.2,
+        "time": 0,
+        "type": "Aroma",
+        "myrcene": 0.7,
+        "humulene": 0.1,
+        "hsi": 0.95,
+        "caryophyllene": 0.03,
+        "alpha": 0.11,
+        "form": "Pellet",
+        "version": 1,
+        "substitutes": "Cascade, Chinook"
+      }
+    },
+    {
+      "hop": {
+        "amount": 0,
+        "beta": 0.07,
+        "use": "Boil",
+        "name": "Topaz",
+        "cohumulone": 0.5,
+        "time": 0,
+        "type": "Both",
+        "myrcene": 0.4,
+        "humulene": 0.1,
+        "hsi": 0.55,
+        "caryophyllene": 0.1,
+        "alpha": 0.15,
+        "form": "Pellet",
+        "version": 1,
+        "substitutes": "Galaxy, Citra, Amarillo"
+      }
+    },
+    {
+      "hop": {
+        "amount": 0,
+        "beta": 0.07,
+        "use": "Boil",
+        "name": "Vanguard",
+        "cohumulone": 0.15,
+        "time": 0,
+        "type": "Aroma",
+        "myrcene": 0.25,
+        "humulene": 0.45,
+        "hsi": 0.75,
+        "caryophyllene": 0.13,
+        "alpha": 0.06,
+        "form": "Pellet",
+        "version": 1,
+        "substitutes": "Hallertau, Saaz, Mt Hood"
+      }
+    },
+    {
+      "hop": {
+        "amount": 0,
+        "beta": 0.09,
+        "use": "Boil",
+        "name": "Galena",
+        "cohumulone": 0.4,
+        "time": 0,
+        "type": "Bittering",
+        "myrcene": 0.55,
+        "humulene": 0.12,
+        "hsi": 0.75,
+        "caryophyllene": 0.04,
+        "alpha": 0.135,
+        "form": "Pellet",
+        "version": 1,
+        "substitutes": "Galena, Columbus, CTZ, Eroica"
+      }
+    }
+  ]
+}

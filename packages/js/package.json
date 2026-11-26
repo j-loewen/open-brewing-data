@@ -1,0 +1,49 @@
+{
+  "name": "open-brewing-data",
+  "version": "0.1.0",
+  "description": "Open data for brewers: malts, hops, yeasts, water profiles and beer styles, including producer-specific products with cited sources.",
+  "license": "ODbL-1.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/j-loewen/open-brewing-data.git",
+    "directory": "packages/js"
+  },
+  "homepage": "https://github.com/j-loewen/open-brewing-data#readme",
+  "bugs": "https://github.com/j-loewen/open-brewing-data/issues",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
+    "./data/*.json": "./data/*.json",
+    "./data/*": {
+      "types": "./data.d.ts",
+      "default": "./data/*.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "data.d.ts",
+    "types.generated.d.ts",
+    "data/",
+    "LICENSE-DATA",
+    "NOTICE.md"
+  ],
+  "keywords": [
+    "beer",
+    "brewing",
+    "homebrew",
+    "malt",
+    "hops",
+    "yeast",
+    "water",
+    "beer-styles",
+    "bjcp",
+    "beerjson",
+    "open-data"
+  ]
+}

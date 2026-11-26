@@ -1,0 +1,19 @@
+name: Munich Helles
+code: 4A
+category: Pale Malty European Lager
+category_number: 4
+style_letter: A
+type: beer
+fermentation: lager
+original_gravity: { min: 1.044, max: 1.048, unit: sg }
+final_gravity: { min: 1.006, max: 1.012, unit: sg }
+bitterness: { min: 16, max: 22, unit: IBUs }
+color: { min: 3, max: 5, unit: SRM }
+abv: { min: 4.7, max: 5.4, unit: "%" }
+sources:
+  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/styles.json
+    title: "common-beer-data: styles.json"
+    publisher: Wall Brew Co (MIT License)
+    document_version: f769eaca36a3
+    retrieved: "2026-11-26"
+verified: false

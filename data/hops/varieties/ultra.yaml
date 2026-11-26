@@ -1,0 +1,19 @@
+name: Ultra
+type: aroma
+alpha_acid: { typical: 3.5, unit: "%" }
+beta_acid: { typical: 4.5, unit: "%" }
+cohumulone: { typical: 30, unit: "%" }
+oils:
+  myrcene: { typical: 30, unit: "%" }
+  humulene: { typical: 35, unit: "%" }
+  caryophyllene: { typical: 10, unit: "%" }
+substitutes:
+  - hallertau-us
+  - saaz-us
+sources:
+  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/hops.json
+    title: "common-beer-data: hops.json"
+    publisher: Wall Brew Co (MIT License)
+    document_version: f769eaca36a3
+    retrieved: "2026-11-26"
+verified: false

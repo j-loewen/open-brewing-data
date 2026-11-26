@@ -1,0 +1,18 @@
+name: Wheat, Torrified
+type: grain
+color: { typical: 2, unit: Lovi }
+yield_fine_grind: { typical: 79, unit: "%" }
+fine_coarse_difference: { typical: 1.5, unit: "%" }
+potential: { typical: 1.036, unit: sg }
+moisture: { typical: 9, unit: "%" }
+protein: { typical: 16, unit: "%" }
+diastatic_power: { typical: 0, unit: Lintner }
+max_in_batch: { max: 40, unit: "%" }
+recommend_mash: true
+sources:
+  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/fermentables.json
+    title: "common-beer-data: fermentables.json"
+    publisher: Wall Brew Co (MIT License)
+    document_version: f769eaca36a3
+    retrieved: "2026-11-26"
+verified: false

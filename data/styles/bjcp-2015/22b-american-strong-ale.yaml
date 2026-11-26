@@ -1,0 +1,19 @@
+name: American Strong Ale
+code: 22B
+category: Strong American Ale
+category_number: 22
+style_letter: B
+type: beer
+fermentation: ale
+original_gravity: { min: 1.062, max: 1.09, unit: sg }
+final_gravity: { min: 1.014, max: 1.024, unit: sg }
+bitterness: { min: 50, max: 100, unit: IBUs }
+color: { min: 7, max: 19, unit: SRM }
+abv: { min: 6.3, max: 10, unit: "%" }
+sources:
+  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/styles.json
+    title: "common-beer-data: styles.json"
+    publisher: Wall Brew Co (MIT License)
+    document_version: f769eaca36a3
+    retrieved: "2026-11-26"
+verified: false

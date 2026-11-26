@@ -1,0 +1,20 @@
+name: Crystal
+type: aroma
+alpha_acid: { typical: 5.5, unit: "%" }
+beta_acid: { typical: 6.5, unit: "%" }
+cohumulone: { typical: 25, unit: "%" }
+oils:
+  myrcene: { typical: 45, unit: "%" }
+  humulene: { typical: 25, unit: "%" }
+  caryophyllene: { typical: 7, unit: "%" }
+substitutes:
+  - liberty
+  - mt-hood
+  - hallertau-us
+sources:
+  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/hops.json
+    title: "common-beer-data: hops.json"
+    publisher: Wall Brew Co (MIT License)
+    document_version: f769eaca36a3
+    retrieved: "2026-11-26"
+verified: false

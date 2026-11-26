@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "culture.schema.json",
+  "title": "Culture",
+  "description": "A yeast or bacteria product. File: data/cultures/<producer>/<slug>.yaml",
+  "type": "object",
+  "allOf": [{ "$ref": "defs.schema.json#/$defs/entry" }],
+  "required": ["type", "form"],
+  "unevaluatedProperties": false,
+  "properties": {
+    "product_id": { "type": "string" },
+    "type": { "enum": ["ale", "bacteria", "brett", "champagne", "kveik", "lacto", "lager", "malolactic", "mixed-culture", "other", "pedio", "spontaneous", "wheat", "wine"] },
+    "form": { "enum": ["liquid", "dry", "slant", "culture", "dregs"] },
+    "species": { "type": "string", "description": "e.g. Saccharomyces cerevisiae" },
+    "attenuation": { "$ref": "defs.schema.json#/$defs/percent", "description": "Apparent attenuation." },
+    "temperature": { "$ref": "defs.schema.json#/$defs/temperature", "description": "Recommended fermentation temperature." },
+    "alcohol_tolerance": { "$ref": "defs.schema.json#/$defs/percent", "description": "% ABV." },
+    "flocculation": { "$ref": "defs.schema.json#/$defs/qualitative" },
+    "sedimentation": { "$ref": "defs.schema.json#/$defs/qualitative" },
+    "esters": { "$ref": "defs.schema.json#/$defs/qualitative" },
+    "higher_alcohols": { "$ref": "defs.schema.json#/$defs/qualitative" },
+    "pof": { "type": "boolean", "description": "Phenolic off-flavour positive." },
+    "sta1": { "type": "boolean", "description": "STA1 positive (diastaticus)." },
+    "dosage": { "$ref": "defs.schema.json#/$defs/dosage" },
+    "viable_cells": { "$ref": "defs.schema.json#/$defs/cell_count" },
+    "max_reuse": { "type": "integer" }
+  }
+}

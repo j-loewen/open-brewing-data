@@ -1,0 +1,19 @@
+name: Specialty IPA
+code: 21B
+category: IPA
+category_number: 21
+style_letter: B
+type: beer
+fermentation: ale
+original_gravity: { min: 1.056, max: 1.07, unit: sg }
+final_gravity: { min: 1.008, max: 1.014, unit: sg }
+bitterness: { min: 40, max: 70, unit: IBUs }
+color: { min: 6, max: 14, unit: SRM }
+abv: { min: 5.5, max: 7.5, unit: "%" }
+sources:
+  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/styles.json
+    title: "common-beer-data: styles.json"
+    publisher: Wall Brew Co (MIT License)
+    document_version: f769eaca36a3
+    retrieved: "2026-11-26"
+verified: false

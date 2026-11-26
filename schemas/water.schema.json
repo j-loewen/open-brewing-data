@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "water.schema.json",
+  "title": "Water profile",
+  "description": "Ion concentrations of a water. File: data/waters/<collection>/<slug>.yaml",
+  "type": "object",
+  "allOf": [{ "$ref": "defs.schema.json#/$defs/entry" }],
+  "required": ["unit", "calcium", "magnesium", "sodium", "sulfate", "chloride", "bicarbonate"],
+  "unevaluatedProperties": false,
+  "properties": {
+    "unit": { "enum": ["ppm", "mg/l"], "description": "Unit of every ion value in this file." },
+    "city": { "type": "string" },
+    "country": { "$ref": "defs.schema.json#/$defs/country" },
+    "calcium": { "type": "number", "minimum": 0 },
+    "magnesium": { "type": "number", "minimum": 0 },
+    "sodium": { "type": "number", "minimum": 0 },
+    "sulfate": { "type": "number", "minimum": 0 },
+    "chloride": { "type": "number", "minimum": 0 },
+    "bicarbonate": { "type": "number", "minimum": 0 },
+    "carbonate": { "type": "number", "minimum": 0 },
+    "potassium": { "type": "number", "minimum": 0 },
+    "nitrate": { "type": "number", "minimum": 0 },
+    "iron": { "type": "number", "minimum": 0 },
+    "ph": { "type": "number", "minimum": 0, "maximum": 14 },
+    "associated_styles": { "type": "array", "items": { "type": "string" }, "description": "Beer styles traditionally linked to this water." }
+  }
+}

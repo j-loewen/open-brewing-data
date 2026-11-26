@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "misc.schema.json",
+  "title": "Miscellaneous ingredient",
+  "description": "Water agents, finings, spices, herbs and other non-fermentable additions. File: data/miscs/<generic|producer>/<slug>.yaml",
+  "type": "object",
+  "allOf": [{ "$ref": "defs.schema.json#/$defs/entry" }],
+  "required": ["type"],
+  "unevaluatedProperties": false,
+  "properties": {
+    "product_id": { "type": "string" },
+    "generic": { "$ref": "defs.schema.json#/$defs/slug", "description": "Slug of the matching entry in data/miscs/generic. Only for producer products." },
+    "type": { "enum": ["spice", "fining", "water agent", "herb", "flavor", "wood", "other"] },
+    "use_for": { "type": "string" },
+    "chemical_formula": { "type": "string" },
+    "dosage": { "$ref": "defs.schema.json#/$defs/dosage" }
+  }
+}

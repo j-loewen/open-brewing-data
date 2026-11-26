@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "defs.schema.json",
+  "title": "Shared definitions",
+  "$defs": {
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "description": "Lowercase letters, digits and single hyphens, e.g. 'munich-malt'."
+    },
+    "country": {
+      "type": "string",
+      "pattern": "^[A-Z]{2}$",
+      "description": "ISO 3166-1 alpha-2 country code, e.g. 'DE'."
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["url", "title", "retrieved"],
+      "properties": {
+        "url": { "type": "string", "format": "uri" },
+        "title": { "type": "string", "minLength": 1 },
+        "retrieved": { "type": "string", "format": "date", "description": "Date the source was read (YYYY-MM-DD)." },
+        "document_version": { "type": "string", "description": "Revision, crop year or 'valid after' date printed on the document." },
+        "publisher": { "type": "string" },
+        "note": { "type": "string" }
+      }
+    },
+    "range": {
+      "type": "object",
+      "description": "A measured value. Spec sheets usually give a minimum and/or maximum; use 'typical' for a single value.",
+      "additionalProperties": false,
+      "required": ["unit"],
+      "anyOf": [{ "required": ["min"] }, { "required": ["max"] }, { "required": ["typical"] }],
+      "properties": {
+        "min": { "type": "number" },
+        "max": { "type": "number" },
+        "typical": { "type": "number" },
+        "unit": { "type": "string" }
+      }
+    },
+    "percent": { "allOf": [{ "$ref": "#/$defs/range" }, { "type": "object", "properties": { "unit": { "const": "%" } } }] },
+    "color": { "allOf": [{ "$ref": "#/$defs/range" }, { "type": "object", "properties": { "unit": { "enum": ["EBC", "SRM", "Lovi"] } } }] },
+    "gravity": { "allOf": [{ "$ref": "#/$defs/range" }, { "type": "object", "properties": { "unit": { "enum": ["sg", "plato"] } } }] },
+    "temperature": { "allOf": [{ "$ref": "#/$defs/range" }, { "type": "object", "properties": { "unit": { "enum": ["C", "F"] } } }] },
+    "diastatic_power": { "allOf": [{ "$ref": "#/$defs/range" }, { "type": "object", "properties": { "unit": { "enum": ["WK", "Lintner"] } } }] },
+    "viscosity": { "allOf": [{ "$ref": "#/$defs/range" }, { "type": "object", "properties": { "unit": { "const": "mPa-s" } } }] },
+    "time": { "allOf": [{ "$ref": "#/$defs/range" }, { "type": "object", "properties": { "unit": { "enum": ["min", "hr", "day"] } } }] },
+    "bitterness": { "allOf": [{ "$ref": "#/$defs/range" }, { "type": "object", "properties": { "unit": { "const": "IBUs" } } }] },
+    "carbonation": { "allOf": [{ "$ref": "#/$defs/range" }, { "type": "object", "properties": { "unit": { "enum": ["vols", "g/l"] } } }] },
+    "acidity": { "allOf": [{ "$ref": "#/$defs/range" }, { "type": "object", "properties": { "unit": { "const": "pH" } } }] },
+    "dosage": { "allOf": [{ "$ref": "#/$defs/range" }, { "type": "object", "properties": { "unit": { "enum": ["g/hl", "g/l"] } } }] },
+    "oil_content": { "allOf": [{ "$ref": "#/$defs/range" }, { "type": "object", "properties": { "unit": { "const": "mL/100g" } } }] },
+    "cell_count": { "allOf": [{ "$ref": "#/$defs/range" }, { "type": "object", "properties": { "unit": { "enum": ["cfu/g", "cells/mL"] } } }] },
+    "qualitative": {
+      "type": "string",
+      "enum": ["very low", "low", "medium low", "medium", "medium high", "high", "very high"]
+    },
+    "entry": {
+      "type": "object",
+      "description": "Fields shared by every ingredient, water profile and style.",
+      "required": ["name", "sources", "verified"],
+      "properties": {
+        "name": { "type": "string", "minLength": 1, "description": "Name as the producer or publisher writes it, without ® or ™." },
+        "aliases": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+        "description": { "type": "string", "description": "Short neutral description in your own words. Never copy marketing text." },
+        "notes": { "type": "string", "description": "Notes for maintainers or users, e.g. how a value was derived." },
+        "tags": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+        "sources": { "type": "array", "items": { "$ref": "#/$defs/source" }, "minItems": 1 },
+        "verified": { "type": "boolean", "description": "true when every value was checked against a primary source listed in 'sources'." },
+        "discontinued": { "type": "boolean" },
+        "replaced_by": { "type": "string", "description": "Id of the entry that replaces this one, e.g. 'fermentables/weyermann/carahell'." }
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+name: Dunkles Bock
+code: 6C
+category: Amber Malty European Lager
+category_number: 6
+style_letter: C
+type: beer
+fermentation: lager
+original_gravity: { min: 1.064, max: 1.072, unit: sg }
+final_gravity: { min: 1.013, max: 1.019, unit: sg }
+bitterness: { min: 20, max: 27, unit: IBUs }
+color: { min: 14, max: 22, unit: SRM }
+abv: { min: 6.3, max: 7.2, unit: "%" }
+sources:
+  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/styles.json
+    title: "common-beer-data: styles.json"
+    publisher: Wall Brew Co (MIT License)
+    document_version: f769eaca36a3
+    retrieved: "2026-11-26"
+verified: false

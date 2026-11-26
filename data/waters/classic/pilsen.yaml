@@ -1,0 +1,19 @@
+name: Pilsen
+city: Plzeň
+country: CZ
+unit: ppm
+calcium: 10
+magnesium: 3
+bicarbonate: 3
+sulfate: 4
+sodium: 3
+chloride: 4
+associated_styles: [Pilsner]
+notes: Historical published values. The source warns that several of these profiles are not ion-balanced and should be treated as rough guides.
+sources:
+  - url: https://howtobrew.com/section-3/chapter-15/
+    title: "How to Brew, Chapter 15, Table 21: Water Profiles from Notable Brewing Cities"
+    publisher: John Palmer
+    note: "Palmer cites: Wahl-Henius, American Handy Book"
+    retrieved: "2026-11-26"
+verified: true

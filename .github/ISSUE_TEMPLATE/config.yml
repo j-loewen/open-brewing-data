@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Data model and sourcing rules
+    url: https://github.com/j-loewen/open-brewing-data/blob/main/docs/DATA_MODEL.md
+    about: Read this before proposing new fields.

@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "style-guide.schema.json",
+  "title": "Style guide",
+  "description": "A published set of style guidelines. File: data/style-guides/<slug>.yaml",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["name", "publisher", "year", "url"],
+  "properties": {
+    "name": { "type": "string", "minLength": 1 },
+    "publisher": { "type": "string" },
+    "year": { "type": "integer" },
+    "url": { "type": "string", "format": "uri" },
+    "notes": { "type": "string" }
+  }
+}

@@ -1,0 +1,19 @@
+name: Dortmund
+city: Dortmund
+country: DE
+unit: ppm
+calcium: 225
+magnesium: 40
+bicarbonate: 220
+sulfate: 120
+sodium: 60
+chloride: 60
+associated_styles: [Export Lager]
+notes: Historical published values. The source warns that several of these profiles are not ion-balanced and should be treated as rough guides.
+sources:
+  - url: https://howtobrew.com/section-3/chapter-15/
+    title: "How to Brew, Chapter 15, Table 21: Water Profiles from Notable Brewing Cities"
+    publisher: John Palmer
+    note: "Palmer cites: Noonan, G., New Brewing Lager Beer"
+    retrieved: "2026-11-26"
+verified: true
