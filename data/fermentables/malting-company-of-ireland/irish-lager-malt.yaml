@@ -1,0 +1,26 @@
+name: Irish Lager Malt
+type: grain
+grain_group: base
+raw_material: barley
+country: IE
+color: { min: 3, max: 4, unit: EBC }
+yield_fine_grind: { min: 82, unit: "%" }
+moisture: { max: 4.5, unit: "%" }
+protein: { min: 9.0, max: 11.0, unit: "%" }
+soluble_protein: { min: 3.5, max: 4.5, unit: "%" }
+kolbach_index: { min: 36, unit: "%" }
+diastatic_power: { min: 230, unit: WK }
+friability: { min: 83, unit: "%" }
+glassy: { max: 2.0, unit: "%" }
+wort_ph: { min: 5.80, max: 6.10, unit: pH }
+notes: Made from Irish two-row malting barley. Analysed by Analytica EBC methods. The sheet also gives 1.7–2.1 °L. Grading >2.5 mm min. 95.0 %, <2.2 mm max. 2.0 %.
+sources:
+  - url: https://www.maltingcompany.ie/wp-content/uploads/2025/04/Lager-Malt-Specifications.pdf
+    title: Malting Company of Ireland Irish Lager Malt - data sheet
+    publisher: Malting Company of Ireland Ltd
+    retrieved: "2026-11-26"
+  - url: https://www.maltingcompany.ie/our-malts/irish-lager-malt/
+    title: Malting Company of Ireland Irish Lager Malt - product page
+    publisher: Malting Company of Ireland Ltd
+    retrieved: "2026-11-26"
+verified: true

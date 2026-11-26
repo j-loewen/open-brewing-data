@@ -17,5 +17,6 @@ outcome and the date here.
 | Simpsons Malt | | | | |
 | Dingemans | | | | |
 | Malteurop | | | | |
+| Malting Company of Ireland | | | | |
 | Fermentis | | | | |
 | Lallemand | | | | |

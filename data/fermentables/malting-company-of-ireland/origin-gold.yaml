@@ -1,0 +1,27 @@
+name: Origin Gold
+aliases:
+  - Origin Gold Low-Colour Base Malt
+type: grain
+grain_group: base
+raw_material: barley
+country: IE
+color: { min: 2, max: 3.5, unit: EBC }
+yield_fine_grind: { min: 82, unit: "%" }
+moisture: { max: 4.5, unit: "%" }
+protein: { min: 9.0, max: 11.0, unit: "%" }
+soluble_protein: { min: 3.5, max: 5, unit: "%" }
+diastatic_power: { min: 270, unit: WK }
+friability: { min: 86, unit: "%" }
+glassy: { max: 2.0, unit: "%" }
+wort_ph: { min: 5.80, max: 6.10, unit: pH }
+notes: Made from Irish two-row malting barley. Low-colour base malt for use with raw adjuncts. Analysed by IOB methods; soluble nitrogen ratio min. 36 %. The sheet also gives 1.3–1.9 °L. Grading >2.5 mm min. 95.0 %, <2.2 mm max. 2.0 %.
+sources:
+  - url: https://www.maltingcompany.ie/wp-content/uploads/2025/04/Origin-Gold-Specification.pdf
+    title: Malting Company of Ireland Origin Gold - data sheet
+    publisher: Malting Company of Ireland Ltd
+    retrieved: "2026-11-26"
+  - url: https://www.maltingcompany.ie/our-malts/origin-gold-low-colour-base-malt/
+    title: Malting Company of Ireland Origin Gold - product page
+    publisher: Malting Company of Ireland Ltd
+    retrieved: "2026-11-26"
+verified: true

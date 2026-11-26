@@ -59,6 +59,9 @@ new entries → minor, corrections → patch, renamed/removed fields or changed 
   `fermentables/malteurop/`. The pages give no extract, so these entries are left out of BeerJSON.
   Lager, Craft, Black malt and Crystal are not included (no usable colour specification), nor are
   the distilling malts, Tea and TCM Processing Malt.
+- Malting Company of Ireland (`producers/malting-company-of-ireland`) and its four brewing malts
+  (Origin Gold, Irish Ale, Irish Lager and Irish Stout Malt) from the data sheets, checked against
+  the product pages. Irish Distilling Malt is not included.
 - `enzyme_activity` accepts `very high`.
 - Aliases with Roman numerals for all "… Type N" products (e.g. `CARAFA III`); the rule is in CONTRIBUTING.md.
 
