@@ -16,12 +16,13 @@ jobs:
   release:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           # Trusted publishing needs npm >= 11.5.1, which ships with Node 24.
           node-version: 24
-          cache: npm
+          # No dependency cache when publishing: a poisoned cache could end up in the package.
+          package-manager-cache: false
           registry-url: https://registry.npmjs.org
       - run: npm ci
       - name: Check tag matches package version
