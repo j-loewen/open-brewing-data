@@ -1,0 +1,25 @@
+name: Elani
+country: US
+alpha_acid: { min: 3, max: 8, unit: "%" }
+beta_acid: { min: 5, max: 9, unit: "%" }
+cohumulone: { min: 20, max: 35, unit: "%" }
+total_oil: { min: 1, max: 3, unit: mL/100g }
+oils:
+  b_pinene: { min: 0.1, max: 1, unit: "%" }
+  myrcene: { min: 45, max: 60, unit: "%" }
+  humulene: { min: 12, max: 17, unit: "%" }
+  caryophyllene: { min: 5, max: 8, unit: "%" }
+  farnesene: { min: 5, max: 9, unit: "%" }
+  linalool: { min: 0.1, max: 1, unit: "%" }
+  geraniol: { min: 0.1, max: 1, unit: "%" }
+notes: |-
+  Ranges are Yakima Chief Hops' typical brewing values; the page does not say which crop years or test methods they are based on.
+  Oil components are given as % of total oil.
+  Usage type and substitutes are not taken from this source; its list of similar varieties looks unreliable (Admiral appears for almost every variety).
+sources:
+  - url: https://www.yakimachief.com/variety/elani
+    title: Elani - variety page
+    publisher: Yakima Chief Hops
+    retrieved: "2026-11-26"
+    note: Saved from a browser; the site blocks automated access.
+verified: true

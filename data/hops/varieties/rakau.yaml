@@ -1,0 +1,23 @@
+name: Rakau
+country: NZ
+description: New Zealand triploid dual-purpose variety from Plant & Food Research, re-released in 2007.
+alpha_acid: { min: 9, max: 12, unit: "%" }
+beta_acid: { min: 3, max: 6, unit: "%" }
+total_oil: { min: 0.8, max: 2, unit: mL/100g }
+oils:
+  b_pinene: { min: 0.3, max: 0.7, unit: "%" }
+  myrcene: { min: 45, max: 55, unit: "%" }
+  humulene: { min: 18, max: 22, unit: "%" }
+  caryophyllene: { min: 5, max: 8, unit: "%" }
+  farnesene: { min: 4, max: 8, unit: "%" }
+  linalool: { min: 0.4, max: 0.8, unit: "%" }
+  geraniol: { min: 0.7, max: 1, unit: "%" }
+notes: |-
+  Ranges are from NZ Hops' variety sheet; the sheet does not say which crop years or test methods they are based on.
+  Oil components are given as % of total oil.
+sources:
+  - url: https://cdn.shopify.com/s/files/1/0378/6630/7719/files/Rakau_NZ_Hops_Ltd_Variety_Sheet.pdf
+    title: Rakau - variety sheet
+    publisher: NZ Hops Ltd
+    retrieved: "2026-11-26"
+verified: true

@@ -1,0 +1,15 @@
+name: Titan
+country: DE
+description: "Bittering variety bred by the Hop Research Center Hüll, released 2023. Pedigree: Polaris x 2007/040/501. Grown in Germany in Hallertau, Tettnang, Spalt and Elbe-Saale."
+type: bittering
+alpha_acid: { typical: 17.5, unit: "%" }
+beta_acid: { typical: 5.3, unit: "%" }
+cohumulone: { typical: 22, unit: "%" }
+total_oil: { typical: 3.2, unit: mL/100g }
+notes: Single values from the Hop Research Center Hüll for hops grown in Germany; the page does not say which crop years they cover. Beta acid is calculated from the published β/α ratio (0.3) and alpha acid (17.5 %), rounded to 0.1. Type follows Hüll's variety group B (bittering). The page also gives caryophyllene/humulene ratio 0.4, linalool 15 mg/100g; the schema has no fields for these.
+sources:
+  - url: https://www.hopfenforschung.de/en/sorte/titan/
+    title: Titan - variety page
+    publisher: Hop Research Center Hüll (Gesellschaft für Hopfenforschung e.V.)
+    retrieved: "2026-11-26"
+verified: true

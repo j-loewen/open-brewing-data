@@ -1,0 +1,25 @@
+name: Idaho 7
+country: US
+alpha_acid: { min: 12, max: 15, unit: "%" }
+beta_acid: { min: 3.5, max: 5.5, unit: "%" }
+cohumulone: { min: 35, max: 40, unit: "%" }
+total_oil: { min: 1, max: 3, unit: mL/100g }
+oils:
+  b_pinene: { min: 0.5, max: 0.8, unit: "%" }
+  myrcene: { min: 40, max: 55, unit: "%" }
+  humulene: { min: 10, max: 16, unit: "%" }
+  caryophyllene: { min: 5, max: 10, unit: "%" }
+  farnesene: { min: 0.1, max: 1, unit: "%" }
+  linalool: { min: 0.2, max: 0.6, unit: "%" }
+  geraniol: { min: 0.5, max: 1, unit: "%" }
+notes: |-
+  Ranges are Yakima Chief Hops' typical brewing values; the page does not say which crop years or test methods they are based on.
+  Oil components are given as % of total oil.
+  Usage type and substitutes are not taken from this source; its list of similar varieties looks unreliable (Admiral appears for almost every variety).
+sources:
+  - url: https://www.yakimachief.com/variety/idaho-7-brand
+    title: Idaho 7 - variety page
+    publisher: Yakima Chief Hops
+    retrieved: "2026-11-26"
+    note: Saved from a browser; the site blocks automated access.
+verified: true

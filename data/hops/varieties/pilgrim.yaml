@@ -1,0 +1,23 @@
+name: Pilgrim
+country: GB
+description: British variety, a half-sister of First Gold, with Challenger and Target in its mother's line.
+alpha_acid: { min: 9, max: 13, unit: "%" }
+beta_acid: { min: 4, max: 5.5, unit: "%" }
+total_oil: { min: 1, max: 2.4, unit: mL/100g }
+oils:
+  myrcene: { min: 30, max: 35, unit: "%" }
+  humulene: { min: 10, max: 25, unit: "%" }
+  caryophyllene: { min: 7, max: 8, unit: "%" }
+  farnesene: { max: 0.3, unit: "%" }
+notes: |-
+  Ranges are BarthHaas' mid range over the last four crop years; alpha acid and oil values can vary widely between crops.
+  Alpha acids by conductometric titration (EBC 7.4) in Europe and spectrophotometry (ASBC Hops-6) in the USA; oil composition by gas chromatography (ASBC Hops-17, EBC 7.12).
+  The source labels caryophyllene, farnesene and geraniol explicitly as % of total oil; myrcene, humulene and linalool are given in % without that label and are stored the same way.
+  Usage type, co-humulone and substitutes are not given by this source and are left out.
+sources:
+  - url: https://www.barthhaas.com/hops-and-products/hops/pilgrim
+    title: Pilgrim - hop variety page
+    publisher: BarthHaas
+    document_version: Mid range of the last 4 crop years
+    retrieved: "2026-11-26"
+verified: true

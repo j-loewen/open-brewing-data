@@ -1,0 +1,21 @@
+name: Sussex
+country: GB
+description: British dwarf variety found in 2005 as a chance seedling next to a field of Pilot in Northiam, Sussex.
+alpha_acid: { min: 4.3, max: 5.8, unit: "%" }
+beta_acid: { min: 2.4, max: 3.2, unit: "%" }
+cohumulone: { min: 29, max: 32, unit: "%" }
+total_oil: { min: 0.4, max: 0.6, unit: mL/100g }
+oils:
+  myrcene: { typical: 42, unit: "%" }
+  humulene: { typical: 23, unit: "%" }
+notes: |-
+  Values are from the British Hop Association's variety page; the page does not say which crop years or test methods they are based on. Single values are stored as typical.
+  The page gives total oil in "%"; it is stored as mL/100g, the usual unit for total oil.
+  Myrcene, humulene and farnesene are stored as % of total oil; the page gives them in % without saying so.
+  Farnesene is given as "trace".
+sources:
+  - url: https://www.britishhops.org.uk/varieties/sussex/
+    title: Sussex - variety page
+    publisher: British Hop Association
+    retrieved: "2026-11-26"
+verified: true

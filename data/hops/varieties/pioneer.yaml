@@ -1,0 +1,21 @@
+name: Pioneer
+country: GB
+description: British high-alpha hedgerow variety bred at Wye College and released in 1996.
+alpha_acid: { min: 8, max: 10.5, unit: "%" }
+beta_acid: { min: 3.5, max: 4.5, unit: "%" }
+cohumulone: { typical: 36, unit: "%" }
+total_oil: { min: 1, max: 1.8, unit: mL/100g }
+oils:
+  myrcene: { typical: 35, unit: "%" }
+  humulene: { min: 18, max: 25, unit: "%" }
+notes: |-
+  Values are from the British Hop Association's variety page; the page does not say which crop years or test methods they are based on. Single values are stored as typical.
+  The page gives total oil in "%"; it is stored as mL/100g, the usual unit for total oil.
+  Myrcene, humulene and farnesene are stored as % of total oil; the page gives them in % without saying so.
+  Farnesene is given as "trace".
+sources:
+  - url: https://www.britishhops.org.uk/varieties/pioneer/
+    title: Pioneer - variety page
+    publisher: British Hop Association
+    retrieved: "2026-11-26"
+verified: true

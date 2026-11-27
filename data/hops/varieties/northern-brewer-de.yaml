@@ -1,0 +1,15 @@
+name: Northern Brewer DE
+country: DE
+description: "Aroma variety bred in England. Pedigree: Canterbury Golding x OB 21. Grown in Germany in Hallertau and Elbe-Saale."
+type: aroma
+alpha_acid: { typical: 8.2, unit: "%" }
+beta_acid: { typical: 4.1, unit: "%" }
+cohumulone: { typical: 28, unit: "%" }
+total_oil: { typical: 1.7, unit: mL/100g }
+notes: Single values from the Hop Research Center Hüll for hops grown in Germany; the page does not say which crop years they cover. Beta acid is calculated from the published β/α ratio (0.5) and alpha acid (8.2 %), rounded to 0.1. Type follows Hüll's variety group A (aroma). The page also gives caryophyllene/humulene ratio 0.36, linalool 3 mg/100g; the schema has no fields for these.
+sources:
+  - url: https://www.hopfenforschung.de/en/sorte/northern-brewer/
+    title: Northern Brewer - variety page
+    publisher: Hop Research Center Hüll (Gesellschaft für Hopfenforschung e.V.)
+    retrieved: "2026-11-26"
+verified: true

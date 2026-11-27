@@ -1,0 +1,21 @@
+name: Mystic
+country: GB
+description: British variety from the Charles Faram hop development programme, a daughter of Jester.
+alpha_acid: { min: 4, max: 6.5, unit: "%" }
+beta_acid: { min: 3, max: 4, unit: "%" }
+cohumulone: { min: 35, max: 38, unit: "%" }
+total_oil: { min: 0.8, max: 1.2, unit: mL/100g }
+oils:
+  myrcene: { typical: 35, unit: "%" }
+  humulene: { typical: 35, unit: "%" }
+  farnesene: { typical: 0.5, unit: "%" }
+notes: |-
+  Values are from the British Hop Association's variety page; the page does not say which crop years or test methods they are based on. Single values are stored as typical.
+  The page gives total oil in "%"; it is stored as mL/100g, the usual unit for total oil.
+  Myrcene, humulene and farnesene are stored as % of total oil; the page gives them in % without saying so.
+sources:
+  - url: https://www.britishhops.org.uk/varieties/mystic/
+    title: Mystic - variety page
+    publisher: British Hop Association
+    retrieved: "2026-11-26"
+verified: true

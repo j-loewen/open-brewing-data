@@ -1,0 +1,15 @@
+name: Perle
+country: DE
+description: "Aroma variety bred by the Hop Research Center Hüll, released 1978. Pedigree: Northern Brewer x 63/005/027. Grown in Germany in Hallertau, Tettnang, Spalt, Elbe-Saale and Baden-Bitburg."
+type: aroma
+alpha_acid: { typical: 6.7, unit: "%" }
+beta_acid: { typical: 4, unit: "%" }
+cohumulone: { typical: 32, unit: "%" }
+total_oil: { typical: 1.2, unit: mL/100g }
+notes: Single values from the Hop Research Center Hüll for hops grown in Germany; the page does not say which crop years they cover. Beta acid is calculated from the published β/α ratio (0.6) and alpha acid (6.7 %), rounded to 0.1. Type follows Hüll's variety group A (aroma). The page also gives caryophyllene/humulene ratio 0.33, linalool 2 mg/100g; the schema has no fields for these.
+sources:
+  - url: https://www.hopfenforschung.de/en/sorte/perle/
+    title: Perle - variety page
+    publisher: Hop Research Center Hüll (Gesellschaft für Hopfenforschung e.V.)
+    retrieved: "2026-11-26"
+verified: true

@@ -1,0 +1,23 @@
+name: Goldings
+aliases:
+  - Golding
+country: GB
+description: Old English variety group from Kent, including clones such as Cobbs, Eastwell, Mathon and East Kent.
+alpha_acid: { min: 4, max: 9.5, unit: "%" }
+beta_acid: { min: 1.9, max: 3, unit: "%" }
+cohumulone: { min: 25, max: 30, unit: "%" }
+total_oil: { min: 0.4, max: 0.8, unit: mL/100g }
+oils:
+  myrcene: { typical: 25, unit: "%" }
+  humulene: { typical: 36, unit: "%" }
+notes: |-
+  Values are from the British Hop Association's variety page; the page does not say which crop years or test methods they are based on. Single values are stored as typical.
+  The page gives total oil in "%"; it is stored as mL/100g, the usual unit for total oil.
+  Myrcene, humulene and farnesene are stored as % of total oil; the page gives them in % without saying so.
+  Farnesene is given as "trace".
+sources:
+  - url: https://www.britishhops.org.uk/varieties/goldings/
+    title: Goldings - variety page
+    publisher: British Hop Association
+    retrieved: "2026-11-26"
+verified: true

@@ -1,0 +1,17 @@
+name: Hallertauer Magnum
+aliases:
+  - Magnum
+country: DE
+description: "Bittering variety bred by the Hop Research Center Hüll, released 1992. Pedigree: Galena x 75/005/003. Grown in Germany in Hallertau, Spalt and Elbe-Saale."
+type: bittering
+alpha_acid: { typical: 13.1, unit: "%" }
+beta_acid: { typical: 6.6, unit: "%" }
+cohumulone: { typical: 26, unit: "%" }
+total_oil: { typical: 2.5, unit: mL/100g }
+notes: Single values from the Hop Research Center Hüll for hops grown in Germany; the page does not say which crop years they cover. Beta acid is calculated from the published β/α ratio (0.5) and alpha acid (13.1 %), rounded to 0.1. Type follows Hüll's variety group B (bittering). The page also gives caryophyllene/humulene ratio 0.29, linalool 4 mg/100g; the schema has no fields for these.
+sources:
+  - url: https://www.hopfenforschung.de/en/sorte/hallertauer-magnum/
+    title: Hallertauer Magnum - variety page
+    publisher: Hop Research Center Hüll (Gesellschaft für Hopfenforschung e.V.)
+    retrieved: "2026-11-26"
+verified: true

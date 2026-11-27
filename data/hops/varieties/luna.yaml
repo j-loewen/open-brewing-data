@@ -1,0 +1,23 @@
+name: Luna
+country: AU
+description: "Australian variety bred by Hop Products Australia. Ancestry given by HPA: High Alpha Australia, Liberty."
+alpha_acid: { min: 13.2, max: 16.6, unit: "%" }
+beta_acid: { min: 6.3, max: 8.2, unit: "%" }
+cohumulone: { min: 35, max: 39, unit: "%" }
+total_oil: { min: 1.9, max: 2.5, unit: mL/100g }
+oils:
+  myrcene: { min: 38, max: 44, unit: "%" }
+  humulene: { typical: 8, unit: "%" }
+  caryophyllene: { typical: 9, unit: "%" }
+  farnesene: { typical: 0.1, unit: "%" }
+  linalool: { typical: 0.7, unit: "%" }
+notes: |-
+  Ranges are Hop Products Australia's analytical data; the page does not say which crop years or test methods they are based on. Single values are stored as typical.
+  Oil components are given as % of whole oil.
+  The page also gives selinene 2.0 % of whole oil; the schema has no field for it.
+sources:
+  - url: https://hops.com.au/luna/
+    title: Luna - variety page
+    publisher: Hop Products Australia
+    retrieved: "2026-11-26"
+verified: true

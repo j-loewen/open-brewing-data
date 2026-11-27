@@ -1,0 +1,27 @@
+name: Dr. Rudi
+aliases:
+  - Dr Rudi
+  - Super Alpha
+country: NZ
+description: Triploid variety bred from the New Zealand variety Smoothcone at Plant & Food Research; released in 1976 as Super Alpha and renamed Dr. Rudi in 2012.
+alpha_acid: { min: 10, max: 14, unit: "%" }
+beta_acid: { min: 5, max: 7, unit: "%" }
+total_oil: { min: 1.25, max: 2, unit: mL/100g }
+oils:
+  b_pinene: { min: 0.2, max: 0.5, unit: "%" }
+  myrcene: { min: 44, max: 55, unit: "%" }
+  humulene: { min: 20, max: 28, unit: "%" }
+  caryophyllene: { min: 8, max: 12, unit: "%" }
+  farnesene: { min: 0.1, max: 1, unit: "%" }
+  linalool: { min: 5.5, max: 8, unit: "%" }
+  geraniol: { min: 0.8, max: 1.2, unit: "%" }
+notes: |-
+  Ranges are from NZ Hops' variety sheet; the sheet does not say which crop years or test methods they are based on.
+  Oil components are given as % of total oil.
+  The sheet prints linalool as 5.5-8.0 %, far above other varieties; stored as printed.
+sources:
+  - url: https://cdn.shopify.com/s/files/1/0378/6630/7719/files/Dr_Rudi_NZ_Hops_Ltd_Variety_Sheet.pdf
+    title: Dr. Rudi - variety sheet
+    publisher: NZ Hops Ltd
+    retrieved: "2026-11-26"
+verified: true

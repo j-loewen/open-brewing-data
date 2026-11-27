@@ -1,0 +1,18 @@
+name: Hersbrucker Spät
+aliases:
+  - Hersbrucker
+  - Hersbrucker Spaet
+country: DE
+description: German land variety (landrace). Grown in Germany in Hallertau and Spalt.
+type: aroma
+alpha_acid: { typical: 2.7, unit: "%" }
+beta_acid: { typical: 6.2, unit: "%" }
+cohumulone: { typical: 20, unit: "%" }
+total_oil: { typical: 0.85, unit: mL/100g }
+notes: Single values from the Hop Research Center Hüll for hops grown in Germany; the page does not say which crop years they cover. Beta acid is calculated from the published β/α ratio (2.3) and alpha acid (2.7 %), rounded to 0.1. Type follows Hüll's variety group A (aroma). The page also gives linalool 4 mg/100g; the schema has no fields for these.
+sources:
+  - url: https://www.hopfenforschung.de/en/sorte/hersbrucker-spaet/
+    title: Hersbrucker Spät - variety page
+    publisher: Hop Research Center Hüll (Gesellschaft für Hopfenforschung e.V.)
+    retrieved: "2026-11-26"
+verified: true

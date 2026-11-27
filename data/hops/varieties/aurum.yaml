@@ -1,0 +1,15 @@
+name: Aurum
+country: DE
+description: "Aroma variety bred by the Hop Research Center Hüll, released 1995; Hüll classes it as a land variety. Pedigree: Tettnanger x 91/036/004."
+type: aroma
+alpha_acid: { typical: 4.7, unit: "%" }
+beta_acid: { typical: 5.6, unit: "%" }
+cohumulone: { typical: 20, unit: "%" }
+total_oil: { typical: 1.5, unit: mL/100g }
+notes: Single values from the Hop Research Center Hüll for hops grown in Germany; the page does not say which crop years they cover. Beta acid is calculated from the published β/α ratio (1.2) and alpha acid (4.7 %), rounded to 0.1. Type follows Hüll's variety group A (aroma). The page also gives caryophyllene/humulene ratio 0.37, farnesene <10 mg/100g, linalool 12 mg/100g; the schema has no fields for these.
+sources:
+  - url: https://www.hopfenforschung.de/en/sorte/aurum/
+    title: Aurum - variety page
+    publisher: Hop Research Center Hüll (Gesellschaft für Hopfenforschung e.V.)
+    retrieved: "2026-11-26"
+verified: true

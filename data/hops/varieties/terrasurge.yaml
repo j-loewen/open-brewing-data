@@ -1,0 +1,28 @@
+name: TerraSurge
+aliases:
+  - HBC 1325
+country: US
+description: High-alpha US variety from the Hop Breeding Company, released in 2026.
+alpha_acid: { min: 16.4, max: 22.4, unit: "%" }
+beta_acid: { min: 5.8, max: 8.1, unit: "%" }
+cohumulone: { min: 29, max: 30, unit: "%" }
+total_oil: { min: 1.4, max: 4.5, unit: mL/100g }
+oils:
+  b_pinene: { min: 0.1, max: 1, unit: "%" }
+  myrcene: { min: 33, max: 59, unit: "%" }
+  humulene: { min: 14, max: 20, unit: "%" }
+  caryophyllene: { min: 6, max: 8, unit: "%" }
+  farnesene: { min: 0.1, max: 0.6, unit: "%" }
+  linalool: { min: 0.5, max: 1.3, unit: "%" }
+  geraniol: { min: 0, max: 0.9, unit: "%" }
+notes: |-
+  Ranges are Yakima Chief Hops' typical brewing values; the page does not say which crop years or test methods they are based on.
+  Oil components are given as % of total oil.
+  Usage type and substitutes are not taken from this source; its list of similar varieties looks unreliable (Admiral appears for almost every variety).
+sources:
+  - url: https://www.yakimachief.com/variety/terrasurge-brand
+    title: TerraSurge - variety page
+    publisher: Yakima Chief Hops
+    retrieved: "2026-11-26"
+    note: Saved from a browser; the site blocks automated access.
+verified: true

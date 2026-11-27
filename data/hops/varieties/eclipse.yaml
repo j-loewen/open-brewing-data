@@ -1,0 +1,23 @@
+name: Eclipse
+country: AU
+description: "Australian variety bred by Hop Products Australia. Ancestry given by HPA: Fuggle, Brewer's Gold, Comet, Pride of Ringwood."
+alpha_acid: { min: 17, max: 19.1, unit: "%" }
+beta_acid: { min: 6.7, max: 8.1, unit: "%" }
+cohumulone: { min: 33, max: 37, unit: "%" }
+total_oil: { min: 2.4, max: 3, unit: mL/100g }
+oils:
+  myrcene: { typical: 42, unit: "%" }
+  humulene: { typical: 1.4, unit: "%" }
+  caryophyllene: { typical: 11.1, unit: "%" }
+  farnesene: { typical: 0.2, unit: "%" }
+  linalool: { typical: 0.6, unit: "%" }
+notes: |-
+  Ranges are Hop Products Australia's analytical data; the page does not say which crop years or test methods they are based on. Single values are stored as typical.
+  Oil components are given as % of whole oil.
+  The page also gives selinene 17.9 % of whole oil; the schema has no field for it.
+sources:
+  - url: https://hops.com.au/eclipse/
+    title: Eclipse - variety page
+    publisher: Hop Products Australia
+    retrieved: "2026-11-26"
+verified: true

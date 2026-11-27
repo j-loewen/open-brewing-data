@@ -1,0 +1,15 @@
+name: Tango
+country: DE
+description: "Aroma variety bred by the Hop Research Center Hüll, released 2021. Pedigree: Cascade x Hüll breeding stock. Grown in Germany in Hallertau, Tettnang, Spalt and Elbe-Saale."
+type: aroma
+alpha_acid: { typical: 8.5, unit: "%" }
+beta_acid: { typical: 7.7, unit: "%" }
+cohumulone: { typical: 23, unit: "%" }
+total_oil: { typical: 2.8, unit: mL/100g }
+notes: Single values from the Hop Research Center Hüll for hops grown in Germany; the page does not say which crop years they cover. Beta acid is calculated from the published β/α ratio (0.9) and alpha acid (8.5 %), rounded to 0.1. Type follows Hüll's variety group A (aroma). The page also gives caryophyllene/humulene ratio 0.55, farnesene >10 mg/100g, linalool 18 mg/100g; the schema has no fields for these.
+sources:
+  - url: https://www.hopfenforschung.de/en/sorte/tango/
+    title: Tango - variety page
+    publisher: Hop Research Center Hüll (Gesellschaft für Hopfenforschung e.V.)
+    retrieved: "2026-11-26"
+verified: true

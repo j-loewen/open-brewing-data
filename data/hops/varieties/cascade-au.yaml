@@ -1,0 +1,23 @@
+name: Cascade AU
+country: AU
+description: "Cascade (USDA) grown in Australia by Hop Products Australia. Ancestry given by HPA: Fuggle, Serebrianka, Native American."
+alpha_acid: { min: 7, max: 8.6, unit: "%" }
+beta_acid: { min: 4.5, max: 5.7, unit: "%" }
+cohumulone: { min: 33, max: 38, unit: "%" }
+total_oil: { min: 1.2, max: 1.4, unit: mL/100g }
+oils:
+  myrcene: { min: 21, max: 49, unit: "%" }
+  humulene: { min: 15.3, max: 30.1, unit: "%" }
+  caryophyllene: { min: 5.8, max: 9.4, unit: "%" }
+  farnesene: { min: 8.1, max: 10.3, unit: "%" }
+  linalool: { min: 0.1, max: 0.6, unit: "%" }
+notes: |-
+  Ranges are Hop Products Australia's analytical data; the page does not say which crop years or test methods they are based on. Single values are stored as typical.
+  Oil components are given as % of whole oil.
+  The page also gives selinene 1.5-3.2 % of whole oil; the schema has no field for it.
+sources:
+  - url: https://hops.com.au/cascade/
+    title: Cascade - variety page
+    publisher: Hop Products Australia
+    retrieved: "2026-11-26"
+verified: true

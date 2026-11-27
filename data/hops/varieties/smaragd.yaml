@@ -1,0 +1,15 @@
+name: Smaragd
+country: DE
+description: "Aroma variety bred by the Hop Research Center Hüll, released 2005. Pedigree: Hallertauer Gold x Ku II/18. Grown in Germany in Hallertau, Tettnang and Spalt."
+type: aroma
+alpha_acid: { typical: 5.2, unit: "%" }
+beta_acid: { typical: 4.7, unit: "%" }
+cohumulone: { typical: 15, unit: "%" }
+total_oil: { typical: 0.75, unit: mL/100g }
+notes: Single values from the Hop Research Center Hüll for hops grown in Germany; the page does not say which crop years they cover. Beta acid is calculated from the published β/α ratio (0.9) and alpha acid (5.2 %), rounded to 0.1. Type follows Hüll's variety group A (aroma). The page also gives caryophyllene/humulene ratio 0.31, linalool 5 mg/100g; the schema has no fields for these.
+sources:
+  - url: https://www.hopfenforschung.de/en/sorte/smaragd/
+    title: Smaragd - variety page
+    publisher: Hop Research Center Hüll (Gesellschaft für Hopfenforschung e.V.)
+    retrieved: "2026-11-26"
+verified: true

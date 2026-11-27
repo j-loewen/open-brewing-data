@@ -1,0 +1,23 @@
+name: Enigma
+country: AU
+description: "Australian variety bred by Hop Products Australia. Ancestry given by HPA: Swiss Tettnang, North American."
+alpha_acid: { min: 16, max: 19.5, unit: "%" }
+beta_acid: { min: 6.7, max: 7.6, unit: "%" }
+cohumulone: { min: 37, max: 43, unit: "%" }
+total_oil: { min: 2.4, max: 3.7, unit: mL/100g }
+oils:
+  myrcene: { min: 23, max: 30, unit: "%" }
+  humulene: { min: 12.4, max: 18.8, unit: "%" }
+  caryophyllene: { min: 6.3, max: 8, unit: "%" }
+  farnesene: { min: 9.2, max: 11.4, unit: "%" }
+  linalool: { min: 0.1, max: 0.5, unit: "%" }
+notes: |-
+  Ranges are Hop Products Australia's analytical data; the page does not say which crop years or test methods they are based on. Single values are stored as typical.
+  Oil components are given as % of whole oil.
+  The page also gives selinene 12.0-15.4 % of whole oil; the schema has no field for it.
+sources:
+  - url: https://hops.com.au/enigma/
+    title: Enigma - variety page
+    publisher: Hop Products Australia
+    retrieved: "2026-11-26"
+verified: true

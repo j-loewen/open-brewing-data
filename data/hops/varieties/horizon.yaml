@@ -1,18 +1,21 @@
 name: Horizon
-type: aroma/bittering
-alpha_acid: { typical: 10, unit: "%" }
-beta_acid: { typical: 5, unit: "%" }
-cohumulone: { typical: 20, unit: "%" }
+country: US
+description: US variety released in 1998 from a USDA cross of a high-alpha type with an aroma male.
+alpha_acid: { min: 10, max: 14, unit: "%" }
+beta_acid: { min: 6, max: 8.5, unit: "%" }
+cohumulone: { min: 18, max: 20, unit: "%" }
+total_oil: { min: 1.5, max: 2.5, unit: mL/100g }
 oils:
-  myrcene: { typical: 65, unit: "%" }
-  humulene: { typical: 12, unit: "%" }
-  caryophyllene: { typical: 10, unit: "%" }
-substitutes:
-  - magnum-us
+  farnesene: { min: 2, max: 3, unit: "%" }
+  linalool: { min: 2, max: 3, unit: "%" }
+notes: |-
+  Ranges are from Hopsteiner's variety page (German site); the page does not say which crop years or test methods they are based on.
+  Farnesene and linalool are given as % of total oil. The page gives no other oil components.
+  The page also gives xanthohumol 0.3-0.4 %; the schema has no field for it.
+  The page gives linalool as 2.00-3.00 % of total oil, which is high compared with other varieties; stored as printed.
 sources:
-  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/hops.json
-    title: "common-beer-data: hops.json"
-    publisher: Wall Brew Co (MIT License)
-    document_version: f769eaca36a3
+  - url: https://www.hopsteiner.de/produkte/alle-hopfensorten/detail/hor
+    title: Horizon - variety page
+    publisher: Hopsteiner
     retrieved: "2026-11-26"
-verified: false
+verified: true

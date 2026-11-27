@@ -1,19 +1,25 @@
 name: Amarillo
-type: aroma
-alpha_acid: { typical: 11, unit: "%" }
-beta_acid: { typical: 7, unit: "%" }
-cohumulone: { typical: 20, unit: "%" }
+country: US
+description: US variety that arose from open pollination.
+alpha_acid: { min: 6.7, max: 11, unit: "%" }
+beta_acid: { min: 5, max: 7.1, unit: "%" }
+total_oil: { max: 1.9, unit: mL/100g }
 oils:
-  myrcene: { typical: 70, unit: "%" }
-  humulene: { typical: 10, unit: "%" }
-  caryophyllene: { typical: 3, unit: "%" }
-substitutes:
-  - cascade
-  - chinook
+  myrcene: { min: 16.7, max: 70, unit: "%" }
+  humulene: { max: 23.7, unit: "%" }
+  caryophyllene: { max: 8.3, unit: "%" }
+  farnesene: { max: 6.8, unit: "%" }
+  linalool: { max: 1, unit: "%" }
+  geraniol: { max: 0.4, unit: "%" }
+notes: |-
+  Ranges are BarthHaas' mid range over the last four crop years; alpha acid and oil values can vary widely between crops.
+  Alpha acids by conductometric titration (EBC 7.4) in Europe and spectrophotometry (ASBC Hops-6) in the USA; oil composition by gas chromatography (ASBC Hops-17, EBC 7.12).
+  The source labels caryophyllene, farnesene and geraniol explicitly as % of total oil; myrcene, humulene and linalool are given in % without that label and are stored the same way.
+  Usage type, co-humulone and substitutes are not given by this source and are left out.
 sources:
-  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/hops.json
-    title: "common-beer-data: hops.json"
-    publisher: Wall Brew Co (MIT License)
-    document_version: f769eaca36a3
+  - url: https://www.barthhaas.com/hops-and-products/hops/amarillor-vgxp01-cv
+    title: Amarillo - hop variety page
+    publisher: BarthHaas
+    document_version: Mid range of the last 4 crop years
     retrieved: "2026-11-26"
-verified: false
+verified: true

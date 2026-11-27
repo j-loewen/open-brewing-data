@@ -1,0 +1,15 @@
+name: Polaris
+country: DE
+description: "Bittering variety bred by the Hop Research Center Hüll, released 2012. Pedigree: 94/075/758 x 97/067/720. Grown in Germany in Hallertau, Tettnang and Elbe-Saale."
+type: bittering
+alpha_acid: { typical: 19.5, unit: "%" }
+beta_acid: { typical: 3.9, unit: "%" }
+cohumulone: { typical: 25, unit: "%" }
+total_oil: { typical: 3.3, unit: mL/100g }
+notes: Single values from the Hop Research Center Hüll for hops grown in Germany; the page does not say which crop years they cover. Beta acid is calculated from the published β/α ratio (0.2) and alpha acid (19.5 %), rounded to 0.1. Type follows Hüll's variety group B (bittering). The page also gives caryophyllene/humulene ratio 0.41, linalool 7 mg/100g; the schema has no fields for these.
+sources:
+  - url: https://www.hopfenforschung.de/en/sorte/polaris/
+    title: Polaris - variety page
+    publisher: Hop Research Center Hüll (Gesellschaft für Hopfenforschung e.V.)
+    retrieved: "2026-11-26"
+verified: true

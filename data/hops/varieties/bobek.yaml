@@ -1,0 +1,24 @@
+name: Bobek
+country: SI
+description: Slovenian variety, a daughter of Savinjski Golding.
+alpha_acid: { min: 3.4, max: 7.8, unit: "%" }
+beta_acid: { min: 4, max: 6.1, unit: "%" }
+total_oil: { min: 0.7, max: 4, unit: mL/100g }
+oils:
+  myrcene: { min: 45, max: 57, unit: "%" }
+  humulene: { min: 13, max: 19, unit: "%" }
+  caryophyllene: { min: 4, max: 6, unit: "%" }
+  farnesene: { min: 4, max: 7, unit: "%" }
+  linalool: { min: 0.9, max: 1.3, unit: "%" }
+notes: |-
+  Ranges are BarthHaas' mid range over the last four crop years; alpha acid and oil values can vary widely between crops.
+  Alpha acids by conductometric titration (EBC 7.4) in Europe and spectrophotometry (ASBC Hops-6) in the USA; oil composition by gas chromatography (ASBC Hops-17, EBC 7.12).
+  The source labels caryophyllene, farnesene and geraniol explicitly as % of total oil; myrcene, humulene and linalool are given in % without that label and are stored the same way.
+  Usage type, co-humulone and substitutes are not given by this source and are left out.
+sources:
+  - url: https://www.barthhaas.com/hops-and-products/hops/bobek
+    title: Bobek - hop variety page
+    publisher: BarthHaas
+    document_version: Mid range of the last 4 crop years
+    retrieved: "2026-11-26"
+verified: true

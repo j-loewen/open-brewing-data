@@ -1,20 +1,23 @@
 name: Topaz
-type: aroma/bittering
-alpha_acid: { typical: 15, unit: "%" }
-beta_acid: { typical: 7, unit: "%" }
-cohumulone: { typical: 50, unit: "%" }
+country: AU
+description: "Australian variety bred by Hop Products Australia. Ancestry given by HPA: High Alpha Australia, Wye College."
+alpha_acid: { min: 17.1, max: 20.6, unit: "%" }
+beta_acid: { min: 5.5, max: 7, unit: "%" }
+cohumulone: { min: 47, max: 53, unit: "%" }
+total_oil: { min: 1.6, max: 2, unit: mL/100g }
 oils:
-  myrcene: { typical: 40, unit: "%" }
-  humulene: { typical: 10, unit: "%" }
-  caryophyllene: { typical: 10, unit: "%" }
-substitutes:
-  - galaxy
-  - citra
-  - amarillo
+  myrcene: { min: 18, max: 53, unit: "%" }
+  humulene: { min: 8.9, max: 16.6, unit: "%" }
+  caryophyllene: { min: 6.7, max: 12.5, unit: "%" }
+  farnesene: { min: 0.1, max: 0.9, unit: "%" }
+  linalool: { min: 0.5, max: 0.9, unit: "%" }
+notes: |-
+  Ranges are Hop Products Australia's analytical data; the page does not say which crop years or test methods they are based on. Single values are stored as typical.
+  Oil components are given as % of whole oil.
+  The page also gives selinene 1.7-5.8 % of whole oil; the schema has no field for it.
 sources:
-  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/hops.json
-    title: "common-beer-data: hops.json"
-    publisher: Wall Brew Co (MIT License)
-    document_version: f769eaca36a3
+  - url: https://hops.com.au/topaz/
+    title: Topaz - variety page
+    publisher: Hop Products Australia
     retrieved: "2026-11-26"
-verified: false
+verified: true

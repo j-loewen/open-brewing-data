@@ -1,0 +1,23 @@
+name: Waimea
+country: NZ
+description: New Zealand triploid variety with Late Cluster, Saaz and Fuggle in its parentage.
+alpha_acid: { min: 15, max: 18, unit: "%" }
+beta_acid: { min: 6, max: 8, unit: "%" }
+total_oil: { min: 1.6, max: 2.3, unit: mL/100g }
+oils:
+  b_pinene: { min: 0.4, max: 0.8, unit: "%" }
+  myrcene: { min: 60, max: 65, unit: "%" }
+  humulene: { min: 9, max: 10, unit: "%" }
+  caryophyllene: { min: 2.5, max: 3, unit: "%" }
+  farnesene: { min: 4.5, max: 5.5, unit: "%" }
+  linalool: { min: 0.6, max: 0.8, unit: "%" }
+  geraniol: { min: 0.8, max: 1.2, unit: "%" }
+notes: |-
+  Ranges are from NZ Hops' variety sheet; the sheet does not say which crop years or test methods they are based on.
+  Oil components are given as % of total oil.
+sources:
+  - url: https://cdn.shopify.com/s/files/1/0378/6630/7719/files/Waimea_NZ_Hops_Ltd_Variety_Sheet.pdf
+    title: Waimea - variety sheet
+    publisher: NZ Hops Ltd
+    retrieved: "2026-11-26"
+verified: true

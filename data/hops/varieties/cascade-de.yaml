@@ -1,0 +1,15 @@
+name: Cascade DE
+country: DE
+description: "Aroma variety bred by the USDA, released 1972. Pedigree: USDA 19124 x o.p. Grown in Germany in Hallertau, Tettnang, Spalt, Elbe-Saale and Baden-Bitburg."
+type: aroma
+alpha_acid: { typical: 5.5, unit: "%" }
+beta_acid: { typical: 6.1, unit: "%" }
+cohumulone: { typical: 33, unit: "%" }
+total_oil: { typical: 1.2, unit: mL/100g }
+notes: Single values from the Hop Research Center Hüll for hops grown in Germany; the page does not say which crop years they cover. Beta acid is calculated from the published β/α ratio (1.1) and alpha acid (5.5 %), rounded to 0.1. Type follows Hüll's variety group A (aroma). The page also gives caryophyllene/humulene ratio 0.33, farnesene <10 mg/100g, linalool 3 mg/100g; the schema has no fields for these.
+sources:
+  - url: https://www.hopfenforschung.de/en/sorte/cascade/
+    title: Cascade - variety page
+    publisher: Hop Research Center Hüll (Gesellschaft für Hopfenforschung e.V.)
+    retrieved: "2026-11-26"
+verified: true

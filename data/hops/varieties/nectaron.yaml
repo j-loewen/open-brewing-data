@@ -1,0 +1,27 @@
+name: Nectaron
+aliases:
+  - HORT4337
+country: NZ
+description: Triploid aroma variety (HORT4337) developed with Plant & Food Research, a full sister of Waimea, with North American and Saaz ancestry; crossed 2004, released 2020.
+alpha_acid: { min: 10, max: 14, unit: "%" }
+beta_acid: { min: 3.9, max: 5.3, unit: "%" }
+cohumulone: { min: 25, max: 28, unit: "%" }
+total_oil: { min: 1, max: 2, unit: mL/100g }
+oils:
+  b_pinene: { min: 0.4, max: 0.6, unit: "%" }
+  myrcene: { min: 40, max: 50, unit: "%" }
+  humulene: { min: 20, max: 30, unit: "%" }
+  caryophyllene: { min: 5, max: 8, unit: "%" }
+  farnesene: { min: 0.3, max: 0.6, unit: "%" }
+  linalool: { min: 0.4, max: 0.7, unit: "%" }
+  geraniol: { min: 1, max: 1.5, unit: "%" }
+notes: |-
+  Ranges are from NZ Hops' variety sheet; the sheet does not say which crop years or test methods they are based on.
+  Oil components are given as % of total oil.
+  The sheet also gives means, which are not stored. Its linalool mean (0.8 %) lies outside its own range (0.4-0.7 %); the range is stored.
+sources:
+  - url: https://cdn.shopify.com/s/files/1/0378/6630/7719/files/Nectaron_Variety_Sheet_English.pdf
+    title: Nectaron - variety sheet
+    publisher: NZ Hops Ltd
+    retrieved: "2026-11-26"
+verified: true

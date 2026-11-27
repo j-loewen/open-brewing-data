@@ -1,0 +1,25 @@
+name: Superdelic
+country: NZ
+description: Triploid variety with European and North American ancestry, crossed in 2012 by Dr Ron Beatson in the NZ Hops / Plant & Food Research breeding programme; released 2023.
+alpha_acid: { min: 9, max: 10.5, unit: "%" }
+beta_acid: { min: 2.9, max: 3.6, unit: "%" }
+cohumulone: { min: 26, max: 30, unit: "%" }
+total_oil: { min: 1.3, max: 2.2, unit: mL/100g }
+oils:
+  b_pinene: { min: 0.1, max: 0.3, unit: "%" }
+  myrcene: { min: 20, max: 35, unit: "%" }
+  humulene: { min: 20, max: 30, unit: "%" }
+  caryophyllene: { min: 7.5, max: 12, unit: "%" }
+  farnesene: { min: 0.1, max: 0.5, unit: "%" }
+  linalool: { min: 0.4, max: 0.7, unit: "%" }
+  geraniol: { min: 1.2, max: 2, unit: "%" }
+notes: |-
+  Ranges are from NZ Hops' variety sheet; the sheet does not say which crop years or test methods they are based on.
+  Oil components are given as % of total oil.
+  The sheet also gives means, which are not stored.
+sources:
+  - url: https://cdn.shopify.com/s/files/1/0378/6630/7719/files/Superdelic_Variety_Sheet_English.pdf
+    title: Superdelic - variety sheet
+    publisher: NZ Hops Ltd
+    retrieved: "2026-11-26"
+verified: true

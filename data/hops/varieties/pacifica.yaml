@@ -1,0 +1,23 @@
+name: Pacifica
+country: NZ
+description: New Zealand triploid aroma variety from Hallertauer Mittelfrüh and a New Zealand male, released in 1994.
+alpha_acid: { min: 3, max: 6, unit: "%" }
+beta_acid: { min: 5, max: 7, unit: "%" }
+total_oil: { min: 0.8, max: 1.5, unit: mL/100g }
+oils:
+  b_pinene: { min: 0.2, max: 0.6, unit: "%" }
+  myrcene: { min: 30, max: 40, unit: "%" }
+  humulene: { min: 30, max: 40, unit: "%" }
+  caryophyllene: { min: 8, max: 12, unit: "%" }
+  farnesene: { min: 0.1, max: 1, unit: "%" }
+  linalool: { min: 0.6, max: 1, unit: "%" }
+  geraniol: { min: 0.1, max: 1, unit: "%" }
+notes: |-
+  Ranges are from NZ Hops' variety sheet; the sheet does not say which crop years or test methods they are based on.
+  Oil components are given as % of total oil.
+sources:
+  - url: https://cdn.shopify.com/s/files/1/0378/6630/7719/files/Pacifica_NZ_Hops_Ltd_Variety_Sheet.pdf
+    title: Pacifica - variety sheet
+    publisher: NZ Hops Ltd
+    retrieved: "2026-11-26"
+verified: true

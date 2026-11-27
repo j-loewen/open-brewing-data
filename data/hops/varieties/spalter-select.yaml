@@ -1,0 +1,15 @@
+name: Spalter Select
+country: DE
+description: "Aroma variety bred by the Hop Research Center Hüll, released 1992. Pedigree: 76/018/080 x 71/016/007. Grown in Germany in Hallertau, Tettnang, Spalt and Elbe-Saale."
+type: aroma
+alpha_acid: { typical: 4.5, unit: "%" }
+beta_acid: { typical: 4.5, unit: "%" }
+cohumulone: { typical: 23, unit: "%" }
+total_oil: { typical: 0.75, unit: mL/100g }
+notes: Single values from the Hop Research Center Hüll for hops grown in Germany; the page does not say which crop years they cover. Beta acid is calculated from the published β/α ratio (1) and alpha acid (4.5 %), rounded to 0.1. Type follows Hüll's variety group A (aroma). The page also gives caryophyllene/humulene ratio 0.4, farnesene >10 mg/100g, linalool 7 mg/100g; the schema has no fields for these.
+sources:
+  - url: https://www.hopfenforschung.de/en/sorte/spalter-select/
+    title: Spalter Select - variety page
+    publisher: Hop Research Center Hüll (Gesellschaft für Hopfenforschung e.V.)
+    retrieved: "2026-11-26"
+verified: true

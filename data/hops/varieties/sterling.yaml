@@ -1,18 +1,20 @@
 name: Sterling
-type: aroma
-alpha_acid: { typical: 5, unit: "%" }
-beta_acid: { typical: 6, unit: "%" }
-cohumulone: { typical: 25, unit: "%" }
+country: US
+description: US aroma variety bred from Czech Saaz, released in 1998.
+alpha_acid: { min: 4, max: 6, unit: "%" }
+beta_acid: { min: 5, max: 6, unit: "%" }
+cohumulone: { min: 21, max: 23, unit: "%" }
+total_oil: { min: 0.8, max: 1.2, unit: mL/100g }
 oils:
-  myrcene: { typical: 45, unit: "%" }
-  humulene: { typical: 20, unit: "%" }
-  caryophyllene: { typical: 6, unit: "%" }
-substitutes:
-  - saaz-us
+  farnesene: { min: 13, max: 15, unit: "%" }
+  linalool: { min: 0.7, max: 0.9, unit: "%" }
+notes: |-
+  Ranges are from Hopsteiner's variety page (German site); the page does not say which crop years or test methods they are based on.
+  Farnesene and linalool are given as % of total oil. The page gives no other oil components.
+  The page also gives xanthohumol 0.2-0.3 %; the schema has no field for it.
 sources:
-  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/hops.json
-    title: "common-beer-data: hops.json"
-    publisher: Wall Brew Co (MIT License)
-    document_version: f769eaca36a3
+  - url: https://www.hopsteiner.de/produkte/alle-hopfensorten/detail/str
+    title: Sterling - variety page
+    publisher: Hopsteiner
     retrieved: "2026-11-26"
-verified: false
+verified: true

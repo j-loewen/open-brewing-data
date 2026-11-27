@@ -1,20 +1,19 @@
 name: Vanguard
-type: aroma
-alpha_acid: { typical: 6, unit: "%" }
-beta_acid: { typical: 7, unit: "%" }
-cohumulone: { typical: 15, unit: "%" }
+country: US
+description: US aroma variety bred from Hallertauer and German aroma hops, similar to Hallertauer Mittelfrüh.
+alpha_acid: { min: 4, max: 6, unit: "%" }
+beta_acid: { min: 5, max: 7.5, unit: "%" }
+cohumulone: { min: 14, max: 16, unit: "%" }
+total_oil: { min: 0.8, max: 1.2, unit: mL/100g }
 oils:
-  myrcene: { typical: 25, unit: "%" }
-  humulene: { typical: 45, unit: "%" }
-  caryophyllene: { typical: 13, unit: "%" }
-substitutes:
-  - hallertau-us
-  - saaz-us
-  - mt-hood
+  farnesene: { min: 0, max: 1, unit: "%" }
+notes: |-
+  Ranges are from Hopsteiner's variety page (German site); the page does not say which crop years or test methods they are based on.
+  Farnesene is given as % of total oil. The page gives no other oil components.
+  The page also gives xanthohumol 0.4-0.5 %; the schema has no field for it.
 sources:
-  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/hops.json
-    title: "common-beer-data: hops.json"
-    publisher: Wall Brew Co (MIT License)
-    document_version: f769eaca36a3
+  - url: https://www.hopsteiner.de/produkte/alle-hopfensorten/detail/van
+    title: Vanguard - variety page
+    publisher: Hopsteiner
     retrieved: "2026-11-26"
-verified: false
+verified: true

@@ -1,0 +1,22 @@
+name: Ernest
+country: GB
+description: Historical British variety bred by Prof. Ernest Salmon, on farm trials in 1957-58 but not adopted.
+alpha_acid: { min: 5.3, max: 6.3, unit: "%" }
+beta_acid: { min: 4.5, max: 5, unit: "%" }
+cohumulone: { min: 50, max: 55, unit: "%" }
+total_oil: { min: 0.7, max: 1.1, unit: mL/100g }
+oils:
+  myrcene: { typical: 55, unit: "%" }
+  humulene: { typical: 10, unit: "%" }
+notes: |-
+  Values are from the British Hop Association's variety page; the page does not say which crop years or test methods they are based on. Single values are stored as typical.
+  The page gives total oil in "%"; it is stored as mL/100g, the usual unit for total oil.
+  Myrcene, humulene and farnesene are stored as % of total oil; the page gives them in % without saying so.
+  Farnesene is given as "trace".
+  The page also gives selinenes as "trace"; the schema has no field for it.
+sources:
+  - url: https://www.britishhops.org.uk/varieties/ernest/
+    title: Ernest - variety page
+    publisher: British Hop Association
+    retrieved: "2026-11-26"
+verified: true

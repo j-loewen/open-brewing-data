@@ -1,18 +1,25 @@
 name: Mt. Hood
-type: aroma
-alpha_acid: { typical: 7, unit: "%" }
-beta_acid: { typical: 8, unit: "%" }
-cohumulone: { typical: 22, unit: "%" }
+country: US
+description: US variety bred from Hallertauer Mittelfrüh and Liberty.
+alpha_acid: { min: 3.9, max: 6.5, unit: "%" }
+beta_acid: { min: 5, max: 8, unit: "%" }
+total_oil: { max: 2, unit: mL/100g }
 oils:
-  myrcene: { typical: 35, unit: "%" }
-  humulene: { typical: 20, unit: "%" }
-  caryophyllene: { typical: 11, unit: "%" }
-substitutes:
-  - crystal
+  myrcene: { min: 14.6, max: 35, unit: "%" }
+  humulene: { min: 17.4, max: 29.7, unit: "%" }
+  caryophyllene: { min: 9.1, max: 16, unit: "%" }
+  farnesene: { max: 1, unit: "%" }
+  linalool: { min: 0.1, max: 0.9, unit: "%" }
+  geraniol: { min: 0.1, max: 0.6, unit: "%" }
+notes: |-
+  Ranges are BarthHaas' mid range over the last four crop years; alpha acid and oil values can vary widely between crops.
+  Alpha acids by conductometric titration (EBC 7.4) in Europe and spectrophotometry (ASBC Hops-6) in the USA; oil composition by gas chromatography (ASBC Hops-17, EBC 7.12).
+  The source labels caryophyllene, farnesene and geraniol explicitly as % of total oil; myrcene, humulene and linalool are given in % without that label and are stored the same way.
+  Usage type, co-humulone and substitutes are not given by this source and are left out.
 sources:
-  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/hops.json
-    title: "common-beer-data: hops.json"
-    publisher: Wall Brew Co (MIT License)
-    document_version: f769eaca36a3
+  - url: https://www.barthhaas.com/hops-and-products/hops/mt-hood
+    title: Mt. Hood - hop variety page
+    publisher: BarthHaas
+    document_version: Mid range of the last 4 crop years
     retrieved: "2026-11-26"
-verified: false
+verified: true

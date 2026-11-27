@@ -1,0 +1,15 @@
+name: Nugget DE
+country: DE
+description: "Bittering variety bred by the USDA, released 1978. Pedigree: USDA 65009 x 63015M. Grown in Germany in Hallertau and Elbe-Saale."
+type: bittering
+alpha_acid: { typical: 10.8, unit: "%" }
+beta_acid: { typical: 4.3, unit: "%" }
+cohumulone: { typical: 28, unit: "%" }
+total_oil: { typical: 1.4, unit: mL/100g }
+notes: Single values from the Hop Research Center Hüll for hops grown in Germany; the page does not say which crop years they cover. Beta acid is calculated from the published β/α ratio (0.4) and alpha acid (10.8 %), rounded to 0.1. Type follows Hüll's variety group B (bittering). The page also gives caryophyllene/humulene ratio 0.45, linalool 10 mg/100g; the schema has no fields for these.
+sources:
+  - url: https://www.hopfenforschung.de/en/sorte/nugget/
+    title: Nugget - variety page
+    publisher: Hop Research Center Hüll (Gesellschaft für Hopfenforschung e.V.)
+    retrieved: "2026-11-26"
+verified: true

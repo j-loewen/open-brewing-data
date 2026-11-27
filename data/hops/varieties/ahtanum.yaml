@@ -1,20 +1,27 @@
 name: Ahtanum
-type: aroma
-alpha_acid: { typical: 5.7, unit: "%" }
-beta_acid: { typical: 5, unit: "%" }
-cohumulone: { typical: 30, unit: "%" }
+aliases:
+  - YCR 1
+country: US
+alpha_acid: { min: 4, max: 6, unit: "%" }
+beta_acid: { min: 5, max: 6.5, unit: "%" }
+cohumulone: { min: 30, max: 35, unit: "%" }
+total_oil: { min: 0.5, max: 2, unit: mL/100g }
 oils:
-  myrcene: { typical: 50, unit: "%" }
-  humulene: { typical: 18, unit: "%" }
-  caryophyllene: { typical: 10, unit: "%" }
-substitutes:
-  - willamette
-  - centennial
-  - cascade
+  b_pinene: { min: 0.6, max: 1, unit: "%" }
+  myrcene: { min: 50, max: 65, unit: "%" }
+  humulene: { min: 12, max: 20, unit: "%" }
+  caryophyllene: { min: 7, max: 11, unit: "%" }
+  farnesene: { min: 0.1, max: 1, unit: "%" }
+  linalool: { min: 0.2, max: 0.5, unit: "%" }
+  geraniol: { min: 0.2, max: 0.6, unit: "%" }
+notes: |-
+  Ranges are Yakima Chief Hops' typical brewing values; the page does not say which crop years or test methods they are based on.
+  Oil components are given as % of total oil.
+  Usage type and substitutes are not taken from this source; its list of similar varieties looks unreliable (Admiral appears for almost every variety).
 sources:
-  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/hops.json
-    title: "common-beer-data: hops.json"
-    publisher: Wall Brew Co (MIT License)
-    document_version: f769eaca36a3
+  - url: https://www.yakimachief.com/variety/ahtanum-brand
+    title: Ahtanum - variety page
+    publisher: Yakima Chief Hops
     retrieved: "2026-11-26"
-verified: false
+    note: Saved from a browser; the site blocks automated access.
+verified: true

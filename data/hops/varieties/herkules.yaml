@@ -1,0 +1,15 @@
+name: Herkules
+country: DE
+description: "Bittering variety bred by the Hop Research Center Hüll, released 2006. Pedigree: Hallertauer Taurus x 93/9/41. Grown in Germany in Hallertau, Tettnang, Spalt, Elbe-Saale and Baden-Bitburg."
+type: bittering
+alpha_acid: { typical: 16.1, unit: "%" }
+beta_acid: { typical: 4.8, unit: "%" }
+cohumulone: { typical: 34, unit: "%" }
+total_oil: { typical: 1.8, unit: mL/100g }
+notes: Single values from the Hop Research Center Hüll for hops grown in Germany; the page does not say which crop years they cover. Beta acid is calculated from the published β/α ratio (0.3) and alpha acid (16.1 %), rounded to 0.1. Type follows Hüll's variety group B (bittering). The page also gives caryophyllene/humulene ratio 0.28, linalool 6 mg/100g; the schema has no fields for these.
+sources:
+  - url: https://www.hopfenforschung.de/en/sorte/herkules/
+    title: Herkules - variety page
+    publisher: Hop Research Center Hüll (Gesellschaft für Hopfenforschung e.V.)
+    retrieved: "2026-11-26"
+verified: true

@@ -1,0 +1,21 @@
+name: Jester
+country: GB
+description: British variety from the Charles Faram hop development programme.
+alpha_acid: { min: 7, max: 9, unit: "%" }
+beta_acid: { min: 4, max: 6, unit: "%" }
+cohumulone: { min: 23, max: 28, unit: "%" }
+total_oil: { min: 0.6, max: 1.2, unit: mL/100g }
+oils:
+  myrcene: { min: 45, max: 50, unit: "%" }
+  humulene: { typical: 2, unit: "%" }
+  farnesene: { min: 0.1, max: 0.2, unit: "%" }
+notes: |-
+  Values are from the British Hop Association's variety page; the page does not say which crop years or test methods they are based on. Single values are stored as typical.
+  The page gives total oil in "%"; it is stored as mL/100g, the usual unit for total oil.
+  Myrcene, humulene and farnesene are stored as % of total oil; the page gives them in % without saying so.
+sources:
+  - url: https://www.britishhops.org.uk/varieties/jester/
+    title: Jester - variety page
+    publisher: British Hop Association
+    retrieved: "2026-11-26"
+verified: true

@@ -1,0 +1,24 @@
+name: Flyer
+country: GB
+description: British low-trellis variety from a 2002 cross of a high-alpha female line and a dwarf male; still on trial according to the British Hop Association.
+alpha_acid: { min: 8.3, max: 14.5, unit: "%" }
+beta_acid: { min: 4.1, max: 6, unit: "%" }
+cohumulone: { min: 26, max: 35, unit: "%" }
+total_oil: { typical: 0.6, unit: mL/100g }
+oils:
+  myrcene: { min: 17.4, max: 25, unit: "%" }
+  humulene: { typical: 22.5, unit: "%" }
+  farnesene: { typical: 0.7, unit: "%" }
+notes: |-
+  Values are from the British Hop Association's variety page; the page does not say which crop years or test methods they are based on. Single values are stored as typical.
+  The page gives total oil in "%"; it is stored as mL/100g, the usual unit for total oil.
+  Myrcene, humulene and farnesene are stored as % of total oil; the page gives them in % without saying so.
+  Humulene is given as "about 22.5%".
+  Farnesene is given as "about 0.7%".
+  Total oil is given as "about 0.6%".
+sources:
+  - url: https://www.britishhops.org.uk/varieties/flyer/
+    title: Flyer - variety page
+    publisher: British Hop Association
+    retrieved: "2026-11-26"
+verified: true

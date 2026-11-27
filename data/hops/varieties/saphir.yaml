@@ -1,0 +1,15 @@
+name: Saphir
+country: DE
+description: "Aroma variety bred by the Hop Research Center Hüll, released 2001. Pedigree: 83/017/020 x 80/056/006. Grown in Germany in Hallertau, Tettnang, Spalt and Elbe-Saale."
+type: aroma
+alpha_acid: { typical: 3.4, unit: "%" }
+beta_acid: { typical: 5.8, unit: "%" }
+cohumulone: { typical: 15, unit: "%" }
+total_oil: { typical: 1.1, unit: mL/100g }
+notes: Single values from the Hop Research Center Hüll for hops grown in Germany; the page does not say which crop years they cover. Beta acid is calculated from the published β/α ratio (1.7) and alpha acid (3.4 %), rounded to 0.1. Type follows Hüll's variety group A (aroma). The page also gives caryophyllene/humulene ratio 0.42, linalool 6 mg/100g; the schema has no fields for these.
+sources:
+  - url: https://www.hopfenforschung.de/en/sorte/saphir/
+    title: Saphir - variety page
+    publisher: Hop Research Center Hüll (Gesellschaft für Hopfenforschung e.V.)
+    retrieved: "2026-11-26"
+verified: true

@@ -1,0 +1,23 @@
+name: Ella
+country: AU
+description: "Australian variety bred by Hop Products Australia. Ancestry given by HPA: High Alpha Australian, Spalt."
+alpha_acid: { min: 15.5, max: 18.4, unit: "%" }
+beta_acid: { min: 5.4, max: 7.5, unit: "%" }
+cohumulone: { min: 33, max: 44, unit: "%" }
+total_oil: { min: 2.2, max: 2.8, unit: mL/100g }
+oils:
+  myrcene: { min: 34, max: 40, unit: "%" }
+  humulene: { min: 16.3, max: 19.4, unit: "%" }
+  caryophyllene: { min: 5.9, max: 14.1, unit: "%" }
+  farnesene: { min: 0.1, max: 0.5, unit: "%" }
+  linalool: { min: 0.4, max: 0.6, unit: "%" }
+notes: |-
+  Ranges are Hop Products Australia's analytical data; the page does not say which crop years or test methods they are based on. Single values are stored as typical.
+  Oil components are given as % of whole oil.
+  The page also gives selinene 2.8-4.4 % of whole oil; the schema has no field for it.
+sources:
+  - url: https://hops.com.au/ella/
+    title: Ella - variety page
+    publisher: Hop Products Australia
+    retrieved: "2026-11-26"
+verified: true

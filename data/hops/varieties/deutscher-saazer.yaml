@@ -1,0 +1,17 @@
+name: Deutscher Saazer
+aliases:
+  - German Saaz
+country: DE
+description: German land variety (landrace). Grown in Germany in Hallertau and Elbe-Saale.
+type: aroma
+alpha_acid: { typical: 3.2, unit: "%" }
+beta_acid: { typical: 4.2, unit: "%" }
+cohumulone: { typical: 24, unit: "%" }
+total_oil: { typical: 0.45, unit: mL/100g }
+notes: Single values from the Hop Research Center Hüll for hops grown in Germany; the page does not say which crop years they cover. Beta acid is calculated from the published β/α ratio (1.3) and alpha acid (3.2 %), rounded to 0.1. Type follows Hüll's variety group A (aroma). The page also gives caryophyllene/humulene ratio 0.28, farnesene >10 mg/100g, linalool 2 mg/100g; the schema has no fields for these.
+sources:
+  - url: https://www.hopfenforschung.de/en/sorte/deutscher-saazer/
+    title: Deutscher Saazer - variety page
+    publisher: Hop Research Center Hüll (Gesellschaft für Hopfenforschung e.V.)
+    retrieved: "2026-11-26"
+verified: true

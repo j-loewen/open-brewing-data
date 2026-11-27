@@ -1,20 +1,20 @@
 name: Apollo
-type: bittering
-alpha_acid: { typical: 20, unit: "%" }
-beta_acid: { typical: 8, unit: "%" }
-cohumulone: { typical: 25, unit: "%" }
+country: US
+description: High-alpha US variety from the Hopsteiner breeding programme.
+alpha_acid: { min: 15, max: 20, unit: "%" }
+beta_acid: { min: 5.5, max: 8, unit: "%" }
+cohumulone: { min: 24, max: 28, unit: "%" }
+total_oil: { min: 0.8, max: 2.5, unit: mL/100g }
 oils:
-  myrcene: { typical: 40, unit: "%" }
-  humulene: { typical: 30, unit: "%" }
-  caryophyllene: { typical: 18, unit: "%" }
-substitutes:
-  - nugget
-  - columbus
-  - ctz
+  farnesene: { max: 0.1, unit: "%" }
+  linalool: { min: 0.2, max: 0.4, unit: "%" }
+notes: |-
+  Ranges are from Hopsteiner's variety page (German site); the page does not say which crop years or test methods they are based on.
+  Farnesene and linalool are given as % of total oil; farnesene is given as "< 0.1". The page gives no myrcene, humulene or caryophyllene.
+  The page also gives xanthohumol 0.6-0.9 %; the schema has no field for it.
 sources:
-  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/hops.json
-    title: "common-beer-data: hops.json"
-    publisher: Wall Brew Co (MIT License)
-    document_version: f769eaca36a3
+  - url: https://www.hopsteiner.de/produkte/alle-hopfensorten/detail/apo
+    title: Apollo - variety page
+    publisher: Hopsteiner
     retrieved: "2026-11-26"
-verified: false
+verified: true

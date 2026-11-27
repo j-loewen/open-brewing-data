@@ -1,20 +1,23 @@
 name: Galaxy
-type: aroma/bittering
-alpha_acid: { typical: 13, unit: "%" }
-beta_acid: { typical: 5.5, unit: "%" }
-cohumulone: { typical: 36, unit: "%" }
+country: AU
+description: "Australian variety bred by Hop Products Australia. Ancestry given by HPA: High Alpha Australia, Perle."
+alpha_acid: { min: 15.7, max: 19.8, unit: "%" }
+beta_acid: { min: 7.8, max: 9.9, unit: "%" }
+cohumulone: { min: 32, max: 43, unit: "%" }
+total_oil: { min: 2.6, max: 3.3, unit: mL/100g }
 oils:
-  myrcene: { typical: 50, unit: "%" }
-  humulene: { typical: 1, unit: "%" }
-  caryophyllene: { typical: 6, unit: "%" }
-substitutes:
-  - topaz
-  - citra
-  - cascade
+  myrcene: { min: 32, max: 56, unit: "%" }
+  humulene: { min: 0.8, max: 2.2, unit: "%" }
+  caryophyllene: { min: 7, max: 14.7, unit: "%" }
+  farnesene: { min: 2.8, max: 5.1, unit: "%" }
+  linalool: { min: 0.5, max: 1, unit: "%" }
+notes: |-
+  Ranges are Hop Products Australia's analytical data; the page does not say which crop years or test methods they are based on. Single values are stored as typical.
+  Oil components are given as % of whole oil.
+  The page also gives selinene 5.9-12.7 % of whole oil; the schema has no field for it.
 sources:
-  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/hops.json
-    title: "common-beer-data: hops.json"
-    publisher: Wall Brew Co (MIT License)
-    document_version: f769eaca36a3
+  - url: https://hops.com.au/galaxy/
+    title: Galaxy - variety page
+    publisher: Hop Products Australia
     retrieved: "2026-11-26"
-verified: false
+verified: true

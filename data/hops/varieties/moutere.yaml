@@ -1,0 +1,23 @@
+name: Moutere
+country: NZ
+description: New Zealand high-alpha triploid variety from Plant & Food Research, bred from Southern Cross and a New Zealand male, released in 2015.
+alpha_acid: { min: 17, max: 20, unit: "%" }
+beta_acid: { min: 8, max: 10, unit: "%" }
+total_oil: { min: 1.5, max: 2, unit: mL/100g }
+oils:
+  b_pinene: { min: 0.1, max: 0.5, unit: "%" }
+  myrcene: { min: 20, max: 30, unit: "%" }
+  humulene: { min: 14, max: 16, unit: "%" }
+  caryophyllene: { min: 5, max: 6, unit: "%" }
+  farnesene: { min: 0.1, max: 0.5, unit: "%" }
+  linalool: { min: 0.8, max: 1.5, unit: "%" }
+  geraniol: { min: 0.8, max: 1.2, unit: "%" }
+notes: |-
+  Ranges are from NZ Hops' variety sheet; the sheet does not say which crop years or test methods they are based on.
+  Oil components are given as % of total oil.
+sources:
+  - url: https://cdn.shopify.com/s/files/1/0378/6630/7719/files/Moutere_NZ_Hops_Ltd_Variety_Sheet.pdf
+    title: Moutere - variety sheet
+    publisher: NZ Hops Ltd
+    retrieved: "2026-11-26"
+verified: true

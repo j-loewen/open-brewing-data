@@ -1,0 +1,15 @@
+name: Mandarina Bavaria
+country: DE
+description: "Aroma variety bred by the Hop Research Center Hüll, released 2012. Pedigree: Cascade x 2004/026/134. Grown in Germany in Hallertau, Tettnang, Spalt and Elbe-Saale."
+type: aroma
+alpha_acid: { typical: 8.1, unit: "%" }
+beta_acid: { typical: 6.5, unit: "%" }
+cohumulone: { typical: 32, unit: "%" }
+total_oil: { typical: 1.3, unit: mL/100g }
+notes: Single values from the Hop Research Center Hüll for hops grown in Germany; the page does not say which crop years they cover. Beta acid is calculated from the published β/α ratio (0.8) and alpha acid (8.1 %), rounded to 0.1. Type follows Hüll's variety group A (aroma). The page also gives caryophyllene/humulene ratio 0.3, farnesene <3 mg/100g, linalool 5 mg/100g; the schema has no fields for these.
+sources:
+  - url: https://www.hopfenforschung.de/en/sorte/mandarina-bavaria/
+    title: Mandarina Bavaria - variety page
+    publisher: Hop Research Center Hüll (Gesellschaft für Hopfenforschung e.V.)
+    retrieved: "2026-11-26"
+verified: true

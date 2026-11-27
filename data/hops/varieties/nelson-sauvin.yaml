@@ -1,0 +1,25 @@
+name: Nelson Sauvin
+country: NZ
+description: Triploid variety (85-03-06) bred from the New Zealand variety Smoothcone and a New Zealand male at Plant & Food Research; crossed 1985, released 2000.
+alpha_acid: { min: 10, max: 13, unit: "%" }
+beta_acid: { min: 5, max: 6.5, unit: "%" }
+cohumulone: { min: 22, max: 27, unit: "%" }
+total_oil: { min: 1.2, max: 2, unit: mL/100g }
+oils:
+  myrcene: { min: 40, max: 60, unit: "%" }
+  humulene: { min: 20, max: 30, unit: "%" }
+  caryophyllene: { min: 5, max: 7.5, unit: "%" }
+  farnesene: { min: 0.1, max: 0.5, unit: "%" }
+  linalool: { min: 0.35, max: 0.6, unit: "%" }
+  geraniol: { min: 1, max: 1.8, unit: "%" }
+  limonene: { min: 1, max: 1.8, unit: "%" }
+notes: |-
+  Ranges are from NZ Hops' variety sheet; the sheet does not say which crop years or test methods they are based on.
+  Oil components are given as % of total oil.
+  The sheet also gives means, which are not stored.
+sources:
+  - url: https://cdn.shopify.com/s/files/1/0378/6630/7719/files/Nelson_Sauvin_Variety_Sheet_English.pdf
+    title: Nelson Sauvin - variety sheet
+    publisher: NZ Hops Ltd
+    retrieved: "2026-11-26"
+verified: true

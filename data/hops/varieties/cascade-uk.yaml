@@ -1,0 +1,21 @@
+name: Cascade UK
+country: GB
+description: Cascade (USDA) grown in Britain, in production since 2002 from virus-free stock developed through Wye College.
+alpha_acid: { min: 5.3, max: 6.8, unit: "%" }
+beta_acid: { min: 4.2, max: 5.3, unit: "%" }
+cohumulone: { min: 35, max: 42, unit: "%" }
+total_oil: { min: 0.7, max: 1.2, unit: mL/100g }
+oils:
+  myrcene: { min: 35, max: 50, unit: "%" }
+  humulene: { min: 15, max: 22, unit: "%" }
+  farnesene: { min: 8, max: 9, unit: "%" }
+notes: |-
+  Values are from the British Hop Association's variety page; the page does not say which crop years or test methods they are based on. Single values are stored as typical.
+  The page gives total oil in "%"; it is stored as mL/100g, the usual unit for total oil.
+  Myrcene, humulene and farnesene are stored as % of total oil; the page gives them in % without saying so.
+sources:
+  - url: https://www.britishhops.org.uk/varieties/cascade-uk/
+    title: Cascade UK - variety page
+    publisher: British Hop Association
+    retrieved: "2026-11-26"
+verified: true

@@ -1,0 +1,26 @@
+name: Wakatu
+aliases:
+  - NZ Hallertau Aroma
+  - Hallertau Aroma
+country: NZ
+description: New Zealand triploid aroma variety, two thirds Hallertauer Mittelfrüh; released in 1988 as NZ Hallertau Aroma and renamed Wakatu in 2011.
+alpha_acid: { min: 6.5, max: 8.5, unit: "%" }
+beta_acid: { min: 8, max: 9, unit: "%" }
+total_oil: { min: 0.5, max: 1, unit: mL/100g }
+oils:
+  b_pinene: { min: 0.6, max: 0.9, unit: "%" }
+  myrcene: { min: 40, max: 50, unit: "%" }
+  humulene: { min: 12, max: 15, unit: "%" }
+  caryophyllene: { min: 6, max: 8, unit: "%" }
+  farnesene: { min: 5, max: 7, unit: "%" }
+  linalool: { min: 0.5, max: 1, unit: "%" }
+  geraniol: { min: 1, max: 1.5, unit: "%" }
+notes: |-
+  Ranges are from NZ Hops' variety sheet; the sheet does not say which crop years or test methods they are based on.
+  Oil components are given as % of total oil.
+sources:
+  - url: https://cdn.shopify.com/s/files/1/0378/6630/7719/files/Wakatu_NZ_Hops_Ltd_Variety_Sheet.pdf
+    title: Wakatu - variety sheet
+    publisher: NZ Hops Ltd
+    retrieved: "2026-11-26"
+verified: true

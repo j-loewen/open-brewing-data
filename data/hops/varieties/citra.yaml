@@ -1,19 +1,25 @@
 name: Citra
-type: aroma/bittering
-alpha_acid: { typical: 13, unit: "%" }
-beta_acid: { typical: 4.5, unit: "%" }
-cohumulone: { typical: 30, unit: "%" }
+country: US
+description: US variety whose ancestry is half Hallertau and a quarter US Tettnang.
+alpha_acid: { min: 11, max: 14.3, unit: "%" }
+beta_acid: { min: 2.7, max: 4.5, unit: "%" }
+total_oil: { max: 2.8, unit: mL/100g }
 oils:
-  myrcene: { typical: 65, unit: "%" }
-  humulene: { typical: 10, unit: "%" }
-  caryophyllene: { typical: 5, unit: "%" }
-substitutes:
-  - cascade
-  - simcoe
+  myrcene: { min: 28.6, max: 66, unit: "%" }
+  humulene: { min: 7.9, max: 13.2, unit: "%" }
+  caryophyllene: { min: 3.7, max: 9, unit: "%" }
+  farnesene: { max: 0.6, unit: "%" }
+  linalool: { min: 0.5, max: 1.1, unit: "%" }
+  geraniol: { min: 0.2, max: 0.6, unit: "%" }
+notes: |-
+  Ranges are BarthHaas' mid range over the last four crop years; alpha acid and oil values can vary widely between crops.
+  Alpha acids by conductometric titration (EBC 7.4) in Europe and spectrophotometry (ASBC Hops-6) in the USA; oil composition by gas chromatography (ASBC Hops-17, EBC 7.12).
+  The source labels caryophyllene, farnesene and geraniol explicitly as % of total oil; myrcene, humulene and linalool are given in % without that label and are stored the same way.
+  Usage type, co-humulone and substitutes are not given by this source and are left out.
 sources:
-  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/hops.json
-    title: "common-beer-data: hops.json"
-    publisher: Wall Brew Co (MIT License)
-    document_version: f769eaca36a3
+  - url: https://www.barthhaas.com/hops-and-products/hops/citrar
+    title: Citra - hop variety page
+    publisher: BarthHaas
+    document_version: Mid range of the last 4 crop years
     retrieved: "2026-11-26"
-verified: false
+verified: true

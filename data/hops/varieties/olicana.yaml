@@ -1,0 +1,21 @@
+name: Olicana
+country: GB
+description: British variety from the Charles Faram hop development programme.
+alpha_acid: { min: 6, max: 9, unit: "%" }
+beta_acid: { min: 4, max: 6, unit: "%" }
+cohumulone: { min: 28, max: 32, unit: "%" }
+total_oil: { typical: 0.5, unit: mL/100g }
+oils:
+  myrcene: { typical: 19.5, unit: "%" }
+  humulene: { typical: 8.6, unit: "%" }
+notes: |-
+  Values are from the British Hop Association's variety page; the page does not say which crop years or test methods they are based on. Single values are stored as typical.
+  The page gives total oil in "%"; it is stored as mL/100g, the usual unit for total oil.
+  Myrcene, humulene and farnesene are stored as % of total oil; the page gives them in % without saying so.
+  Farnesene is given as "trace".
+sources:
+  - url: https://www.britishhops.org.uk/varieties/olicana/
+    title: Olicana - variety page
+    publisher: British Hop Association
+    retrieved: "2026-11-26"
+verified: true
