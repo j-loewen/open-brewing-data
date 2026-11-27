@@ -1,0 +1,22 @@
+name: SafBrew DA-16
+product_id: DA-16
+type: ale
+form: dry
+species: Saccharomyces cerevisiae
+description: Yeast and enzyme blend for dry, fruity, hop-forward beers.
+attenuation: { min: 98, max: 102, unit: "%" }
+temperature: { min: 20, max: 32, unit: C }
+alcohol_tolerance: { max: 16, unit: "%" }
+sedimentation: medium
+esters: high
+higher_alcohols: high
+pof: false
+dosage: { min: 100, max: 160, unit: g/hl }
+viable_cells: { min: 10000000000, unit: cfu/g }
+notes: Fermentis measured attenuation in a standard wort at 20 °C. Contains glucoamylase from Aspergillus niger, so apparent attenuation can exceed 100 %.
+sources:
+  - url: https://fermentis.com/en/product/safbrew-da-16/
+    title: SafBrew DA-16 - product page
+    publisher: Fermentis
+    retrieved: "2026-11-26"
+verified: true

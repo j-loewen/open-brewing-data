@@ -1,0 +1,17 @@
+name: SafAle F-2
+product_id: F-2
+type: ale
+form: dry
+species: Saccharomyces cerevisiae
+description: Yeast for refermentation in bottle or cask.
+temperature: { min: 15, max: 25, unit: C }
+alcohol_tolerance: { max: 10, unit: "%" }
+dosage: { min: 2, max: 35, unit: g/hl }
+viable_cells: { min: 10000000000, unit: cfu/g }
+notes: The page gives no attenuation or flavour ratings. Alcohol tolerance is from the sensory description ("less than 10% v/v").
+sources:
+  - url: https://fermentis.com/en/product/safale-f%e2%80%912/
+    title: SafAle F-2 - product page
+    publisher: Fermentis
+    retrieved: "2026-11-26"
+verified: true

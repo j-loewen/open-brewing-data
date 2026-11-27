@@ -1,0 +1,22 @@
+name: SafAle BE-256
+product_id: BE-256
+type: ale
+form: dry
+species: Saccharomyces cerevisiae
+description: Belgian abbey-style yeast for strong ales.
+attenuation: { min: 82, max: 86, unit: "%" }
+temperature: { min: 18, max: 26, unit: C }
+alcohol_tolerance: { min: 9, max: 11, unit: "%" }
+sedimentation: high
+esters: high
+higher_alcohols: high
+pof: false
+dosage: { min: 50, max: 80, unit: g/hl }
+viable_cells: { min: 10000000000, unit: cfu/g }
+notes: Fermentis measured attenuation in a standard wort at 20 °C. The page gives sedimentation time as "fast", stored as high.
+sources:
+  - url: https://fermentis.com/en/product/safale-be%e2%80%91256/
+    title: SafAle BE-256 - product page
+    publisher: Fermentis
+    retrieved: "2026-11-26"
+verified: true

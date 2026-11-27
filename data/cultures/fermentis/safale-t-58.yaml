@@ -1,0 +1,25 @@
+name: SafAle T-58
+aliases:
+  - T-58 SafBrew Specialty Ale
+  - SafBrew T-58
+product_id: T-58
+type: ale
+form: dry
+species: Saccharomyces cerevisiae
+description: Ale yeast with fruity esters and spicy phenols.
+attenuation: { min: 72, max: 78, unit: "%" }
+temperature: { min: 18, max: 26, unit: C }
+alcohol_tolerance: { min: 9, max: 11, unit: "%" }
+sedimentation: medium
+esters: high
+higher_alcohols: medium
+pof: true
+dosage: { min: 50, max: 80, unit: g/hl }
+viable_cells: { min: 10000000000, unit: cfu/g }
+notes: Fermentis measured attenuation in a standard wort at 20 °C.
+sources:
+  - url: https://fermentis.com/en/product/safale-t%e2%80%9158/
+    title: SafAle T-58 - product page
+    publisher: Fermentis
+    retrieved: "2026-11-26"
+verified: true

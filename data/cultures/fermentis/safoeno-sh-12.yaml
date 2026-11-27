@@ -1,0 +1,17 @@
+name: SafŒno SH 12
+aliases:
+  - SafOeno SH 12
+product_id: SH 12
+type: wine
+form: dry
+species: Saccharomyces cerevisiae
+description: Wine yeast for white and rosé wines from thiol-rich grape varieties.
+temperature: { min: 10, max: 30, unit: C }
+alcohol_tolerance: { max: 14.5, unit: "%" }
+dosage: { typical: 20, unit: g/hl }
+sources:
+  - url: https://fermentis.com/en/product/safoeno-sh-12/
+    title: SafŒno SH 12 - product page
+    publisher: Fermentis
+    retrieved: "2026-11-26"
+verified: true

@@ -1,0 +1,18 @@
+name: SafŒno UCLM S377
+aliases:
+  - SafOeno UCLM S377
+product_id: UCLM S377
+type: wine
+form: dry
+species: Saccharomyces cerevisiae
+description: Wine yeast for red wines meant for long ageing.
+temperature: { min: 16, max: 35, unit: C }
+alcohol_tolerance: { min: 14, max: 15, unit: "%" }
+dosage: { typical: 20, unit: g/hl }
+notes: Dosage is for still wines. For restarting a stuck fermentation the page gives 30 to 40 g/hl.
+sources:
+  - url: https://fermentis.com/en/product/safoeno-uclm-s377/
+    title: SafŒno UCLM S377 - product page
+    publisher: Fermentis
+    retrieved: "2026-11-26"
+verified: true

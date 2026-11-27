@@ -1,0 +1,17 @@
+name: SafŒno HD T18
+aliases:
+  - SafOeno HD T18
+product_id: HD T18
+type: wine
+form: dry
+description: Hybrid wine yeast for white wines from terpene-rich grape varieties.
+temperature: { min: 10, max: 30, unit: C }
+alcohol_tolerance: { max: 15, unit: "%" }
+dosage: { typical: 20, unit: g/hl }
+notes: The page describes the strain as a hybrid but does not name the species.
+sources:
+  - url: https://fermentis.com/en/product/safoeno-hd-t18/
+    title: SafŒno HD T18 - product page
+    publisher: Fermentis
+    retrieved: "2026-11-26"
+verified: true

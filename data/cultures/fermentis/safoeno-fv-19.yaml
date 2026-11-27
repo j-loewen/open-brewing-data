@@ -1,0 +1,17 @@
+name: SafŒno FV 19
+aliases:
+  - SafOeno FV 19
+product_id: FV 19
+type: wine
+form: dry
+species: Saccharomyces cerevisiae
+description: Wine yeast for fruity red wines.
+temperature: { min: 17, max: 28, unit: C }
+alcohol_tolerance: { max: 16, unit: "%" }
+dosage: { typical: 20, unit: g/hl }
+sources:
+  - url: https://fermentis.com/en/product/safoeno-fv-19/
+    title: SafŒno FV 19 - product page
+    publisher: Fermentis
+    retrieved: "2026-11-26"
+verified: true

@@ -1,0 +1,16 @@
+name: SafŒno Bioprotect MP-72
+aliases:
+  - SafOeno Bioprotect MP-72
+product_id: MP-72
+type: other
+form: dry
+species: Metschnikowia pulcherrima
+description: Bioprotection yeast added to grapes and must before fermentation. It ferments very little.
+alcohol_tolerance: { max: 2, unit: "%" }
+dosage: { min: 10, max: 20, unit: g/hl }
+sources:
+  - url: https://fermentis.com/en/product/safoeno-bioprotect-mp-72/
+    title: SafŒno Bioprotect MP-72 - product page
+    publisher: Fermentis
+    retrieved: "2026-11-26"
+verified: true

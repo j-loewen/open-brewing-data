@@ -1,0 +1,17 @@
+name: SafŒno HD A54
+aliases:
+  - SafOeno HD A54
+product_id: HD A54
+type: wine
+form: dry
+species: Saccharomyces cerevisiae x Saccharomyces bayanus
+description: Hybrid wine yeast for aromatic white and rosé wines.
+temperature: { min: 14, max: 30, unit: C }
+alcohol_tolerance: { max: 15, unit: "%" }
+dosage: { min: 20, max: 30, unit: g/hl }
+sources:
+  - url: https://fermentis.com/en/product/safoeno-hd-a54/
+    title: SafŒno HD A54 - product page
+    publisher: Fermentis
+    retrieved: "2026-11-26"
+verified: true

@@ -1,0 +1,18 @@
+name: SafŒno SPK 05
+aliases:
+  - SafOeno SPK 05
+product_id: SPK 05
+type: champagne
+form: dry
+species: Saccharomyces cerevisiae
+description: Yeast for sparkling base wines and secondary fermentation in bottle, also used for still white wines.
+temperature: { min: 10, max: 30, unit: C }
+alcohol_tolerance: { max: 15, unit: "%" }
+dosage: { typical: 20, unit: g/hl }
+notes: Dosage is for still white wines. For prise de mousse Fermentis gives a protocol on request.
+sources:
+  - url: https://fermentis.com/en/product/safoeno-spk-05/
+    title: SafŒno SPK 05 - product page
+    publisher: Fermentis
+    retrieved: "2026-11-26"
+verified: true

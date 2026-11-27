@@ -1,0 +1,24 @@
+name: SafLager S-189
+aliases:
+  - S-189 SafLager German Lager
+product_id: S-189
+type: lager
+form: dry
+species: Saccharomyces pastorianus
+description: Swiss lager yeast (Hürlimann strain).
+attenuation: { min: 80, max: 84, unit: "%" }
+temperature: { min: 12, max: 18, unit: C }
+alcohol_tolerance: { min: 9, max: 11, unit: "%" }
+sedimentation: high
+esters: low
+higher_alcohols: low
+pof: false
+dosage: { min: 80, max: 120, unit: g/hl }
+viable_cells: { min: 6000000000, unit: cfu/g }
+notes: Fermentis measured attenuation in a standard wort at 12 °C for 48 h, then 14 °C. The page gives sedimentation time as "fast", stored as high.
+sources:
+  - url: https://fermentis.com/en/product/saflager-s-189/
+    title: SafLager S-189 - product page
+    publisher: Fermentis
+    retrieved: "2026-11-26"
+verified: true

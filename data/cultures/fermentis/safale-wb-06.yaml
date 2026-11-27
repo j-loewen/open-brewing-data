@@ -1,0 +1,25 @@
+name: SafAle WB-06
+aliases:
+  - WB-06 Safbrew Wheat
+  - SafBrew WB-06
+product_id: WB-06
+type: wheat
+form: dry
+species: Saccharomyces cerevisiae var. diastaticus
+description: Wheat beer yeast with fruity and phenolic character.
+attenuation: { min: 86, max: 90, unit: "%" }
+temperature: { min: 18, max: 26, unit: C }
+alcohol_tolerance: { min: 9, max: 11, unit: "%" }
+sedimentation: low
+esters: medium
+higher_alcohols: high
+pof: true
+dosage: { min: 50, max: 80, unit: g/hl }
+viable_cells: { min: 10000000000, unit: cfu/g }
+notes: Fermentis measured attenuation in a standard wort at 20 °C. The page gives sedimentation time as "slow", stored as low. Fermentis lists the strain as var. diastaticus; the page does not state STA1 separately.
+sources:
+  - url: https://fermentis.com/en/product/safale-wb-06/
+    title: SafAle WB-06 - product page
+    publisher: Fermentis
+    retrieved: "2026-11-26"
+verified: true

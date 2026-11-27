@@ -1,0 +1,18 @@
+name: SafŒno VR 44
+aliases:
+  - SafOeno VR 44
+product_id: VR 44
+type: wine
+form: dry
+species: Saccharomyces cerevisiae
+description: Robust wine yeast for reliable fermentations, restarts and secondary fermentation of sparkling wine.
+temperature: { min: 10, max: 40, unit: C }
+alcohol_tolerance: { max: 16, unit: "%" }
+dosage: { min: 10, max: 20, unit: g/hl }
+notes: Dosage is for still wines. For restarting a stuck fermentation the page gives 30 to 40 g/hl. For prise de mousse it gives 15 to 40 g/hl.
+sources:
+  - url: https://fermentis.com/en/product/safoeno-vr-44/
+    title: SafŒno VR 44 - product page
+    publisher: Fermentis
+    retrieved: "2026-11-26"
+verified: true

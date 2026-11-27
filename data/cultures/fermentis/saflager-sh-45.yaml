@@ -1,0 +1,21 @@
+name: SafLager SH-45
+product_id: SH-45
+type: lager
+form: dry
+species: Saccharomyces pastorianus
+description: Lager yeast selected for releasing hop thiols.
+attenuation: { min: 77, max: 82, unit: "%" }
+temperature: { min: 12, max: 18, unit: C }
+flocculation: medium
+sedimentation: medium
+esters: high
+higher_alcohols: high
+dosage: { min: 80, max: 120, unit: g/hl }
+viable_cells: { min: 6000000000, unit: cfu/g }
+notes: Fermentis measured attenuation in standard worts of 13.5 °P and 18 °P in EBC tubes at 14 °C.
+sources:
+  - url: https://fermentis.com/en/product/saflager-sh-45/
+    title: SafLager SH-45 - product page
+    publisher: Fermentis
+    retrieved: "2026-11-26"
+verified: true

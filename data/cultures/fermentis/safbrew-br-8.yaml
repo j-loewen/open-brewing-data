@@ -1,0 +1,15 @@
+name: SafBrew BR-8
+product_id: BR-8
+type: brett
+form: dry
+species: Brettanomyces bruxellensis
+description: Dry Brettanomyces for secondary fermentation and bottle conditioning.
+temperature: { min: 15, max: 25, unit: C }
+viable_cells: { min: 5000000000, unit: cfu/g }
+notes: The page gives no attenuation, flavour ratings or dosage in g/hl.
+sources:
+  - url: https://fermentis.com/en/product/safbrew-br%e2%80%918/
+    title: SafBrew BR-8 - product page
+    publisher: Fermentis
+    retrieved: "2026-11-26"
+verified: true

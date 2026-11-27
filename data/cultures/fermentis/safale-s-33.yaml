@@ -1,0 +1,24 @@
+name: SafAle S-33
+aliases:
+  - S-33 SafBrew Ale
+  - SafBrew S-33
+product_id: S-33
+type: ale
+form: dry
+species: Saccharomyces cerevisiae
+description: Ale yeast with low attenuation that leaves body in the beer.
+attenuation: { min: 68, max: 72, unit: "%" }
+temperature: { min: 18, max: 26, unit: C }
+alcohol_tolerance: { min: 9, max: 11, unit: "%" }
+sedimentation: medium
+esters: medium
+higher_alcohols: medium
+dosage: { min: 50, max: 80, unit: g/hl }
+viable_cells: { min: 10000000000, unit: cfu/g }
+notes: Fermentis measured attenuation in a standard wort at 20 °C.
+sources:
+  - url: https://fermentis.com/en/product/safale-s%e2%80%9133/
+    title: SafAle S-33 - product page
+    publisher: Fermentis
+    retrieved: "2026-11-26"
+verified: true

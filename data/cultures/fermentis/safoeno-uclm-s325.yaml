@@ -1,0 +1,18 @@
+name: SafŒno UCLM S325
+aliases:
+  - SafOeno UCLM S325
+product_id: UCLM S325
+type: wine
+form: dry
+species: Saccharomyces cerevisiae
+description: Wine yeast for white and sweet wines.
+temperature: { min: 12, max: 35, unit: C }
+alcohol_tolerance: { max: 13, unit: "%" }
+dosage: { typical: 20, unit: g/hl }
+notes: Fermentis does not recommend it above 13 % alcohol without adequate nutrition.
+sources:
+  - url: https://fermentis.com/en/product/safoeno-uclm-s325/
+    title: SafŒno UCLM S325 - product page
+    publisher: Fermentis
+    retrieved: "2026-11-26"
+verified: true

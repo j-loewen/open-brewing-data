@@ -1,0 +1,21 @@
+name: SafBrew LA-01
+product_id: LA-01
+type: other
+form: dry
+species: Saccharomyces cerevisiae var. chevalieri
+description: Yeast for low- and no-alcohol beers (below 0.5 % ABV).
+attenuation: { typical: 15, unit: "%" }
+temperature: { min: 15, max: 25, unit: C }
+sedimentation: medium
+esters: very low
+higher_alcohols: very low
+pof: true
+dosage: { min: 50, max: 80, unit: g/hl }
+viable_cells: { min: 10000000000, unit: cfu/g }
+notes: Fermentis measured attenuation in a standard wort at 20 °C.
+sources:
+  - url: https://fermentis.com/en/product/safbrew-la-01/
+    title: SafBrew LA-01 - product page
+    publisher: Fermentis
+    retrieved: "2026-11-26"
+verified: true

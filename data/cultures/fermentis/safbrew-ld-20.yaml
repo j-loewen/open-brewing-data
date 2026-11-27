@@ -1,0 +1,22 @@
+name: SafBrew LD-20
+product_id: LD-20
+type: lager
+form: dry
+species: Saccharomyces pastorianus
+description: Lager yeast and enzyme blend for dry, neutral lagers.
+attenuation: { min: 98, max: 102, unit: "%" }
+temperature: { min: 12, max: 20, unit: C }
+alcohol_tolerance: { min: 10, max: 11, unit: "%" }
+sedimentation: high
+esters: medium low
+higher_alcohols: medium low
+pof: false
+dosage: { min: 160, max: 240, unit: g/hl }
+viable_cells: { min: 3000000000, unit: cfu/g }
+notes: Fermentis measured attenuation in a standard wort at 12 °C for 48 h, then 14 °C. Contains glucoamylase from Aspergillus niger, so apparent attenuation can exceed 100 %. The page gives sedimentation time as "fast", stored as high.
+sources:
+  - url: https://fermentis.com/en/product/safbrew-ld%e2%80%9120/
+    title: SafBrew LD-20 - product page
+    publisher: Fermentis
+    retrieved: "2026-11-26"
+verified: true

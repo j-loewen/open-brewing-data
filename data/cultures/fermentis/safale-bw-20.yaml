@@ -1,0 +1,22 @@
+name: SafAle BW-20
+product_id: BW-20
+type: wheat
+form: dry
+species: Saccharomyces cerevisiae
+description: Yeast for Belgian-style witbier, with clove and pepper phenols.
+attenuation: { min: 77, max: 83, unit: "%" }
+temperature: { min: 18, max: 26, unit: C }
+flocculation: low
+sedimentation: medium
+esters: medium high
+higher_alcohols: medium high
+pof: true
+dosage: { min: 50, max: 80, unit: g/hl }
+viable_cells: { min: 10000000000, unit: cfu/g }
+notes: Fermentis measured attenuation in a standard wort at 20 °C. The page rates esters and higher alcohols "High-Medium".
+sources:
+  - url: https://fermentis.com/en/product/safale-bw%e2%80%9120/
+    title: SafAle BW-20 - product page
+    publisher: Fermentis
+    retrieved: "2026-11-26"
+verified: true

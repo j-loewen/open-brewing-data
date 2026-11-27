@@ -1,0 +1,21 @@
+name: SafBrew LA-02
+product_id: LA-02
+type: other
+form: dry
+species: Torulaspora delbrueckii
+description: Non-Saccharomyces yeast for low- and no-alcohol beers (below 0.5 % ABV).
+attenuation: { min: 5, max: 10, unit: "%" }
+temperature: { min: 20, max: 25, unit: C }
+sedimentation: medium
+esters: low
+higher_alcohols: low
+pof: false
+dosage: { min: 50, max: 80, unit: g/hl }
+viable_cells: { min: 10000000000, unit: cfu/g }
+notes: Fermentis measured attenuation in a standard wort at 20 °C.
+sources:
+  - url: https://fermentis.com/en/product/safbrew-la-02/
+    title: SafBrew LA-02 - product page
+    publisher: Fermentis
+    retrieved: "2026-11-26"
+verified: true

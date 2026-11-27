@@ -1,0 +1,17 @@
+name: SafŒno NDA 21
+aliases:
+  - SafOeno NDA 21
+product_id: NDA 21
+type: wine
+form: dry
+species: Saccharomyces cerevisiae
+description: Wine yeast for fruity red wines.
+alcohol_tolerance: { max: 16, unit: "%" }
+dosage: { typical: 20, unit: g/hl }
+notes: Dosage is for still wines. For restarting a stuck fermentation the page gives 30 to 40 g/hl. The page gives no fermentation temperature range.
+sources:
+  - url: https://fermentis.com/en/product/safoeno-nda-21/
+    title: SafŒno NDA 21 - product page
+    publisher: Fermentis
+    retrieved: "2026-11-26"
+verified: true

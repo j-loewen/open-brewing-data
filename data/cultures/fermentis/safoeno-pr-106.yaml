@@ -1,0 +1,18 @@
+name: SafŒno PR 106
+aliases:
+  - SafOeno PR 106
+product_id: PR 106
+type: champagne
+form: dry
+species: Saccharomyces cerevisiae
+description: Yeast for fruity sparkling wines such as Prosecco, also used for still white wines.
+temperature: { min: 10, max: 30, unit: C }
+alcohol_tolerance: { max: 15, unit: "%" }
+dosage: { typical: 20, unit: g/hl }
+notes: Dosage is for still white wines. For foam setting the page gives 15 to 40 g/hl.
+sources:
+  - url: https://fermentis.com/en/product/safoeno-pr-106/
+    title: SafŒno PR 106 - product page
+    publisher: Fermentis
+    retrieved: "2026-11-26"
+verified: true

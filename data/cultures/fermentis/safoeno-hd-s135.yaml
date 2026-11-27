@@ -1,0 +1,18 @@
+name: SafŒno HD S135
+aliases:
+  - SafOeno HD S135
+product_id: HD S135
+type: wine
+form: dry
+species: Saccharomyces cerevisiae x Saccharomyces bayanus
+description: Hybrid wine yeast for full-bodied red wines.
+temperature: { min: 17, max: 24, unit: C }
+alcohol_tolerance: { min: 15, unit: "%" }
+dosage: { typical: 20, unit: g/hl }
+notes: The page gives alcohol tolerance as ">15% vol./vol.".
+sources:
+  - url: https://fermentis.com/en/product/safoeno-hd-s135/
+    title: SafŒno HD S135 - product page
+    publisher: Fermentis
+    retrieved: "2026-11-26"
+verified: true

@@ -1,0 +1,17 @@
+name: SafŒno EF 85
+aliases:
+  - SafOeno EF 85
+product_id: EF 85
+type: wine
+form: dry
+species: Saccharomyces cerevisiae
+description: Wine yeast for white wines.
+temperature: { min: 10, max: 30, unit: C }
+alcohol_tolerance: { max: 15.5, unit: "%" }
+dosage: { typical: 20, unit: g/hl }
+sources:
+  - url: https://fermentis.com/en/product/safoeno-ef-85/
+    title: SafŒno EF 85 - product page
+    publisher: Fermentis
+    retrieved: "2026-11-26"
+verified: true

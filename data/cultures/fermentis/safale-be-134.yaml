@@ -1,0 +1,22 @@
+name: SafAle BE-134
+product_id: BE-134
+type: ale
+form: dry
+species: Saccharomyces cerevisiae var. diastaticus
+description: Highly attenuating saison yeast.
+attenuation: { min: 89, max: 93, unit: "%" }
+temperature: { min: 18, max: 26, unit: C }
+alcohol_tolerance: { min: 9, max: 11, unit: "%" }
+sedimentation: low
+esters: medium
+higher_alcohols: medium
+pof: true
+dosage: { min: 50, max: 80, unit: g/hl }
+viable_cells: { min: 10000000000, unit: cfu/g }
+notes: Fermentis measured attenuation in a standard wort at 20 °C. The page gives sedimentation time as "slow", stored as low. Fermentis lists the strain as var. diastaticus; the page does not state STA1 separately.
+sources:
+  - url: https://fermentis.com/en/product/safale-be-134/
+    title: SafAle BE-134 - product page
+    publisher: Fermentis
+    retrieved: "2026-11-26"
+verified: true

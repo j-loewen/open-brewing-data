@@ -1,0 +1,17 @@
+name: SafŒno STG S101
+aliases:
+  - SafOeno STG S101
+product_id: STG S101
+type: wine
+form: dry
+species: Saccharomyces cerevisiae
+description: Wine yeast for young red and rosé wines that ferments from 8 °C.
+temperature: { min: 8, unit: C }
+dosage: { typical: 20, unit: g/hl }
+notes: Dosage is for still wines. For restarting a stuck fermentation the page gives 30 to 40 g/hl. The page gives no value for alcohol tolerance.
+sources:
+  - url: https://fermentis.com/en/product/safoeno-stg-s101/
+    title: SafŒno STG S101 - product page
+    publisher: Fermentis
+    retrieved: "2026-11-26"
+verified: true

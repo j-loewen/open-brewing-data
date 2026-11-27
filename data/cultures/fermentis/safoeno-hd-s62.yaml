@@ -1,0 +1,18 @@
+name: SafŒno HD S62
+aliases:
+  - SafOeno HD S62
+product_id: HD S62
+type: wine
+form: dry
+species: Saccharomyces cerevisiae x Saccharomyces bayanus
+description: Hybrid wine yeast for structured red wines.
+temperature: { min: 17, max: 24, unit: C }
+alcohol_tolerance: { min: 15, unit: "%" }
+dosage: { typical: 20, unit: g/hl }
+notes: The page gives alcohol tolerance as ">15% vol./vol.".
+sources:
+  - url: https://fermentis.com/en/product/safoeno-hd-s62/
+    title: SafŒno HD S62 - product page
+    publisher: Fermentis
+    retrieved: "2026-11-26"
+verified: true

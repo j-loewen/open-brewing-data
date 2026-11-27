@@ -1,0 +1,16 @@
+name: SafŒno Amplify TD-70
+aliases:
+  - SafOeno Amplify TD-70
+product_id: TD-70
+type: wine
+form: dry
+species: Torulaspora delbrueckii
+description: Non-Saccharomyces wine yeast for sequential inoculation, followed by a S. cerevisiae strain after 1 to 3 days.
+dosage: { min: 20, max: 30, unit: g/hl }
+notes: Dosage is 20 g/hl, or 30 g/hl for red wines. The page gives no fermentation temperature range or alcohol tolerance.
+sources:
+  - url: https://fermentis.com/en/product/safoeno-amplify-td-70/
+    title: SafŒno Amplify TD-70 - product page
+    publisher: Fermentis
+    retrieved: "2026-11-26"
+verified: true

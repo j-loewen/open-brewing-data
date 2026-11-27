@@ -1,0 +1,21 @@
+name: SafLager E-30
+product_id: E-30
+type: lager
+form: dry
+species: Saccharomyces pastorianus
+description: Lager yeast with a fruity, ester-forward profile.
+attenuation: { min: 80, max: 84, unit: "%" }
+temperature: { min: 12, max: 18, unit: C }
+flocculation: medium
+sedimentation: medium
+esters: high
+higher_alcohols: medium
+dosage: { min: 80, max: 120, unit: g/hl }
+viable_cells: { min: 6000000000, unit: cfu/g }
+notes: Fermentis measured attenuation in a standard wort at 14 °C.
+sources:
+  - url: https://fermentis.com/en/product/saflager-e%e2%80%9130/
+    title: SafLager E-30 - product page
+    publisher: Fermentis
+    retrieved: "2026-11-26"
+verified: true

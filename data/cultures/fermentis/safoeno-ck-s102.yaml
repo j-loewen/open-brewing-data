@@ -1,0 +1,18 @@
+name: SafŒno CK S102
+aliases:
+  - SafOeno CK S102
+product_id: CK S102
+type: wine
+form: dry
+species: Saccharomyces cerevisiae
+description: Wine yeast for aromatic white and rosé wines that ferments from 8 °C.
+temperature: { min: 8, unit: C }
+alcohol_tolerance: { max: 14.5, unit: "%" }
+dosage: { typical: 20, unit: g/hl }
+notes: Dosage is for still wines. For restarting a stuck fermentation the page gives 30 to 40 g/hl.
+sources:
+  - url: https://fermentis.com/en/product/safoeno-ck-s102/
+    title: SafŒno CK S102 - product page
+    publisher: Fermentis
+    retrieved: "2026-11-26"
+verified: true

@@ -1,0 +1,24 @@
+name: SafLager S-23
+aliases:
+  - S-23 SafLager West European Lager
+product_id: S-23
+type: lager
+form: dry
+species: Saccharomyces pastorianus
+description: Lager yeast of Berlin origin.
+attenuation: { min: 80, max: 84, unit: "%" }
+temperature: { min: 12, max: 18, unit: C }
+alcohol_tolerance: { min: 9, max: 11, unit: "%" }
+sedimentation: high
+esters: low
+higher_alcohols: low
+pof: false
+dosage: { min: 80, max: 120, unit: g/hl }
+viable_cells: { min: 6000000000, unit: cfu/g }
+notes: Fermentis measured attenuation in a standard wort at 12 °C for 48 h, then 14 °C. The page gives sedimentation time as "fast", stored as high.
+sources:
+  - url: https://fermentis.com/en/product/saflager-s%e2%80%9123/
+    title: SafLager S-23 - product page
+    publisher: Fermentis
+    retrieved: "2026-11-26"
+verified: true
