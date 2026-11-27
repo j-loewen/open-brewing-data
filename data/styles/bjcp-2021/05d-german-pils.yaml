@@ -10,10 +10,16 @@ final_gravity: { min: 1.008, max: 1.013, unit: sg }
 bitterness: { min: 22, max: 40, unit: IBUs }
 color: { min: 2, max: 4, unit: SRM }
 abv: { min: 4.4, max: 5.2, unit: "%" }
+carbonation: { min: 2.2, max: 2.7, unit: vols }
+notes: Carbonation is the How to Brew range for the family "European lagers"; assigning this style to that family is this project's choice (see docs/SOURCING.md).
 tags: [bitter, bottom-fermented, central-europe, hoppy, lagered, pale-color, pilsner-family, standard-strength, traditional-style]
 sources:
   - url: https://www.bjcp.org/style/2021/5/5D/german-pils/
     title: "BJCP 2021: 5D German Pils"
     publisher: Beer Judge Certification Program
+    retrieved: "2026-11-26"
+  - url: https://howtobrew.com/section-1/chapter-11/
+    title: "How to Brew, Chapter 11: Priming and Bottling"
+    publisher: John Palmer
     retrieved: "2026-11-26"
 verified: true

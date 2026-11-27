@@ -38,6 +38,29 @@ Style guides such as the BJCP guidelines are copyrighted texts. We store only id
 (code, name, category) and the vital statistics (OG, FG, IBU, color, ABV), and link to the
 publisher's page for the descriptions.
 
+### Carbonation of styles
+
+Style guides do not give carbonation as a number. `carbonation` on styles is the range for a style
+family from John Palmer, *How to Brew*, chapter 11 ("typical volumes of CO2 for various beer
+styles"). The source gives families, not styles, so the assignment of a style to a family is this
+project's choice and is listed here for review (BJCP 2015 codes; BJCP 2021 entries use the same
+assignment).
+
+| Family (How to Brew) | Vols CO2 | Styles |
+|---|---|---|
+| European lagers | 2.2–2.7 | 2A–2C, 3A–3D, 4A–4C, 5A–5D, 6A–6C, 7A–7C, 8A, 8B, 9A, 9B; American lagers 1A, 1B, 19B, 27F |
+| German Wheat | 3.3–4.5 | 10A–10C, 23A Berliner Weisse, 27E Piwo Grodziskie |
+| British ales | 1.5–2.0 | 11A–11C, 12A, 12C, 13A, 13B, 14A–14C, 15A, 17A–17D, 27D |
+| Porter, Stout | 1.7–2.3 | 9C, 13C, 15B, 15C, 16A–16D, 20A–20C, 27G |
+| American ales | 2.2–2.7 | 1C, 12B, 18A, 18B, 19A, 19C, 21A, 21B, 22A–22D, 27B |
+| American Wheat | 2.7–3.3 | 1D |
+| Belgian ales | 1.9–2.4 | 23B, 23C, 24A–24C, 25A–25C, 26A–26D |
+| Belgian Lambic | 2.4–2.8 | 23D–23F |
+
+No carbonation is given for 27A Gose, 27C Lichtenhainer, 27H Roggenbier, 27I Sahti and
+categories 28–34, whose carbonation depends on the base style. The families are coarse: within
+"Belgian ales", for example, Saison and Tripel are often carbonated well above 2.4 volumes.
+
 ## Asking producers for permission
 
 A written "yes" from a producer removes all doubt and often brings better data
