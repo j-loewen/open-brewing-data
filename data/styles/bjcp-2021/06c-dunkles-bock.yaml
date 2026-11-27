@@ -1,0 +1,25 @@
+name: Dunkles Bock
+code: 6C
+category: Amber Malty European Lager
+category_number: 6
+style_letter: C
+type: beer
+fermentation: lager
+original_gravity: { min: 1.064, max: 1.072, unit: sg }
+final_gravity: { min: 1.013, max: 1.019, unit: sg }
+bitterness: { min: 20, max: 27, unit: IBUs }
+color: { min: 14, max: 22, unit: SRM }
+abv: { min: 6.3, max: 7.2, unit: "%" }
+carbonation: { min: 2.2, max: 2.7, unit: vols }
+notes: Carbonation is the How to Brew range for the family "European lagers"; assigning this style to that family is this project's choice (see docs/SOURCING.md).
+tags: [amber-color, bock-family, bottom-fermented, central-europe, high-strength, lagered, malty, traditional-style]
+sources:
+  - url: https://www.bjcp.org/style/2021/6/6C/dunkles-bock/
+    title: "BJCP 2021: 6C Dunkles Bock"
+    publisher: Beer Judge Certification Program
+    retrieved: "2026-11-26"
+  - url: https://howtobrew.com/section-1/chapter-11/
+    title: "How to Brew, Chapter 11: Priming and Bottling"
+    publisher: John Palmer
+    retrieved: "2026-11-26"
+verified: true

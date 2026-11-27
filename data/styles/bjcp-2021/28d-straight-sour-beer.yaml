@@ -1,0 +1,19 @@
+name: Straight Sour Beer
+code: 28D
+category: American Wild Ale
+category_number: 28
+style_letter: D
+type: beer
+fermentation: ale
+original_gravity: { min: 1.048, max: 1.065, unit: sg }
+final_gravity: { min: 1.006, max: 1.013, unit: sg }
+bitterness: { min: 3, max: 8, unit: IBUs }
+color: { min: 2, max: 3, unit: SRM }
+abv: { min: 4.5, max: 7, unit: "%" }
+tags: [pale-color, sour, top-fermented]
+sources:
+  - url: https://www.bjcp.org/style/2021/28/28D/straight-sour-beer/
+    title: "BJCP 2021: 28D Straight Sour Beer"
+    publisher: Beer Judge Certification Program
+    retrieved: "2026-11-26"
+verified: true

@@ -34,6 +34,13 @@ Entries whose source is `common-beer-data` were imported from
 > OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 > SOFTWARE.
 
+### BJCP Style Guidelines
+
+Style names, codes, categories, vital statistics and style attributes in `data/styles/bjcp-2021/`
+are taken from the BJCP 2021 Beer Style Guidelines, Copyright 2021, Beer Judge Certification
+Program, Inc. The style descriptions are not included. The most current guidelines are available
+at [www.bjcp.org](https://www.bjcp.org/).
+
 ### BeerJSON
 
 The test suite uses a copy of the BeerJSON schema (`vendor/beerjson/`),

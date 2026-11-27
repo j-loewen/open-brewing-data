@@ -1,0 +1,25 @@
+name: Scottish Export
+code: 14C
+category: Scottish Ale
+category_number: 14
+style_letter: C
+type: beer
+fermentation: ale
+original_gravity: { min: 1.040, max: 1.060, unit: sg }
+final_gravity: { min: 1.010, max: 1.016, unit: sg }
+bitterness: { min: 15, max: 30, unit: IBUs }
+color: { min: 12, max: 20, unit: SRM }
+abv: { min: 3.9, max: 6, unit: "%" }
+carbonation: { min: 1.5, max: 2, unit: vols }
+notes: Carbonation is the How to Brew range for the family "British ales"; assigning this style to that family is this project's choice (see docs/SOURCING.md).
+tags: [amber-ale-family, amber-color, british-isles, malty, standard-strength, top-fermented, traditional-style]
+sources:
+  - url: https://www.bjcp.org/style/2021/14/14C/scottish-export/
+    title: "BJCP 2021: 14C Scottish Export"
+    publisher: Beer Judge Certification Program
+    retrieved: "2026-11-26"
+  - url: https://howtobrew.com/section-1/chapter-11/
+    title: "How to Brew, Chapter 11: Priming and Bottling"
+    publisher: John Palmer
+    retrieved: "2026-11-26"
+verified: true

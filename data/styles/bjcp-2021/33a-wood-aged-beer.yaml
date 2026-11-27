@@ -1,0 +1,14 @@
+name: Wood-Aged Beer
+code: 33A
+category: Wood Beer
+category_number: 33
+style_letter: A
+type: beer
+notes: BJCP gives the vital statistics as varying with the base style.
+tags: [specialty-beer, wood]
+sources:
+  - url: https://www.bjcp.org/style/2021/33/33A/wood-aged-beer/
+    title: "BJCP 2021: 33A Wood-Aged Beer"
+    publisher: Beer Judge Certification Program
+    retrieved: "2026-11-26"
+verified: true

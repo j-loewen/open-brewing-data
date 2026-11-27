@@ -1,0 +1,13 @@
+name: Fruit and Spice Beer
+code: 29B
+category: Fruit Beer
+category_number: 29
+style_letter: B
+type: beer
+tags: [fruit, specialty-beer, spice]
+sources:
+  - url: https://www.bjcp.org/style/2021/29/29B/fruit-and-spice-beer/
+    title: "BJCP 2021: 29B Fruit and Spice Beer"
+    publisher: Beer Judge Certification Program
+    retrieved: "2026-11-26"
+verified: true

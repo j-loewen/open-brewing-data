@@ -1,0 +1,25 @@
+name: Berliner Weisse
+code: 23A
+category: European Sour Ale
+category_number: 23
+style_letter: A
+type: beer
+fermentation: ale
+original_gravity: { min: 1.028, max: 1.032, unit: sg }
+final_gravity: { min: 1.003, max: 1.006, unit: sg }
+bitterness: { min: 3, max: 8, unit: IBUs }
+color: { min: 2, max: 3, unit: SRM }
+abv: { min: 2.8, max: 3.8, unit: "%" }
+carbonation: { min: 3.3, max: 4.5, unit: vols }
+notes: Carbonation is the How to Brew range for the family "German Wheat"; assigning this style to that family is this project's choice (see docs/SOURCING.md).
+tags: [central-europe, pale-color, session-strength, sour, top-fermented, traditional-style, wheat-beer-family]
+sources:
+  - url: https://www.bjcp.org/style/2021/23/23A/berliner-weisse/
+    title: "BJCP 2021: 23A Berliner Weisse"
+    publisher: Beer Judge Certification Program
+    retrieved: "2026-11-26"
+  - url: https://howtobrew.com/section-1/chapter-11/
+    title: "How to Brew, Chapter 11: Priming and Bottling"
+    publisher: John Palmer
+    retrieved: "2026-11-26"
+verified: true

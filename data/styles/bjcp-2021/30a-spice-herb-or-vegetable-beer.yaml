@@ -1,0 +1,13 @@
+name: Spice, Herb, or Vegetable Beer
+code: 30A
+category: Spiced Beer
+category_number: 30
+style_letter: A
+type: beer
+tags: [specialty-beer, spice]
+sources:
+  - url: https://www.bjcp.org/style/2021/30/30A/spice-herb-or-vegetable-beer/
+    title: "BJCP 2021: 30A Spice, Herb, or Vegetable Beer"
+    publisher: Beer Judge Certification Program
+    retrieved: "2026-11-26"
+verified: true

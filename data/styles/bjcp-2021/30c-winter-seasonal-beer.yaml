@@ -1,0 +1,13 @@
+name: Winter Seasonal Beer
+code: 30C
+category: Spiced Beer
+category_number: 30
+style_letter: C
+type: beer
+tags: [specialty-beer, spice]
+sources:
+  - url: https://www.bjcp.org/style/2021/30/30C/winter-seasonal-beer/
+    title: "BJCP 2021: 30C Winter Seasonal Beer"
+    publisher: Beer Judge Certification Program
+    retrieved: "2026-11-26"
+verified: true

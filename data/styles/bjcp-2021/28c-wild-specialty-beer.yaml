@@ -1,0 +1,14 @@
+name: Wild Specialty Beer
+code: 28C
+category: American Wild Ale
+category_number: 28
+style_letter: C
+type: beer
+fermentation: mixed
+tags: [craft-style, fruit, north-america, sour, specialty-beer, wild-fermentation]
+sources:
+  - url: https://www.bjcp.org/style/2021/28/28C/wild-specialty-beer/
+    title: "BJCP 2021: 28C Wild Specialty Beer"
+    publisher: Beer Judge Certification Program
+    retrieved: "2026-11-26"
+verified: true

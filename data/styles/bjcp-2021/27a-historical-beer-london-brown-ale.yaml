@@ -1,0 +1,25 @@
+name: "Historical Beer: London Brown Ale"
+code: 27A
+category: Historical Beer
+category_number: 27
+style_letter: A
+type: beer
+fermentation: ale
+original_gravity: { min: 1.033, max: 1.038, unit: sg }
+final_gravity: { min: 1.012, max: 1.015, unit: sg }
+bitterness: { min: 15, max: 20, unit: IBUs }
+color: { min: 22, max: 35, unit: SRM }
+abv: { min: 2.8, max: 3.6, unit: "%" }
+carbonation: { min: 1.5, max: 2, unit: vols }
+notes: Carbonation is the How to Brew range for the family "British ales"; assigning this style to that family is this project's choice (see docs/SOURCING.md).
+tags: [british-isles, brown-ale-family, dark-color, historical-style, malty, session-strength, sweet, top-fermented]
+sources:
+  - url: https://www.bjcp.org/style/2021/27/27A/historical-beer-london-brown-ale/
+    title: "BJCP 2021: 27A Historical Beer: London Brown Ale"
+    publisher: Beer Judge Certification Program
+    retrieved: "2026-11-26"
+  - url: https://howtobrew.com/section-1/chapter-11/
+    title: "How to Brew, Chapter 11: Priming and Bottling"
+    publisher: John Palmer
+    retrieved: "2026-11-26"
+verified: true

@@ -1,0 +1,13 @@
+name: Alternative Sugar Beer
+code: 31B
+category: Alternative Fermentables Beer
+category_number: 31
+style_letter: B
+type: beer
+tags: [specialty-beer]
+sources:
+  - url: https://www.bjcp.org/style/2021/31/31B/alternative-sugar-beer/
+    title: "BJCP 2021: 31B Alternative Sugar Beer"
+    publisher: Beer Judge Certification Program
+    retrieved: "2026-11-26"
+verified: true

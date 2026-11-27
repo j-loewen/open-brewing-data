@@ -1,0 +1,18 @@
+name: Specialty IPA
+code: 21B
+category: IPA
+category_number: 21
+style_letter: B
+type: beer
+carbonation: { min: 2.2, max: 2.7, unit: vols }
+notes: Carbonation is the How to Brew range for the family "American ales"; assigning this style to that family is this project's choice (see docs/SOURCING.md).
+sources:
+  - url: https://www.bjcp.org/style/2021/21/21B/specialty-ipa/
+    title: "BJCP 2021: 21B Specialty IPA"
+    publisher: Beer Judge Certification Program
+    retrieved: "2026-11-26"
+  - url: https://howtobrew.com/section-1/chapter-11/
+    title: "How to Brew, Chapter 11: Priming and Bottling"
+    publisher: John Palmer
+    retrieved: "2026-11-26"
+verified: true

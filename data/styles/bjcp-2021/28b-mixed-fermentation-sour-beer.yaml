@@ -1,0 +1,14 @@
+name: Mixed-Fermentation Sour Beer
+code: 28B
+category: American Wild Ale
+category_number: 28
+style_letter: B
+type: beer
+fermentation: mixed
+tags: [craft-style, north-america, sour, specialty-beer, wild-fermentation]
+sources:
+  - url: https://www.bjcp.org/style/2021/28/28B/mixed-fermentation-sour-beer/
+    title: "BJCP 2021: 28B Mixed-Fermentation Sour Beer"
+    publisher: Beer Judge Certification Program
+    retrieved: "2026-11-26"
+verified: true

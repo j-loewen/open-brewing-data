@@ -1,0 +1,25 @@
+name: British Brown Ale
+code: 13B
+category: Brown British Beer
+category_number: 13
+style_letter: B
+type: beer
+fermentation: ale
+original_gravity: { min: 1.040, max: 1.052, unit: sg }
+final_gravity: { min: 1.008, max: 1.013, unit: sg }
+bitterness: { min: 20, max: 30, unit: IBUs }
+color: { min: 12, max: 22, unit: SRM }
+abv: { min: 4.2, max: 5.9, unit: "%" }
+carbonation: { min: 1.5, max: 2, unit: vols }
+notes: Carbonation is the How to Brew range for the family "British ales"; assigning this style to that family is this project's choice (see docs/SOURCING.md).
+tags: [amber-color, british-isles, brown-ale-family, malty, standard-strength, top-fermented, traditional-style]
+sources:
+  - url: https://www.bjcp.org/style/2021/13/13B/british-brown-ale/
+    title: "BJCP 2021: 13B British Brown Ale"
+    publisher: Beer Judge Certification Program
+    retrieved: "2026-11-26"
+  - url: https://howtobrew.com/section-1/chapter-11/
+    title: "How to Brew, Chapter 11: Priming and Bottling"
+    publisher: John Palmer
+    retrieved: "2026-11-26"
+verified: true

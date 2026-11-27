@@ -1,0 +1,13 @@
+name: Classic Style Smoked Beer
+code: 32A
+category: Smoked Beer
+category_number: 32
+style_letter: A
+type: beer
+tags: [smoke, specialty-beer]
+sources:
+  - url: https://www.bjcp.org/style/2021/32/32A/classic-style-smoked-beer/
+    title: "BJCP 2021: 32A Classic Style Smoked Beer"
+    publisher: Beer Judge Certification Program
+    retrieved: "2026-11-26"
+verified: true

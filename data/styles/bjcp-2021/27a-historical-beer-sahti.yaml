@@ -1,0 +1,19 @@
+name: "Historical Beer: Sahti"
+code: 27A
+category: Historical Beer
+category_number: 27
+style_letter: A
+type: beer
+fermentation: ale
+original_gravity: { min: 1.076, max: 1.120, unit: sg }
+final_gravity: { min: 1.016, max: 1.038, unit: sg }
+bitterness: { min: 0, max: 15, unit: IBUs }
+color: { min: 4, max: 22, unit: SRM }
+abv: { min: 7, max: 11, unit: "%" }
+tags: [amber-color, central-europe, high-strength, historical-style, spice, top-fermented]
+sources:
+  - url: https://www.bjcp.org/style/2021/27/27A/historical-beer-sahti/
+    title: "BJCP 2021: 27A Historical Beer: Sahti"
+    publisher: Beer Judge Certification Program
+    retrieved: "2026-11-26"
+verified: true

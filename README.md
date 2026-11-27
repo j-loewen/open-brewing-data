@@ -7,14 +7,14 @@ such as *Weyermann CARAMUNICH Type 3* or *Fermentis SafAle US-05*, and not just 
 "Caramunich" or "American ale yeast". **Every entry lists its sources.** Each product links
 to a generic entry, so apps can suggest substitutes.
 
-| Type | Folder | Entries (v1.0.0) | Verified |
+| Type | Folder | Entries | Verified |
 |---|---|---|---|
 | Fermentables | `data/fermentables/<generic\|producer>/` | 559 | 458 |
 | Hops | `data/hops/<varieties\|producer>/` | 180 | 169 |
 | Yeasts & bacteria | `data/cultures/<producer>/` | 561 | 519 |
 | Misc. ingredients | `data/miscs/<generic\|producer>/` | 14 | 14 |
 | Water profiles | `data/waters/<collection>/` | 8 | 8 |
-| Styles | `data/styles/<style-guide>/` | 115 | 3 |
+| Styles | `data/styles/<style-guide>/` | 235 | 123 |
 | Producers | `data/producers/` | 23 | – |
 
 *Verified* entries were checked against a primary source (a producer's spec sheet or product page,

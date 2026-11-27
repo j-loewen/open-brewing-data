@@ -1,0 +1,25 @@
+name: Old Ale
+code: 17B
+category: Strong British Ale
+category_number: 17
+style_letter: B
+type: beer
+fermentation: ale
+original_gravity: { min: 1.055, max: 1.088, unit: sg }
+final_gravity: { min: 1.015, max: 1.022, unit: sg }
+bitterness: { min: 30, max: 60, unit: IBUs }
+color: { min: 10, max: 22, unit: SRM }
+abv: { min: 5.5, max: 9, unit: "%" }
+carbonation: { min: 1.5, max: 2, unit: vols }
+notes: Carbonation is the How to Brew range for the family "British ales"; assigning this style to that family is this project's choice (see docs/SOURCING.md).
+tags: [aged, amber-color, british-isles, high-strength, malty, strong-ale-family, top-fermented, traditional-style]
+sources:
+  - url: https://www.bjcp.org/style/2021/17/17B/old-ale/
+    title: "BJCP 2021: 17B Old Ale"
+    publisher: Beer Judge Certification Program
+    retrieved: "2026-11-26"
+  - url: https://howtobrew.com/section-1/chapter-11/
+    title: "How to Brew, Chapter 11: Priming and Bottling"
+    publisher: John Palmer
+    retrieved: "2026-11-26"
+verified: true

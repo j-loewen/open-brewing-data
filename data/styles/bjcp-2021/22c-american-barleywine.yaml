@@ -1,0 +1,25 @@
+name: American Barleywine
+code: 22C
+category: Strong American Ale
+category_number: 22
+style_letter: C
+type: beer
+fermentation: ale
+original_gravity: { min: 1.080, max: 1.120, unit: sg }
+final_gravity: { min: 1.016, max: 1.030, unit: sg }
+bitterness: { min: 50, max: 100, unit: IBUs }
+color: { min: 9, max: 18, unit: SRM }
+abv: { min: 8, max: 12, unit: "%" }
+carbonation: { min: 2.2, max: 2.7, unit: vols }
+notes: Carbonation is the How to Brew range for the family "American ales"; assigning this style to that family is this project's choice (see docs/SOURCING.md).
+tags: [amber-color, bitter, craft-style, hoppy, north-america, strong-ale-family, top-fermented, very-high-strength]
+sources:
+  - url: https://www.bjcp.org/style/2021/22/22C/american-barleywine/
+    title: "BJCP 2021: 22C American Barleywine"
+    publisher: Beer Judge Certification Program
+    retrieved: "2026-11-26"
+  - url: https://howtobrew.com/section-1/chapter-11/
+    title: "How to Brew, Chapter 11: Priming and Bottling"
+    publisher: John Palmer
+    retrieved: "2026-11-26"
+verified: true

@@ -1,0 +1,18 @@
+name: Grape Ale
+code: 29D
+category: Fruit Beer
+category_number: 29
+style_letter: D
+type: beer
+original_gravity: { min: 1.059, max: 1.075, unit: sg }
+final_gravity: { min: 1.004, max: 1.013, unit: sg }
+bitterness: { min: 10, max: 30, unit: IBUs }
+color: { min: 4, max: 8, unit: SRM }
+abv: { min: 6, max: 8.5, unit: "%" }
+tags: [fruit, specialty-beer]
+sources:
+  - url: https://www.bjcp.org/style/2021/29/29D/grape-ale/
+    title: "BJCP 2021: 29D Grape Ale"
+    publisher: Beer Judge Certification Program
+    retrieved: "2026-11-26"
+verified: true

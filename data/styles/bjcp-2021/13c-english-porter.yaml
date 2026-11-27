@@ -1,0 +1,25 @@
+name: English Porter
+code: 13C
+category: Brown British Beer
+category_number: 13
+style_letter: C
+type: beer
+fermentation: ale
+original_gravity: { min: 1.040, max: 1.052, unit: sg }
+final_gravity: { min: 1.008, max: 1.014, unit: sg }
+bitterness: { min: 18, max: 35, unit: IBUs }
+color: { min: 20, max: 30, unit: SRM }
+abv: { min: 4, max: 5.4, unit: "%" }
+carbonation: { min: 1.7, max: 2.3, unit: vols }
+notes: Carbonation is the How to Brew range for the family "Porter, Stout"; assigning this style to that family is this project's choice (see docs/SOURCING.md).
+tags: [british-isles, dark-color, malty, porter-family, roasty, standard-strength, top-fermented, traditional-style]
+sources:
+  - url: https://www.bjcp.org/style/2021/13/13C/english-porter/
+    title: "BJCP 2021: 13C English Porter"
+    publisher: Beer Judge Certification Program
+    retrieved: "2026-11-26"
+  - url: https://howtobrew.com/section-1/chapter-11/
+    title: "How to Brew, Chapter 11: Priming and Bottling"
+    publisher: John Palmer
+    retrieved: "2026-11-26"
+verified: true

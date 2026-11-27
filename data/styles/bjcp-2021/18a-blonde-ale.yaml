@@ -1,0 +1,24 @@
+name: Blonde Ale
+code: 18A
+category: Pale American Ale
+category_number: 18
+style_letter: A
+type: beer
+original_gravity: { min: 1.038, max: 1.054, unit: sg }
+final_gravity: { min: 1.008, max: 1.013, unit: sg }
+bitterness: { min: 15, max: 28, unit: IBUs }
+color: { min: 3, max: 6, unit: SRM }
+abv: { min: 3.8, max: 5.5, unit: "%" }
+carbonation: { min: 2.2, max: 2.7, unit: vols }
+notes: Carbonation is the How to Brew range for the family "American ales"; assigning this style to that family is this project's choice (see docs/SOURCING.md).
+tags: [any-fermentation, balanced, craft-style, north-america, pale-ale-family, pale-color, standard-strength]
+sources:
+  - url: https://www.bjcp.org/style/2021/18/18A/blonde-ale/
+    title: "BJCP 2021: 18A Blonde Ale"
+    publisher: Beer Judge Certification Program
+    retrieved: "2026-11-26"
+  - url: https://howtobrew.com/section-1/chapter-11/
+    title: "How to Brew, Chapter 11: Priming and Bottling"
+    publisher: John Palmer
+    retrieved: "2026-11-26"
+verified: true

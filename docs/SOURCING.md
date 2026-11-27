@@ -43,8 +43,11 @@ publisher's page for the descriptions.
 Style guides do not give carbonation as a number. `carbonation` on styles is the range for a style
 family from John Palmer, *How to Brew*, chapter 11 ("typical volumes of CO2 for various beer
 styles"). The source gives families, not styles, so the assignment of a style to a family is this
-project's choice and is listed here for review (BJCP 2015 codes; BJCP 2021 entries use the same
-assignment).
+project's choice and is listed here for review. The table uses BJCP 2015 codes; a BJCP 2021 style
+gets the family of the 2015 style with the same name. Styles new in 2021 are assigned as follows:
+all 21B Specialty IPA variants and 21C Hazy IPA to American ales, 26A Belgian Single to Belgian
+ales (as 2015 Trappist Single), the 27A historical sub-styles like their 2015 counterparts
+(Kellerbier as 2015 7C), and none for 23G Gose and categories 28–34 (including 28D, 29D, 30D).
 
 | Family (How to Brew) | Vols CO2 | Styles |
 |---|---|---|

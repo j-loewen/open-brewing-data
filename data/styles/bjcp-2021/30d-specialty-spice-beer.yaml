@@ -1,0 +1,13 @@
+name: Specialty Spice Beer
+code: 30D
+category: Spiced Beer
+category_number: 30
+style_letter: D
+type: beer
+tags: [specialty-beer, spice]
+sources:
+  - url: https://www.bjcp.org/style/2021/30/30D/specialty-spice-beer/
+    title: "BJCP 2021: 30D Specialty Spice Beer"
+    publisher: Beer Judge Certification Program
+    retrieved: "2026-11-26"
+verified: true

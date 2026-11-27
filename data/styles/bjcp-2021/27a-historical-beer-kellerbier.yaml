@@ -1,0 +1,18 @@
+name: "Historical Beer: Kellerbier"
+code: 27A
+category: Historical Beer
+category_number: 27
+style_letter: A
+type: beer
+carbonation: { min: 2.2, max: 2.7, unit: vols }
+notes: BJCP gives the vital statistics as the same as the base style. Carbonation is the How to Brew range for the family "European lagers"; assigning this style to that family is this project's choice (see docs/SOURCING.md).
+sources:
+  - url: https://www.bjcp.org/style/2021/27/27A/historical-beer-kellerbier/
+    title: "BJCP 2021: 27A Historical Beer: Kellerbier"
+    publisher: Beer Judge Certification Program
+    retrieved: "2026-11-26"
+  - url: https://howtobrew.com/section-1/chapter-11/
+    title: "How to Brew, Chapter 11: Priming and Bottling"
+    publisher: John Palmer
+    retrieved: "2026-11-26"
+verified: true

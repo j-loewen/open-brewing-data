@@ -1,0 +1,13 @@
+name: Alternative Grain Beer
+code: 31A
+category: Alternative Fermentables Beer
+category_number: 31
+style_letter: A
+type: beer
+tags: [specialty-beer]
+sources:
+  - url: https://www.bjcp.org/style/2021/31/31A/alternative-grain-beer/
+    title: "BJCP 2021: 31A Alternative Grain Beer"
+    publisher: Beer Judge Certification Program
+    retrieved: "2026-11-26"
+verified: true

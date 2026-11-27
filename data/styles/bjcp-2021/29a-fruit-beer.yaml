@@ -1,0 +1,13 @@
+name: Fruit Beer
+code: 29A
+category: Fruit Beer
+category_number: 29
+style_letter: A
+type: beer
+tags: [fruit, specialty-beer]
+sources:
+  - url: https://www.bjcp.org/style/2021/29/29A/fruit-beer/
+    title: "BJCP 2021: 29A Fruit Beer"
+    publisher: Beer Judge Certification Program
+    retrieved: "2026-11-26"
+verified: true

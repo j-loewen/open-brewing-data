@@ -1,0 +1,25 @@
+name: Hazy IPA
+code: 21C
+category: IPA
+category_number: 21
+style_letter: C
+type: beer
+fermentation: ale
+original_gravity: { min: 1.060, max: 1.085, unit: sg }
+final_gravity: { min: 1.010, max: 1.015, unit: sg }
+bitterness: { min: 25, max: 60, unit: IBUs }
+color: { min: 3, max: 7, unit: SRM }
+abv: { min: 6, max: 9, unit: "%" }
+carbonation: { min: 2.2, max: 2.7, unit: vols }
+notes: Carbonation is the How to Brew range for the family "American ales"; assigning this style to that family is this project's choice (see docs/SOURCING.md).
+tags: [bitter, craft-style, high-strength, hoppy, ipa-family, north-america, pale-color, top-fermented]
+sources:
+  - url: https://www.bjcp.org/style/2021/21/21C/hazy-ipa/
+    title: "BJCP 2021: 21C Hazy IPA"
+    publisher: Beer Judge Certification Program
+    retrieved: "2026-11-26"
+  - url: https://howtobrew.com/section-1/chapter-11/
+    title: "How to Brew, Chapter 11: Priming and Bottling"
+    publisher: John Palmer
+    retrieved: "2026-11-26"
+verified: true

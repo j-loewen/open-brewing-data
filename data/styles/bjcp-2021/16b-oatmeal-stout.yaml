@@ -1,0 +1,25 @@
+name: Oatmeal Stout
+code: 16B
+category: Dark British Beer
+category_number: 16
+style_letter: B
+type: beer
+fermentation: ale
+original_gravity: { min: 1.045, max: 1.065, unit: sg }
+final_gravity: { min: 1.010, max: 1.018, unit: sg }
+bitterness: { min: 25, max: 40, unit: IBUs }
+color: { min: 22, max: 40, unit: SRM }
+abv: { min: 4.2, max: 5.9, unit: "%" }
+carbonation: { min: 1.7, max: 2.3, unit: vols }
+notes: Carbonation is the How to Brew range for the family "Porter, Stout"; assigning this style to that family is this project's choice (see docs/SOURCING.md).
+tags: [balanced, british-isles, dark-color, roasty, standard-strength, stout-family, top-fermented, traditional-style]
+sources:
+  - url: https://www.bjcp.org/style/2021/16/16B/oatmeal-stout/
+    title: "BJCP 2021: 16B Oatmeal Stout"
+    publisher: Beer Judge Certification Program
+    retrieved: "2026-11-26"
+  - url: https://howtobrew.com/section-1/chapter-11/
+    title: "How to Brew, Chapter 11: Priming and Bottling"
+    publisher: John Palmer
+    retrieved: "2026-11-26"
+verified: true

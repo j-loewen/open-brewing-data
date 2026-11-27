@@ -1,0 +1,14 @@
+name: Brett Beer
+code: 28A
+category: American Wild Ale
+category_number: 28
+style_letter: A
+type: beer
+fermentation: mixed
+tags: [craft-style, north-america, specialty-beer, wild-fermentation]
+sources:
+  - url: https://www.bjcp.org/style/2021/28/28A/brett-beer/
+    title: "BJCP 2021: 28A Brett Beer"
+    publisher: Beer Judge Certification Program
+    retrieved: "2026-11-26"
+verified: true

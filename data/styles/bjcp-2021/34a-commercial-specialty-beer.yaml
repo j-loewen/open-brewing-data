@@ -1,0 +1,13 @@
+name: Commercial Specialty Beer
+code: 34A
+category: Specialty Beer
+category_number: 34
+style_letter: A
+type: beer
+tags: [specialty-beer]
+sources:
+  - url: https://www.bjcp.org/style/2021/34/34A/commercial-specialty-beer/
+    title: "BJCP 2021: 34A Commercial Specialty Beer"
+    publisher: Beer Judge Certification Program
+    retrieved: "2026-11-26"
+verified: true
