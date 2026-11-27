@@ -1,0 +1,13 @@
+name: CY17 Wine Yeast
+product_id: CY17
+type: wine
+form: dry
+description: Yeast for white, rosé, dessert and country wines.
+temperature: { min: 16, max: 24, unit: C }
+alcohol_tolerance: { max: 14, unit: "%" }
+sources:
+  - url: https://mangrovejacks.com/products/cy17-wine-yeast
+    title: CY17 Wine Yeast - product page
+    publisher: Mangrove Jack's
+    retrieved: "2026-11-26"
+verified: true

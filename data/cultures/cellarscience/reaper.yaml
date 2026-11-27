@@ -1,0 +1,17 @@
+name: CellarScience REAPER
+aliases:
+  - REAPER High-Gravity Yeast
+type: other
+form: dry
+description: Clean, fast high-gravity yeast for sugar bases up to 20 % ABV.
+attenuation: { min: 78, max: 93, unit: "%" }
+temperature: { min: 75, max: 85, unit: F }
+alcohol_tolerance: { max: 20, unit: "%" }
+flocculation: medium high
+notes: The page gives the dosage as 90-130 g per US barrel (professional) or 3 g per US gallon; the schema has no unit for that.
+sources:
+  - url: https://cellarscience.com/products/reaper-dry-beer-yeast
+    title: CellarScience REAPER - product page
+    publisher: CellarScience
+    retrieved: "2026-11-26"
+verified: true

@@ -1,0 +1,18 @@
+name: CellarScience SAISON
+aliases:
+  - SAISON Dry Beer Yeast
+type: ale
+form: dry
+species: Saccharomyces cerevisiae var. diastaticus
+description: Saison yeast with spicy phenols that ferments very dry.
+attenuation: { max: 95, unit: "%" }
+temperature: { min: 62, max: 75, unit: F }
+alcohol_tolerance: { max: 12, unit: "%" }
+flocculation: low
+notes: The page gives attenuation as "up to 95%". The page gives the dosage as 80-120 g per US barrel; the schema has no unit for that.
+sources:
+  - url: https://cellarscience.com/products/saison-dry-beer-yeast
+    title: CellarScience SAISON - product page
+    publisher: CellarScience
+    retrieved: "2026-11-26"
+verified: true

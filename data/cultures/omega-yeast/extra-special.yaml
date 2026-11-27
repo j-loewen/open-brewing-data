@@ -1,0 +1,16 @@
+name: Extra Special
+product_id: OYL-016
+type: ale
+form: liquid
+attenuation: { min: 76, max: 82, unit: "%" }
+temperature: { min: 18, max: 22, unit: C }
+alcohol_tolerance: { min: 10, max: 12, unit: "%" }
+flocculation: high
+pof: false
+sta1: false
+sources:
+  - url: https://omegayeast.com/products/extra-special-standard
+    title: Extra Special - product page
+    publisher: Omega Yeast
+    retrieved: "2026-11-26"
+verified: true

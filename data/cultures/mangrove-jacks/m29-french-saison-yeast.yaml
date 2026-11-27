@@ -1,0 +1,16 @@
+name: M29 French Saison Yeast
+product_id: M29
+type: ale
+form: dry
+description: Highly attenuating saison yeast with spicy, peppery notes.
+attenuation: { min: 85, max: 95, unit: "%" }
+temperature: { min: 26, max: 32, unit: C }
+alcohol_tolerance: { max: 14, unit: "%" }
+flocculation: medium
+notes: Temperature is the range the product page recommends for best results. Alcohol tolerance is from the description ("up to 14% ABV").
+sources:
+  - url: https://mangrovejacks.com/products/m29-french-sasion-yeast-10-g
+    title: M29 French Saison Yeast - product page
+    publisher: Mangrove Jack's
+    retrieved: "2026-11-26"
+verified: true

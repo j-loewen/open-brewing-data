@@ -1,0 +1,17 @@
+name: CellarScience ACID
+aliases:
+  - ACID Dry Beer Yeast
+type: other
+form: dry
+description: Yeast that ferments and sours beer at the same time, without bacteria.
+attenuation: { min: 75, max: 80, unit: "%" }
+temperature: { min: 66, max: 77, unit: F }
+alcohol_tolerance: { max: 9, unit: "%" }
+flocculation: high
+notes: The page gives the dosage as 2.5-4 g per US gallon of wort; the schema has no unit for that.
+sources:
+  - url: https://cellarscience.com/products/acid-dry-beer-yeast
+    title: CellarScience ACID - product page
+    publisher: CellarScience
+    retrieved: "2026-11-26"
+verified: true

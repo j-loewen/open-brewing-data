@@ -1,0 +1,14 @@
+name: CellarScience FRESH
+aliases:
+  - FRESH Dry Wine Yeast
+type: wine
+form: dry
+description: Wine yeast for fresh fruit aromas.
+temperature: { min: 50, max: 80, unit: F }
+alcohol_tolerance: { max: 16, unit: "%" }
+sources:
+  - url: https://cellarscience.com/products/fresh-dry-wine-yeast
+    title: CellarScience FRESH - product page
+    publisher: CellarScience
+    retrieved: "2026-11-26"
+verified: true

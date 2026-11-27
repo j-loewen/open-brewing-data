@@ -1,0 +1,15 @@
+name: M12 Kveik Yeast
+product_id: M12
+type: kveik
+form: dry
+description: Voss kveik yeast for fast, very warm fermentations.
+attenuation: { min: 77, max: 82, unit: "%" }
+temperature: { min: 20, max: 40, unit: C }
+flocculation: very high
+notes: The page gives 30-40 °C as the optimal range.
+sources:
+  - url: https://mangrovejacks.com/products/kveik-yeast-10g
+    title: M12 Kveik Yeast - product page
+    publisher: Mangrove Jack's
+    retrieved: "2026-11-26"
+verified: true

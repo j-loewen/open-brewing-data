@@ -1,0 +1,16 @@
+name: CellarScience BIG BEN
+aliases:
+  - BIG BEN Dry Beer Yeast
+type: ale
+form: dry
+description: Neutral, malt-forward English ale yeast that settles quickly.
+attenuation: { min: 75, max: 82, unit: "%" }
+temperature: { min: 15, max: 22, unit: C }
+alcohol_tolerance: { max: 12, unit: "%" }
+notes: The page gives the dosage as 2-3 g per US gallon of wort; the schema has no unit for that.
+sources:
+  - url: https://cellarscience.com/products/big-ben-dry-beer-yeast
+    title: CellarScience BIG BEN - product page
+    publisher: CellarScience
+    retrieved: "2026-11-26"
+verified: true

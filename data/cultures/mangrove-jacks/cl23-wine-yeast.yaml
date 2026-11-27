@@ -1,0 +1,13 @@
+name: CL23 Wine Yeast
+product_id: CL23
+type: wine
+form: dry
+description: Neutral, robust yeast for most wines, especially white and sparkling.
+temperature: { min: 14, max: 32, unit: C }
+alcohol_tolerance: { max: 18, unit: "%" }
+sources:
+  - url: https://mangrovejacks.com/products/cl23-wine-yeast
+    title: CL23 Wine Yeast - product page
+    publisher: Mangrove Jack's
+    retrieved: "2026-11-26"
+verified: true

@@ -1,0 +1,15 @@
+name: CellarScience LUSCIOUS
+aliases:
+  - LUSCIOUS Dry Wine Yeast
+type: wine
+form: dry
+description: Wine yeast that releases mannoproteins early, for a fuller mouthfeel.
+temperature: { min: 55, max: 68, unit: F }
+alcohol_tolerance: { min: 14, unit: "%" }
+notes: The page gives alcohol tolerance as "14%+".
+sources:
+  - url: https://cellarscience.com/products/luscious-dry-wine-yeast
+    title: CellarScience LUSCIOUS - product page
+    publisher: CellarScience
+    retrieved: "2026-11-26"
+verified: true

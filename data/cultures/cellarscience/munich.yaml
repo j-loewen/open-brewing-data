@@ -1,0 +1,17 @@
+name: CellarScience MUNICH
+aliases:
+  - MUNICH Dry Beer Yeast
+type: lager
+form: dry
+description: Clean lager yeast with low ester production.
+attenuation: { min: 75, max: 80, unit: "%" }
+temperature: { min: 50, max: 64, unit: F }
+alcohol_tolerance: { max: 10.5, unit: "%" }
+flocculation: medium high
+notes: The page gives the dosage as 90-170 g per US barrel (professional) or 2-3 g per US gallon; the schema has no unit for that.
+sources:
+  - url: https://cellarscience.com/products/munich-dry-beer-yeast
+    title: CellarScience MUNICH - product page
+    publisher: CellarScience
+    retrieved: "2026-11-26"
+verified: true

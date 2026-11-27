@@ -1,0 +1,16 @@
+name: Pinnacle Crisp Sour
+type: ale
+form: dry
+attenuation: { min: 74, max: 80, unit: "%" }
+temperature: { min: 18, max: 30, unit: C }
+alcohol_tolerance: { min: 6, max: 8, unit: "%" }
+flocculation: medium low
+pof: true
+sta1: false
+notes: Pinnacle-branded dry yeast sold by Omega Yeast.
+sources:
+  - url: https://omegayeast.com/products/pinnacle-crisp-sour
+    title: Pinnacle Crisp Sour - product page
+    publisher: Omega Yeast
+    retrieved: "2026-11-26"
+verified: true

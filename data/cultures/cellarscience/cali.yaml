@@ -1,0 +1,17 @@
+name: CellarScience CALI
+aliases:
+  - CALI Dry Beer Yeast
+type: ale
+form: dry
+description: Clean, neutral American ale yeast.
+attenuation: { min: 75, max: 84, unit: "%" }
+temperature: { min: 59, max: 72, unit: F }
+alcohol_tolerance: { min: 10, max: 11, unit: "%" }
+flocculation: medium
+notes: The page gives the dosage as 60-100 g per US barrel; the schema has no unit for that.
+sources:
+  - url: https://cellarscience.com/products/cali-yeast
+    title: CellarScience CALI - product page
+    publisher: CellarScience
+    retrieved: "2026-11-26"
+verified: true

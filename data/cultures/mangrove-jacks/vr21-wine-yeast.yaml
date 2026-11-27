@@ -1,0 +1,13 @@
+name: VR21 Wine Yeast
+product_id: VR21
+type: wine
+form: dry
+description: Red wine yeast for structured wines with dark fruit notes.
+temperature: { min: 18, max: 28, unit: C }
+alcohol_tolerance: { max: 15, unit: "%" }
+sources:
+  - url: https://mangrovejacks.com/products/vr21-wine-yeast
+    title: VR21 Wine Yeast - product page
+    publisher: Mangrove Jack's
+    retrieved: "2026-11-26"
+verified: true

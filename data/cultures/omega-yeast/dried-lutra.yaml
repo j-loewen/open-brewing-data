@@ -1,0 +1,16 @@
+name: Dried Lutra
+product_id: OYL-071DRY
+type: ale
+form: dry
+attenuation: { min: 74, max: 80, unit: "%" }
+temperature: { min: 12, max: 35, unit: C }
+alcohol_tolerance: { min: 14, max: 16, unit: "%" }
+flocculation: medium high
+pof: false
+sta1: false
+sources:
+  - url: https://omegayeast.com/products/dried-lutra-kveik-standard
+    title: Dried Lutra - product page
+    publisher: Omega Yeast
+    retrieved: "2026-11-26"
+verified: true

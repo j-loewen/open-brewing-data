@@ -1,0 +1,16 @@
+name: M08 Premium Cider Yeast
+aliases:
+  - M08 Craft Series Premium Cider Yeast
+product_id: M08
+type: other
+form: dry
+description: Low-sulfur cider yeast for clean, dry ciders.
+attenuation: { min: 95, max: 100, unit: "%" }
+alcohol_tolerance: { max: 15, unit: "%" }
+flocculation: very high
+sources:
+  - url: https://mangrovejacks.com/products/m08-premium-cider-yeast-9g
+    title: M08 Premium Cider Yeast - product page
+    publisher: Mangrove Jack's
+    retrieved: "2026-11-26"
+verified: true

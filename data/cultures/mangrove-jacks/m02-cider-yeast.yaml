@@ -1,0 +1,14 @@
+name: M02 Cider Yeast
+product_id: M02
+type: other
+form: dry
+description: Ester-forward cider yeast.
+temperature: { min: 12, max: 28, unit: C }
+flocculation: high
+notes: The page rates attenuation "High" without a percentage.
+sources:
+  - url: https://mangrovejacks.com/products/craft-series-cider-yeast
+    title: M02 Cider Yeast - product page
+    publisher: Mangrove Jack's
+    retrieved: "2026-11-26"
+verified: true

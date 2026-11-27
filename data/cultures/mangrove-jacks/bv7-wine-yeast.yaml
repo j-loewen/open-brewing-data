@@ -1,0 +1,13 @@
+name: BV7 Wine Yeast
+product_id: BV7
+type: wine
+form: dry
+description: White wine yeast that adds body, for Chardonnay and similar wines.
+temperature: { min: 14, max: 28, unit: C }
+alcohol_tolerance: { max: 14, unit: "%" }
+sources:
+  - url: https://mangrovejacks.com/products/bv7-wine-yeast
+    title: BV7 Wine Yeast - product page
+    publisher: Mangrove Jack's
+    retrieved: "2026-11-26"
+verified: true

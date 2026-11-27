@@ -1,0 +1,10 @@
+name: Lacto
+type: lacto
+form: liquid
+temperature: { min: 20, max: 35, unit: C }
+sources:
+  - url: https://omegayeast.com/products/lacto-standard
+    title: Lacto - product page
+    publisher: Omega Yeast
+    retrieved: "2026-11-26"
+verified: true

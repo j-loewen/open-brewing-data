@@ -1,0 +1,15 @@
+name: CellarScience CITRUS
+aliases:
+  - CITRUS Dry Wine Yeast
+type: wine
+form: dry
+description: Wine yeast that releases thiols for citrus and passion fruit aromas.
+temperature: { min: 53, max: 73, unit: F }
+alcohol_tolerance: { min: 14, unit: "%" }
+notes: The page gives alcohol tolerance as "14%+" and 56-60 °F as ideal for enzymatic activity.
+sources:
+  - url: https://cellarscience.com/products/citrus-dry-wine-yeast
+    title: CellarScience CITRUS - product page
+    publisher: CellarScience
+    retrieved: "2026-11-26"
+verified: true

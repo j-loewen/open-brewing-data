@@ -1,0 +1,17 @@
+name: CellarScience BERLIN
+aliases:
+  - BERLIN Dry Beer Yeast
+type: lager
+form: dry
+description: Lager yeast of Berlin origin with soft malt character.
+attenuation: { min: 75, max: 85, unit: "%" }
+temperature: { min: 50, max: 59, unit: F }
+alcohol_tolerance: { min: 10, max: 11, unit: "%" }
+flocculation: high
+notes: The page gives the dosage as 80-120 g per US barrel; the schema has no unit for that.
+sources:
+  - url: https://cellarscience.com/products/berlin-dry-beer-yeast
+    title: CellarScience BERLIN - product page
+    publisher: CellarScience
+    retrieved: "2026-11-26"
+verified: true

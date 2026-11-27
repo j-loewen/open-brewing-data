@@ -1,0 +1,15 @@
+name: M21 Belgian Wit Yeast
+product_id: M21
+type: wheat
+form: dry
+description: Belgian witbier yeast with fruity esters and spicy phenols.
+attenuation: { min: 70, max: 75, unit: "%" }
+temperature: { min: 18, max: 25, unit: C }
+flocculation: low
+notes: Temperature is the range the product page recommends for best results.
+sources:
+  - url: https://mangrovejacks.com/products/belgian-wit-m21-yeast-10g
+    title: M21 Belgian Wit Yeast - product page
+    publisher: Mangrove Jack's
+    retrieved: "2026-11-26"
+verified: true

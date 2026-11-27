@@ -1,0 +1,14 @@
+name: C2C American Farmhouse
+product_id: OYL-217
+type: brett
+form: liquid
+attenuation: { min: 82, max: 100, unit: "%" }
+temperature: { min: 18, max: 27, unit: C }
+alcohol_tolerance: { min: 12, max: 14, unit: "%" }
+flocculation: low
+sources:
+  - url: https://omegayeast.com/products/c2c-american-farmhouse-standard
+    title: C2C American Farmhouse - product page
+    publisher: Omega Yeast
+    retrieved: "2026-11-26"
+verified: true

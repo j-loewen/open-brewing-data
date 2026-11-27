@@ -1,0 +1,14 @@
+name: CellarScience RED
+aliases:
+  - RED Dry Wine Yeast
+type: wine
+form: dry
+description: Red wine yeast that brings out red berry flavors.
+temperature: { min: 65, max: 85, unit: F }
+alcohol_tolerance: { max: 16, unit: "%" }
+sources:
+  - url: https://cellarscience.com/products/red-dry-wine-yeast
+    title: CellarScience RED - product page
+    publisher: CellarScience
+    retrieved: "2026-11-26"
+verified: true

@@ -1,0 +1,16 @@
+name: Abbey Ale C
+product_id: OYL-018
+type: ale
+form: liquid
+attenuation: { min: 78, max: 84, unit: "%" }
+temperature: { min: 18, max: 27, unit: C }
+alcohol_tolerance: { min: 12, max: 14, unit: "%" }
+flocculation: medium low
+pof: true
+sta1: false
+sources:
+  - url: https://omegayeast.com/products/abbey-ale-c-standard
+    title: Abbey Ale C - product page
+    publisher: Omega Yeast
+    retrieved: "2026-11-26"
+verified: true

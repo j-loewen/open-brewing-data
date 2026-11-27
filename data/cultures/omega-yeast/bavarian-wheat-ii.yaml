@@ -1,0 +1,16 @@
+name: Bavarian Wheat II
+product_id: OYL-034
+type: wheat
+form: liquid
+attenuation: { min: 76, max: 82, unit: "%" }
+temperature: { min: 18, max: 22, unit: C }
+alcohol_tolerance: { min: 10, max: 12, unit: "%" }
+flocculation: medium low
+pof: true
+sta1: false
+sources:
+  - url: https://omegayeast.com/products/bavarian-wheat-ii-standard
+    title: Bavarian Wheat II - product page
+    publisher: Omega Yeast
+    retrieved: "2026-11-26"
+verified: true

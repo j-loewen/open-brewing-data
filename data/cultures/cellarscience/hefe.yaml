@@ -1,0 +1,17 @@
+name: CellarScience HEFE
+aliases:
+  - HEFE Dry Beer Yeast
+type: wheat
+form: dry
+description: Hefeweizen yeast with banana and clove.
+attenuation: { min: 80, max: 91, unit: "%" }
+temperature: { min: 15, max: 25, unit: C }
+alcohol_tolerance: { max: 10, unit: "%" }
+flocculation: low
+notes: The page gives 18-22 °C as the optimal range. The page gives the dosage as 2-3 g per US gallon of wort; the schema has no unit for that.
+sources:
+  - url: https://cellarscience.com/products/hefe-dry-beer-yeast
+    title: CellarScience HEFE - product page
+    publisher: CellarScience
+    retrieved: "2026-11-26"
+verified: true

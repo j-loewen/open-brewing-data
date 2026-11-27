@@ -1,0 +1,14 @@
+name: "Brett Blend #1 Where Da Funk"
+product_id: OYL-210
+type: brett
+form: liquid
+attenuation: { min: 82, max: 100, unit: "%" }
+temperature: { min: 20, max: 27, unit: C }
+alcohol_tolerance: { min: 12, max: 14, unit: "%" }
+flocculation: low
+sources:
+  - url: https://omegayeast.com/products/brett-blend-1-where-da-funk-standard
+    title: "Brett Blend #1 Where Da Funk - product page"
+    publisher: Omega Yeast
+    retrieved: "2026-11-26"
+verified: true

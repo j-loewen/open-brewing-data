@@ -1,0 +1,15 @@
+name: CellarScience BIG RED
+aliases:
+  - BIG RED Dry Wine Yeast
+type: wine
+form: dry
+description: Wine yeast for red wines meant for ageing.
+temperature: { min: 65, max: 85, unit: F }
+alcohol_tolerance: { min: 16, unit: "%" }
+notes: The page gives alcohol tolerance as "16%+".
+sources:
+  - url: https://cellarscience.com/products/big-red-dry-wine-yeast
+    title: CellarScience BIG RED - product page
+    publisher: CellarScience
+    retrieved: "2026-11-26"
+verified: true

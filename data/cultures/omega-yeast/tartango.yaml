@@ -1,0 +1,17 @@
+name: Tartango
+product_id: OYL-409
+type: ale
+form: liquid
+attenuation: { min: 72, max: 78, unit: "%" }
+temperature: { min: 12, max: 35, unit: C }
+alcohol_tolerance: { min: 8, max: 10, unit: "%" }
+flocculation: medium high
+pof: false
+sta1: false
+notes: Omega lists this as an engineered strain. Omega rates the strain haze-positive.
+sources:
+  - url: https://omegayeast.com/products/tartango-next
+    title: Tartango - product page
+    publisher: Omega Yeast
+    retrieved: "2026-11-26"
+verified: true

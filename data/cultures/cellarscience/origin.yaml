@@ -1,0 +1,14 @@
+name: CellarScience ORIGIN
+aliases:
+  - ORIGIN Dry Yeast
+type: other
+form: dry
+description: Neutral, high-alcohol yeast with added nutrients, for hard seltzer and spirit bases.
+temperature: { min: 18, max: 27, unit: C }
+dosage: { min: 2.5, max: 5, unit: g/l }
+sources:
+  - url: https://cellarscience.com/products/origin-dry-yeast
+    title: CellarScience ORIGIN - product page
+    publisher: CellarScience
+    retrieved: "2026-11-26"
+verified: true

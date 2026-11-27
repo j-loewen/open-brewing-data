@@ -1,0 +1,13 @@
+name: SN9 Wine Yeast
+product_id: SN9
+type: wine
+form: dry
+description: Neutral, robust general-purpose wine yeast, also for mead and fortified wines.
+temperature: { min: 14, max: 28, unit: C }
+alcohol_tolerance: { max: 18, unit: "%" }
+sources:
+  - url: https://mangrovejacks.com/products/sn9-wine-yeast
+    title: SN9 Wine Yeast - product page
+    publisher: Mangrove Jack's
+    retrieved: "2026-11-26"
+verified: true

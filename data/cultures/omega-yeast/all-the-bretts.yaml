@@ -1,0 +1,14 @@
+name: All the Bretts
+product_id: OYL-218
+type: brett
+form: liquid
+attenuation: { min: 82, max: 100, unit: "%" }
+temperature: { min: 21, max: 29, unit: C }
+alcohol_tolerance: { min: 12, max: 14, unit: "%" }
+flocculation: low
+sources:
+  - url: https://omegayeast.com/products/all-the-bretts-standard
+    title: All the Bretts - product page
+    publisher: Omega Yeast
+    retrieved: "2026-11-26"
+verified: true

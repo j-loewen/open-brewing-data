@@ -1,0 +1,16 @@
+name: CellarScience HAZY
+aliases:
+  - HAZY Dry Beer Yeast
+type: ale
+form: dry
+description: Ale yeast with tropical esters for hazy, hop-forward beers.
+attenuation: { min: 75, max: 80, unit: "%" }
+temperature: { min: 62, max: 75, unit: F }
+flocculation: medium low
+notes: The page gives the dosage as 80-120 g per US barrel; the schema has no unit for that.
+sources:
+  - url: https://cellarscience.com/products/hazy-dry-beer-yeast
+    title: CellarScience HAZY - product page
+    publisher: CellarScience
+    retrieved: "2026-11-26"
+verified: true

@@ -1,0 +1,17 @@
+name: Point Loma+
+product_id: OYL-434
+type: ale
+form: liquid
+attenuation: { min: 78, max: 84, unit: "%" }
+temperature: { min: 18, max: 22, unit: C }
+alcohol_tolerance: { min: 10, max: 12, unit: "%" }
+flocculation: medium high
+pof: false
+sta1: false
+notes: Omega lists this as an engineered strain.
+sources:
+  - url: https://omegayeast.com/products/point-loma-plus
+    title: Point Loma+ - product page
+    publisher: Omega Yeast
+    retrieved: "2026-11-26"
+verified: true

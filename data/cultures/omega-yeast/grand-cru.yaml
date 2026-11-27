@@ -1,0 +1,16 @@
+name: Grand Cru
+product_id: OYL-023
+type: wheat
+form: liquid
+attenuation: { min: 76, max: 82, unit: "%" }
+temperature: { min: 18, max: 27, unit: C }
+alcohol_tolerance: { min: 12, max: 14, unit: "%" }
+flocculation: medium low
+pof: true
+sta1: false
+sources:
+  - url: https://omegayeast.com/products/grand-cru-standard
+    title: Grand Cru - product page
+    publisher: Omega Yeast
+    retrieved: "2026-11-26"
+verified: true

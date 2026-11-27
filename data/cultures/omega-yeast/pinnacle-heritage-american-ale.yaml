@@ -1,0 +1,16 @@
+name: Pinnacle Heritage American Ale
+type: ale
+form: dry
+attenuation: { min: 78, max: 84, unit: "%" }
+temperature: { min: 16, max: 21, unit: C }
+alcohol_tolerance: { min: 9, max: 11, unit: "%" }
+flocculation: medium
+pof: false
+sta1: false
+notes: Pinnacle-branded dry yeast sold by Omega Yeast.
+sources:
+  - url: https://omegayeast.com/products/pinnacle-heritage-american-ale
+    title: Pinnacle Heritage American Ale - product page
+    publisher: Omega Yeast
+    retrieved: "2026-11-26"
+verified: true

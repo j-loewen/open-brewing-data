@@ -1,0 +1,15 @@
+name: Solsta
+product_id: OYL-410
+type: other
+form: liquid
+temperature: { min: 18, max: 22, unit: C }
+flocculation: low
+pof: false
+sta1: false
+notes: Omega lists this as an engineered strain. The page gives no attenuation.
+sources:
+  - url: https://omegayeast.com/products/solsta
+    title: Solsta - product page
+    publisher: Omega Yeast
+    retrieved: "2026-11-26"
+verified: true

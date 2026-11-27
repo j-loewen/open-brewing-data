@@ -1,0 +1,16 @@
+name: Alt
+product_id: OYL-001
+type: ale
+form: liquid
+attenuation: { min: 74, max: 80, unit: "%" }
+temperature: { min: 18, max: 22, unit: C }
+alcohol_tolerance: { min: 10, max: 12, unit: "%" }
+flocculation: medium low
+pof: false
+sta1: false
+sources:
+  - url: https://omegayeast.com/products/alt-standard
+    title: Alt - product page
+    publisher: Omega Yeast
+    retrieved: "2026-11-26"
+verified: true

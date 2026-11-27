@@ -1,0 +1,14 @@
+name: CellarScience PURPLE
+aliases:
+  - PURPLE Dry Wine Yeast
+type: wine
+form: dry
+description: Wine yeast that gives a full mouthfeel through high glycerol and polysaccharides.
+temperature: { min: 65, max: 85, unit: F }
+alcohol_tolerance: { max: 15, unit: "%" }
+sources:
+  - url: https://cellarscience.com/products/purple-dry-wine-yeast
+    title: CellarScience PURPLE - product page
+    publisher: CellarScience
+    retrieved: "2026-11-26"
+verified: true

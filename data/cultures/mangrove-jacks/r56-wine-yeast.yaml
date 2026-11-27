@@ -1,0 +1,13 @@
+name: R56 Wine Yeast
+product_id: R56
+type: wine
+form: dry
+description: Red wine yeast that builds body and structure.
+temperature: { min: 18, max: 28, unit: C }
+alcohol_tolerance: { max: 15, unit: "%" }
+sources:
+  - url: https://mangrovejacks.com/products/r56-wine-yeast
+    title: R56 Wine Yeast - product page
+    publisher: Mangrove Jack's
+    retrieved: "2026-11-26"
+verified: true

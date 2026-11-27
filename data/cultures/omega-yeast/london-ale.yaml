@@ -1,0 +1,16 @@
+name: London Ale
+product_id: OYL-003
+type: ale
+form: liquid
+attenuation: { min: 78, max: 84, unit: "%" }
+temperature: { min: 18, max: 22, unit: C }
+alcohol_tolerance: { min: 12, max: 14, unit: "%" }
+flocculation: medium
+pof: false
+sta1: false
+sources:
+  - url: https://omegayeast.com/products/london-ale-standard
+    title: London Ale - product page
+    publisher: Omega Yeast
+    retrieved: "2026-11-26"
+verified: true

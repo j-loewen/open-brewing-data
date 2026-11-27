@@ -1,0 +1,14 @@
+name: M76 Bavarian Lager Yeast
+product_id: M76
+type: lager
+form: dry
+description: Lager yeast with low sulfur and a rounded malt character.
+temperature: { min: 8, max: 14, unit: C }
+flocculation: medium
+notes: Temperature is the range the product page recommends for best results. The page rates attenuation "High" without a percentage.
+sources:
+  - url: https://mangrovejacks.com/products/bavarian-lager-m76-yeast-10g
+    title: M76 Bavarian Lager Yeast - product page
+    publisher: Mangrove Jack's
+    retrieved: "2026-11-26"
+verified: true

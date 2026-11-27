@@ -1,0 +1,15 @@
+name: M84 Bohemian Lager Yeast
+product_id: M84
+type: lager
+form: dry
+description: Lager yeast for Bohemian and German pilsners.
+attenuation: { min: 72, max: 76, unit: "%" }
+temperature: { min: 10, max: 15, unit: C }
+flocculation: high
+notes: Temperature is the range the product page recommends for best results.
+sources:
+  - url: https://mangrovejacks.com/products/m84-bohemian-lager-10g
+    title: M84 Bohemian Lager Yeast - product page
+    publisher: Mangrove Jack's
+    retrieved: "2026-11-26"
+verified: true

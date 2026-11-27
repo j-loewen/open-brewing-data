@@ -1,0 +1,17 @@
+name: CellarScience WEST COAST
+aliases:
+  - WEST COAST Dry Beer Yeast
+type: ale
+form: dry
+description: Clean American ale yeast.
+attenuation: { min: 75, max: 84, unit: "%" }
+temperature: { min: 15, max: 22, unit: C }
+alcohol_tolerance: { max: 10, unit: "%" }
+flocculation: medium high
+notes: The page gives the dosage as 2-3 g per US gallon of wort; the schema has no unit for that.
+sources:
+  - url: https://cellarscience.com/products/west-coast-dry-beer-yeast
+    title: CellarScience WEST COAST - product page
+    publisher: CellarScience
+    retrieved: "2026-11-26"
+verified: true

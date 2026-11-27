@@ -1,0 +1,17 @@
+name: Little DIPA
+product_id: OYL-406
+type: ale
+form: liquid
+attenuation: { min: 78, max: 84, unit: "%" }
+temperature: { min: 18, max: 22, unit: C }
+alcohol_tolerance: { min: 12, max: 14, unit: "%" }
+flocculation: medium high
+pof: false
+sta1: false
+notes: Omega lists this as an engineered strain.
+sources:
+  - url: https://omegayeast.com/products/little-dipa-next
+    title: Little DIPA - product page
+    publisher: Omega Yeast
+    retrieved: "2026-11-26"
+verified: true

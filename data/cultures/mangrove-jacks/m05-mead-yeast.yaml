@@ -1,0 +1,15 @@
+name: M05 Mead Yeast
+product_id: M05
+type: other
+form: dry
+description: Mead yeast with floral esters, especially when fermented cool.
+attenuation: { min: 95, max: 100, unit: "%" }
+temperature: { min: 15, max: 30, unit: C }
+flocculation: high
+notes: Temperature is the range the product page recommends for best results.
+sources:
+  - url: https://mangrovejacks.com/products/mead-m05-yeast-10g
+    title: M05 Mead Yeast - product page
+    publisher: Mangrove Jack's
+    retrieved: "2026-11-26"
+verified: true

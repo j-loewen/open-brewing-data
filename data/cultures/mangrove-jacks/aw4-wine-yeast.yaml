@@ -1,0 +1,13 @@
+name: AW4 Wine Yeast
+product_id: AW4
+type: wine
+form: dry
+description: Aromatic yeast for white and rosé wines such as Riesling.
+temperature: { min: 16, max: 24, unit: C }
+alcohol_tolerance: { max: 14, unit: "%" }
+sources:
+  - url: https://mangrovejacks.com/products/aw4-wine-yeast
+    title: AW4 Wine Yeast - product page
+    publisher: Mangrove Jack's
+    retrieved: "2026-11-26"
+verified: true

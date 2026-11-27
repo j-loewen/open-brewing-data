@@ -1,0 +1,16 @@
+name: Hefeweizen II
+product_id: OYL-022
+type: wheat
+form: liquid
+attenuation: { min: 78, max: 84, unit: "%" }
+temperature: { min: 18, max: 22, unit: C }
+alcohol_tolerance: { min: 10, max: 12, unit: "%" }
+flocculation: medium
+pof: false
+sta1: false
+sources:
+  - url: https://omegayeast.com/products/hefeweizen-ale-ii-standard
+    title: Hefeweizen II - product page
+    publisher: Omega Yeast
+    retrieved: "2026-11-26"
+verified: true

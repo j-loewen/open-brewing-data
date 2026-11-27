@@ -1,0 +1,14 @@
+name: CellarScience BOUQUET
+aliases:
+  - BOUQUET Dry Wine Yeast
+type: wine
+form: dry
+description: Wine yeast that releases floral terpenes from the grapes.
+temperature: { min: 50, max: 80, unit: F }
+alcohol_tolerance: { max: 14, unit: "%" }
+sources:
+  - url: https://cellarscience.com/products/bouquet-dry-wine-yeast
+    title: CellarScience BOUQUET - product page
+    publisher: CellarScience
+    retrieved: "2026-11-26"
+verified: true

@@ -1,0 +1,14 @@
+name: CellarScience BUBBLY
+aliases:
+  - BUBBLY Dry Champagne Yeast
+type: champagne
+form: dry
+description: Strong, fast champagne yeast.
+temperature: { min: 45, max: 90, unit: F }
+alcohol_tolerance: { max: 15, unit: "%" }
+sources:
+  - url: https://cellarscience.com/products/bubbly-dry-champagne-yeast
+    title: CellarScience BUBBLY - product page
+    publisher: CellarScience
+    retrieved: "2026-11-26"
+verified: true

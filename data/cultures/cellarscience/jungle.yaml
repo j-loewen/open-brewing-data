@@ -1,0 +1,16 @@
+name: CellarScience JUNGLE
+aliases:
+  - JUNGLE Dry Beer Yeast
+type: ale
+form: dry
+description: Ale yeast with intense tropical esters, for hop-forward beers.
+attenuation: { min: 73, max: 80, unit: "%" }
+temperature: { min: 18, max: 32, unit: C }
+alcohol_tolerance: { max: 15, unit: "%" }
+notes: The page gives the dosage as 2-3 g per US gallon of wort; the schema has no unit for that.
+sources:
+  - url: https://cellarscience.com/products/jungle-dry-beer-yeast
+    title: CellarScience JUNGLE - product page
+    publisher: CellarScience
+    retrieved: "2026-11-26"
+verified: true

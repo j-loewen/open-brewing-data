@@ -1,0 +1,15 @@
+name: M47 Belgian Abbey Yeast
+product_id: M47
+type: ale
+form: dry
+description: Fruity Belgian abbey yeast with fewer phenols than M41.
+attenuation: { min: 73, max: 77, unit: "%" }
+temperature: { min: 18, max: 25, unit: C }
+flocculation: high
+notes: Temperature is the range the product page recommends for best results.
+sources:
+  - url: https://mangrovejacks.com/products/belgian-abbey-m47-yeast-10g
+    title: M47 Belgian Abbey Yeast - product page
+    publisher: Mangrove Jack's
+    retrieved: "2026-11-26"
+verified: true

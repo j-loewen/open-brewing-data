@@ -1,0 +1,16 @@
+name: Biere de Garde
+product_id: OYL-039
+type: ale
+form: liquid
+attenuation: { min: 82, max: 100, unit: "%" }
+temperature: { min: 18, max: 27, unit: C }
+alcohol_tolerance: { min: 12, max: 14, unit: "%" }
+flocculation: medium low
+pof: false
+sta1: true
+sources:
+  - url: https://omegayeast.com/products/biere-de-garde-standard
+    title: Biere de Garde - product page
+    publisher: Omega Yeast
+    retrieved: "2026-11-26"
+verified: true

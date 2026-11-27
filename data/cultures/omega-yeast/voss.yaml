@@ -1,0 +1,17 @@
+name: Voss
+product_id: OYL-061
+type: ale
+form: liquid
+attenuation: { min: 74, max: 80, unit: "%" }
+temperature: { min: 18, max: 35, unit: C }
+alcohol_tolerance: { min: 14, max: 16, unit: "%" }
+flocculation: medium high
+pof: false
+sta1: false
+notes: Omega rates the strain haze-positive.
+sources:
+  - url: https://omegayeast.com/products/voss-kveik-standard
+    title: Voss - product page
+    publisher: Omega Yeast
+    retrieved: "2026-11-26"
+verified: true

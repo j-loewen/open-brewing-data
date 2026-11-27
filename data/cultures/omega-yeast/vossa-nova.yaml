@@ -1,0 +1,17 @@
+name: Vossa Nova
+product_id: OYL-407
+type: kveik
+form: liquid
+attenuation: { min: 74, max: 80, unit: "%" }
+temperature: { min: 12, max: 35, unit: C }
+alcohol_tolerance: { min: 14, max: 16, unit: "%" }
+flocculation: medium high
+pof: false
+sta1: false
+notes: Omega lists this as an engineered strain. Omega rates the strain haze-positive.
+sources:
+  - url: https://omegayeast.com/products/vossa-nova-next
+    title: Vossa Nova - product page
+    publisher: Omega Yeast
+    retrieved: "2026-11-26"
+verified: true

@@ -1,0 +1,15 @@
+name: M41 Belgian Ale Yeast
+product_id: M41
+type: ale
+form: dry
+description: Spicy, phenolic yeast for strong Belgian ales.
+attenuation: { min: 82, max: 92, unit: "%" }
+temperature: { min: 18, max: 28, unit: C }
+flocculation: medium
+notes: Temperature is the range the product page recommends for best results.
+sources:
+  - url: https://mangrovejacks.com/products/belgian-ale-yeast-10g
+    title: M41 Belgian Ale Yeast - product page
+    publisher: Mangrove Jack's
+    retrieved: "2026-11-26"
+verified: true

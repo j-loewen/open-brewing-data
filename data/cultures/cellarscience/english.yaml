@@ -1,0 +1,17 @@
+name: CellarScience ENGLISH
+aliases:
+  - ENGLISH Dry Beer Yeast
+type: ale
+form: dry
+description: Fast, clean English ale yeast that settles quickly.
+attenuation: { min: 75, max: 83, unit: "%" }
+temperature: { min: 61, max: 70, unit: F }
+alcohol_tolerance: { max: 12, unit: "%" }
+flocculation: very high
+notes: The page gives the dosage as 60-100 g per US barrel; the schema has no unit for that.
+sources:
+  - url: https://cellarscience.com/products/english-dry-beer-yeast
+    title: CellarScience ENGLISH - product page
+    publisher: CellarScience
+    retrieved: "2026-11-26"
+verified: true

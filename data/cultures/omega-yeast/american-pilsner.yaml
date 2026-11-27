@@ -1,0 +1,16 @@
+name: American Pilsner
+product_id: OYL-102
+type: lager
+form: liquid
+attenuation: { min: 76, max: 82, unit: "%" }
+temperature: { min: 9, max: 18, unit: C }
+alcohol_tolerance: { min: 12, max: 14, unit: "%" }
+flocculation: medium low
+pof: false
+sta1: false
+sources:
+  - url: https://omegayeast.com/products/american-pilsner-standard
+    title: American Pilsner - product page
+    publisher: Omega Yeast
+    retrieved: "2026-11-26"
+verified: true

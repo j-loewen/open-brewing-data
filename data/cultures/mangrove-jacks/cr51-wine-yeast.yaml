@@ -1,0 +1,13 @@
+name: CR51 Wine Yeast
+product_id: CR51
+type: wine
+form: dry
+description: Yeast for light, fruity red wines such as Pinot Noir.
+temperature: { min: 16, max: 24, unit: C }
+alcohol_tolerance: { max: 14, unit: "%" }
+sources:
+  - url: https://mangrovejacks.com/products/cr51-wine-yeast
+    title: CR51 Wine Yeast - product page
+    publisher: Mangrove Jack's
+    retrieved: "2026-11-26"
+verified: true

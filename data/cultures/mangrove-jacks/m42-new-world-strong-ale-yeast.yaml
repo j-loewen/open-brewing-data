@@ -1,0 +1,15 @@
+name: M42 New World Strong Ale Yeast
+product_id: M42
+type: ale
+form: dry
+description: Neutral ale yeast for ales of all strengths.
+attenuation: { min: 77, max: 82, unit: "%" }
+temperature: { min: 16, max: 22, unit: C }
+flocculation: very high
+notes: Temperature is the range the product page recommends for best results.
+sources:
+  - url: https://mangrovejacks.com/products/new-world-strong-ale-m42-yeast-10g
+    title: M42 New World Strong Ale Yeast - product page
+    publisher: Mangrove Jack's
+    retrieved: "2026-11-26"
+verified: true

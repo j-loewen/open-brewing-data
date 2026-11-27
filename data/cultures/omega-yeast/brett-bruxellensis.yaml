@@ -1,0 +1,14 @@
+name: Brett Bruxellensis
+product_id: OYL-202
+type: brett
+form: liquid
+attenuation: { min: 72, max: 78, unit: "%" }
+temperature: { min: 21, max: 29, unit: C }
+alcohol_tolerance: { min: 12, max: 14, unit: "%" }
+flocculation: low
+sources:
+  - url: https://omegayeast.com/products/brett-bruxellensis-standard
+    title: Brett Bruxellensis - product page
+    publisher: Omega Yeast
+    retrieved: "2026-11-26"
+verified: true

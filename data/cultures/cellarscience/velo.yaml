@@ -1,0 +1,18 @@
+name: CellarScience VELO
+aliases:
+  - VELO Dry Beer Yeast
+type: ale
+form: dry
+description: Clean house strain with a wide temperature range, also for seltzers and warm-fermented lagers.
+attenuation: { min: 75, max: 83, unit: "%" }
+temperature: { min: 16, max: 34, unit: C }
+alcohol_tolerance: { max: 10, unit: "%" }
+flocculation: medium high
+dosage: { min: 0.5, max: 0.8, unit: g/l }
+notes: Alcohol tolerance assumes a complete nutrient regimen.
+sources:
+  - url: https://cellarscience.com/products/velo-dry-beer-yeast
+    title: CellarScience VELO - product page
+    publisher: CellarScience
+    retrieved: "2026-11-26"
+verified: true

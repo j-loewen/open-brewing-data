@@ -1,0 +1,15 @@
+name: M54 Californian Lager Yeast
+product_id: M54
+type: lager
+form: dry
+description: Lager yeast that ferments at ale temperatures, for California common.
+attenuation: { min: 77, max: 82, unit: "%" }
+temperature: { min: 18, max: 20, unit: C }
+flocculation: high
+notes: Temperature is the range the product page recommends for best results.
+sources:
+  - url: https://mangrovejacks.com/products/californian-lager-m54-yeast-10g
+    title: M54 Californian Lager Yeast - product page
+    publisher: Mangrove Jack's
+    retrieved: "2026-11-26"
+verified: true

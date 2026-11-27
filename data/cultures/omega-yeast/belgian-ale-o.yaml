@@ -1,0 +1,16 @@
+name: Belgian Ale O
+product_id: OYL-046
+type: ale
+form: liquid
+attenuation: { min: 74, max: 80, unit: "%" }
+temperature: { min: 18, max: 27, unit: C }
+alcohol_tolerance: { min: 14, max: 16, unit: "%" }
+flocculation: medium
+pof: true
+sta1: false
+sources:
+  - url: https://omegayeast.com/products/belgian-ale-o-standard
+    title: Belgian Ale O - product page
+    publisher: Omega Yeast
+    retrieved: "2026-11-26"
+verified: true

@@ -1,0 +1,17 @@
+name: Bananza
+product_id: OYL-400
+type: ale
+form: liquid
+attenuation: { min: 76, max: 82, unit: "%" }
+temperature: { min: 18, max: 22, unit: C }
+alcohol_tolerance: { min: 10, max: 12, unit: "%" }
+flocculation: medium low
+pof: false
+sta1: false
+notes: Omega lists this as an engineered strain. Omega rates the strain haze-positive.
+sources:
+  - url: https://omegayeast.com/products/bananza-next
+    title: Bananza - product page
+    publisher: Omega Yeast
+    retrieved: "2026-11-26"
+verified: true

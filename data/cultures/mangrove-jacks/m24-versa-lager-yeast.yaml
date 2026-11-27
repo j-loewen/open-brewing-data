@@ -1,0 +1,15 @@
+name: M24 Versa Lager Yeast
+product_id: M24
+type: lager
+form: dry
+description: Lager yeast that ferments clean at cold or warm temperatures.
+attenuation: { min: 78, max: 84, unit: "%" }
+temperature: { min: 10, max: 25, unit: C }
+flocculation: medium
+notes: The page gives 10-20 °C as the optimal range and says the yeast is Lallemand's LalBrew NovaLager.
+sources:
+  - url: https://mangrovejacks.com/products/m24-versa-lager-yeast-10g
+    title: M24 Versa Lager Yeast - product page
+    publisher: Mangrove Jack's
+    retrieved: "2026-11-26"
+verified: true

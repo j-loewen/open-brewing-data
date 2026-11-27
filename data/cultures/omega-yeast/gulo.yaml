@@ -1,0 +1,16 @@
+name: Gulo
+product_id: OYL-501
+type: ale
+form: liquid
+attenuation: { min: 82, max: 100, unit: "%" }
+temperature: { min: 18, max: 22, unit: C }
+alcohol_tolerance: { min: 14, max: 16, unit: "%" }
+flocculation: medium
+pof: false
+sta1: true
+sources:
+  - url: https://omegayeast.com/products/gulo-ale-standard
+    title: Gulo - product page
+    publisher: Omega Yeast
+    retrieved: "2026-11-26"
+verified: true

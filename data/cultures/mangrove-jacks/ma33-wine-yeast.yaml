@@ -1,0 +1,13 @@
+name: MA33 Wine Yeast
+product_id: MA33
+type: wine
+form: dry
+description: Wine yeast that reduces malic acid, for young wines and high-acid fruit.
+temperature: { min: 18, max: 28, unit: C }
+alcohol_tolerance: { max: 14, unit: "%" }
+sources:
+  - url: https://mangrovejacks.com/products/ma33-wine-yeast
+    title: MA33 Wine Yeast - product page
+    publisher: Mangrove Jack's
+    retrieved: "2026-11-26"
+verified: true

@@ -1,0 +1,17 @@
+name: CellarScience MONK
+aliases:
+  - MONK Dry Beer Yeast
+type: ale
+form: dry
+description: Belgian abbey-style ale yeast.
+attenuation: { min: 75, max: 85, unit: "%" }
+temperature: { min: 62, max: 77, unit: F }
+alcohol_tolerance: { max: 12, unit: "%" }
+flocculation: medium
+notes: The page gives the dosage as 80-120 g per US barrel; the schema has no unit for that.
+sources:
+  - url: https://cellarscience.com/products/monk-dry-beer-yeast
+    title: CellarScience MONK - product page
+    publisher: CellarScience
+    retrieved: "2026-11-26"
+verified: true

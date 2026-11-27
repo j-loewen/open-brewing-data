@@ -1,0 +1,16 @@
+name: Hothead
+product_id: OYL-057
+type: ale
+form: liquid
+attenuation: { min: 76, max: 82, unit: "%" }
+temperature: { min: 18, max: 35, unit: C }
+alcohol_tolerance: { min: 14, max: 16, unit: "%" }
+flocculation: medium high
+pof: false
+sta1: false
+sources:
+  - url: https://omegayeast.com/products/hothead-kveik-standard
+    title: Hothead - product page
+    publisher: Omega Yeast
+    retrieved: "2026-11-26"
+verified: true

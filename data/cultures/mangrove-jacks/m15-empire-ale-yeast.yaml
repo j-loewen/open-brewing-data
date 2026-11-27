@@ -1,0 +1,15 @@
+name: M15 Empire Ale Yeast
+product_id: M15
+type: ale
+form: dry
+description: Ale yeast for full-bodied, malty ales with dark fruit notes.
+attenuation: { min: 70, max: 75, unit: "%" }
+temperature: { min: 18, max: 22, unit: C }
+flocculation: high
+notes: Temperature is the range the product page recommends for best results.
+sources:
+  - url: https://mangrovejacks.com/products/m15-empire-ale-yeast-10-g
+    title: M15 Empire Ale Yeast - product page
+    publisher: Mangrove Jack's
+    retrieved: "2026-11-26"
+verified: true

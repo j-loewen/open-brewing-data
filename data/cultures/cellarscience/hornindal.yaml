@@ -1,0 +1,16 @@
+name: CellarScience HORNINDAL
+aliases:
+  - HORNINDAL Dry Beer Yeast
+type: kveik
+form: dry
+description: Hornindal kveik yeast with stone fruit and tropical notes.
+temperature: { min: 73, max: 98, unit: F }
+alcohol_tolerance: { max: 14, unit: "%" }
+flocculation: medium high
+notes: The page gives no attenuation. The page gives the dosage as 60-105 g per US barrel; the schema has no unit for that.
+sources:
+  - url: https://cellarscience.com/products/hornindal-dry-beer-yeast
+    title: CellarScience HORNINDAL - product page
+    publisher: CellarScience
+    retrieved: "2026-11-26"
+verified: true

@@ -1,0 +1,15 @@
+name: M44 US West Coast Yeast
+product_id: M44
+type: ale
+form: dry
+description: Clean American ale yeast for hop-forward beers.
+attenuation: { min: 77, max: 85, unit: "%" }
+temperature: { min: 18, max: 23, unit: C }
+flocculation: high
+notes: Temperature is the range the product page recommends for best results.
+sources:
+  - url: https://mangrovejacks.com/products/m44-us-west-coast-yeast-10g
+    title: M44 US West Coast Yeast - product page
+    publisher: Mangrove Jack's
+    retrieved: "2026-11-26"
+verified: true

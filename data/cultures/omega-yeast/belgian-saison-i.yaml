@@ -1,0 +1,15 @@
+name: Belgian Saison I
+type: ale
+form: liquid
+attenuation: { min: 82, max: 100, unit: "%" }
+temperature: { min: 18, max: 27, unit: C }
+alcohol_tolerance: { min: 14, max: 16, unit: "%" }
+flocculation: medium low
+pof: true
+sta1: true
+sources:
+  - url: https://omegayeast.com/products/belgian-saison-i-standard
+    title: Belgian Saison I - product page
+    publisher: Omega Yeast
+    retrieved: "2026-11-26"
+verified: true

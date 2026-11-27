@@ -1,0 +1,17 @@
+name: CellarScience NE HAZY
+aliases:
+  - NE HAZY Dry Beer Yeast
+type: ale
+form: dry
+description: Low-flocculating yeast for New England-style hazy beers.
+attenuation: { min: 75, max: 80, unit: "%" }
+temperature: { min: 17, max: 24, unit: C }
+alcohol_tolerance: { max: 12, unit: "%" }
+flocculation: medium low
+dosage: { min: 0.5, max: 0.8, unit: g/l }
+sources:
+  - url: https://cellarscience.com/products/ne-hazy-dry-beer-yeast
+    title: CellarScience NE HAZY - product page
+    publisher: CellarScience
+    retrieved: "2026-11-26"
+verified: true

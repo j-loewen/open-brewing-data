@@ -1,0 +1,16 @@
+name: CellarScience PRIME
+aliases:
+  - PRIME Dry Beer Yeast
+type: other
+form: dry
+description: Neutral yeast for bottle conditioning.
+attenuation: { min: 95, max: 100, unit: "%" }
+temperature: { min: 53, max: 77, unit: F }
+flocculation: very high
+dosage: { typical: 1, unit: g/l }
+sources:
+  - url: https://cellarscience.com/products/prime-dry-beer-yeast
+    title: CellarScience PRIME - product page
+    publisher: CellarScience
+    retrieved: "2026-11-26"
+verified: true

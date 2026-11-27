@@ -1,0 +1,15 @@
+name: M20 Bavarian Wheat Yeast
+product_id: M20
+type: wheat
+form: dry
+description: Bavarian wheat beer yeast with banana and vanilla notes.
+attenuation: { min: 70, max: 75, unit: "%" }
+temperature: { min: 18, max: 30, unit: C }
+flocculation: low
+notes: Temperature is the range the product page recommends for best results.
+sources:
+  - url: https://mangrovejacks.com/products/m20-bavarian-wheat-10g
+    title: M20 Bavarian Wheat Yeast - product page
+    publisher: Mangrove Jack's
+    retrieved: "2026-11-26"
+verified: true

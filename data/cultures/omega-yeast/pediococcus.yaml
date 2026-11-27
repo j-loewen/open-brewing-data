@@ -1,0 +1,10 @@
+name: Pediococcus
+type: pedio
+form: liquid
+temperature: { min: 16, max: 35, unit: C }
+sources:
+  - url: https://omegayeast.com/products/pediococcus-standard
+    title: Pediococcus - product page
+    publisher: Omega Yeast
+    retrieved: "2026-11-26"
+verified: true

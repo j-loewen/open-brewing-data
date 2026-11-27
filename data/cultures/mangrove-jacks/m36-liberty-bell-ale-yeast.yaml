@@ -1,0 +1,15 @@
+name: M36 Liberty Bell Ale Yeast
+product_id: M36
+type: ale
+form: dry
+description: Ale yeast with light fruity esters for English and American pale ales.
+attenuation: { min: 74, max: 78, unit: "%" }
+temperature: { min: 18, max: 23, unit: C }
+flocculation: high
+notes: Temperature is the range the product page recommends for best results.
+sources:
+  - url: https://mangrovejacks.com/products/liberty-bell-ale-m36-yeast-10g
+    title: M36 Liberty Bell Ale Yeast - product page
+    publisher: Mangrove Jack's
+    retrieved: "2026-11-26"
+verified: true

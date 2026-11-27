@@ -1,0 +1,14 @@
+name: M66 Hophead Ale Yeast
+product_id: M66
+type: ale
+form: dry
+description: Yeast and enzyme blend for hazy, fruit-forward IPAs.
+attenuation: { min: 74, max: 82, unit: "%" }
+temperature: { min: 18, max: 22, unit: C }
+flocculation: high
+sources:
+  - url: https://mangrovejacks.com/products/m66-hophead-ale-yeast-10g
+    title: M66 Hophead Ale Yeast - product page
+    publisher: Mangrove Jack's
+    retrieved: "2026-11-26"
+verified: true

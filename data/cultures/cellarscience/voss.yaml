@@ -1,0 +1,16 @@
+name: CellarScience VOSS
+aliases:
+  - VOSS Dry Beer Yeast
+type: kveik
+form: dry
+description: Voss kveik yeast with orange and citrus notes.
+attenuation: { min: 75, max: 80, unit: "%" }
+temperature: { min: 68, max: 104, unit: F }
+flocculation: medium high
+notes: The page gives the dosage as 60-105 g per US barrel; the schema has no unit for that.
+sources:
+  - url: https://cellarscience.com/products/voss-dry-beer-yeast
+    title: CellarScience VOSS - product page
+    publisher: CellarScience
+    retrieved: "2026-11-26"
+verified: true

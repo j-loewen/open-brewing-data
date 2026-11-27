@@ -1,0 +1,13 @@
+name: Pinnacle Low Alcohol
+type: other
+form: dry
+flocculation: medium low
+pof: false
+sta1: false
+notes: Pinnacle-branded dry yeast sold by Omega Yeast. The page gives no attenuation.
+sources:
+  - url: https://omegayeast.com/products/pinnacle-low-alcohol
+    title: Pinnacle Low Alcohol - product page
+    publisher: Omega Yeast
+    retrieved: "2026-11-26"
+verified: true

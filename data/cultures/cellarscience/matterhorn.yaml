@@ -1,0 +1,17 @@
+name: CellarScience MATTERHORN
+aliases:
+  - MATTERHORN Dry Beer Yeast
+type: lager
+form: dry
+description: Lager yeast for light, everyday lagers.
+attenuation: { min: 79, max: 83, unit: "%" }
+temperature: { min: 48, max: 58, unit: F }
+alcohol_tolerance: { max: 12, unit: "%" }
+flocculation: medium high
+notes: The page gives the dosage as 90-170 g per US barrel (professional) or 2-3 g per US gallon; the schema has no unit for that.
+sources:
+  - url: https://cellarscience.com/products/munich-dry-beer-yeast-copy
+    title: CellarScience MATTERHORN - product page
+    publisher: CellarScience
+    retrieved: "2026-11-26"
+verified: true
