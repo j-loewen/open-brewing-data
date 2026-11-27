@@ -1,6 +1,6 @@
 {
   "name": "open-brewing-data",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Open data for brewers: malts, hops, yeasts, water profiles and beer styles, including producer-specific products with cited sources.",
   "license": "ODbL-1.0",
   "repository": {

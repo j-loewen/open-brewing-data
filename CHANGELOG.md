@@ -5,6 +5,18 @@ new entries → minor, corrections → patch, renamed/removed fields or changed 
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-11-26
+
+### Added
+
+- The remaining 120 BJCP 2021 beer styles from bjcp.org in `styles/bjcp-2021/` (123 in total),
+  with name, code, category, vital statistics and style attributes, all marked verified. Sub-styles
+  (the 21B Specialty IPA variants and the 27A historical beers) are separate entries sharing the
+  code. Saison stores the standard-strength, pale version, with the other versions in `notes`.
+  Styles whose vital statistics vary with the base style have none. Carbonation follows the How to
+  Brew families as for BJCP 2015 (see docs/SOURCING.md).
+- NOTICE.md credits the BJCP 2021 Beer Style Guidelines.
+
 ## [1.0.0] - 2026-11-26
 
 ### Breaking
