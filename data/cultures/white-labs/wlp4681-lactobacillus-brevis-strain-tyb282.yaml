@@ -1,0 +1,12 @@
+name: WLP4681 Lactobacillus brevis Strain TYB282
+product_id: WLP4681
+type: lacto
+form: liquid
+temperature: { min: 20, max: 32, unit: C }
+notes: White Labs Vault strain.
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=305&type=YEAST
+    title: WLP4681 Lactobacillus brevis Strain TYB282 - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

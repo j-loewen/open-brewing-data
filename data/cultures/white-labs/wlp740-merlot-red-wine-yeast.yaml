@@ -2,12 +2,15 @@ name: WLP740 Merlot Red Wine Yeast
 product_id: WLP740
 type: wine
 form: liquid
-temperature: { min: 15.6, max: 32.2, unit: C }
+attenuation: { min: 70, max: 90, unit: "%" }
+temperature: { min: 16, max: 32, unit: C }
+alcohol_tolerance: { min: 10, max: 15, unit: "%" }
 flocculation: low
+sta1: true
+notes: White Labs Vault strain. The page rates alcohol tolerance "High (10-15%)".
 sources:
-  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/yeasts.json
-    title: "common-beer-data: yeasts.json"
-    publisher: Wall Brew Co (MIT License)
-    document_version: f769eaca36a3
+  - url: https://www.whitelabs.com/yeast-single?id=210&type=YEAST
+    title: WLP740 Merlot Red Wine Yeast - product page
+    publisher: White Labs
     retrieved: "2026-11-26"
-verified: false
+verified: true

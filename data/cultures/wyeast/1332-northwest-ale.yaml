@@ -1,13 +1,18 @@
 name: 1332 Northwest Ale
+aliases:
+  - Wyeast 1332
+  - Wyeast 1332 Northwest Ale
 product_id: "1332"
 type: ale
 form: liquid
-temperature: { min: 18.3, max: 23.9, unit: C }
+species: Saccharomyces cerevisiae
+attenuation: { min: 67, max: 71, unit: "%" }
+temperature: { min: 18, max: 24, unit: C }
+alcohol_tolerance: { max: 10, unit: "%" }
 flocculation: high
 sources:
-  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/yeasts.json
-    title: "common-beer-data: yeasts.json"
-    publisher: Wall Brew Co (MIT License)
-    document_version: f769eaca36a3
+  - url: https://wyeastlab.com/product/northwest-ale/
+    title: 1332 Northwest Ale - product page
+    publisher: Wyeast Laboratories
     retrieved: "2026-11-26"
-verified: false
+verified: true

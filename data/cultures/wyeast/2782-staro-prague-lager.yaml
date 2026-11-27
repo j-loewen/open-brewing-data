@@ -1,0 +1,20 @@
+name: 2782 Staro Prague Lager
+aliases:
+  - Wyeast 2782
+  - Wyeast 2782 Staro Prague Lager
+product_id: 2782-PC
+type: lager
+form: liquid
+species: Saccharomyces pastorianus
+attenuation: { min: 70, max: 74, unit: "%" }
+temperature: { min: 10, max: 14, unit: C }
+alcohol_tolerance: { max: 11, unit: "%" }
+flocculation: high
+pof: false
+notes: Wyeast Private Collection strain, released seasonally.
+sources:
+  - url: https://wyeastlab.com/product/staro-prague-lager/
+    title: 2782 Staro Prague Lager - product page
+    publisher: Wyeast Laboratories
+    retrieved: "2026-11-26"
+verified: true

@@ -1,0 +1,18 @@
+name: 4766 Cider
+aliases:
+  - Wyeast 4766
+  - Wyeast 4766 Cider
+product_id: "4766"
+type: other
+form: liquid
+species: Saccharomyces cerevisiae
+temperature: { min: 16, max: 24, unit: C }
+alcohol_tolerance: { max: 12, unit: "%" }
+flocculation: low
+notes: Wyeast lists it for cider.
+sources:
+  - url: https://wyeastlab.com/product/cider/
+    title: 4766 Cider - product page
+    publisher: Wyeast Laboratories
+    retrieved: "2026-11-26"
+verified: true

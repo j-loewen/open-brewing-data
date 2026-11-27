@@ -1,0 +1,16 @@
+name: WLP590 French Saison Ale Yeast
+product_id: WLP590
+type: ale
+form: liquid
+attenuation: { min: 78, max: 85, unit: "%" }
+temperature: { min: 20, max: 30, unit: C }
+alcohol_tolerance: { min: 15, unit: "%" }
+flocculation: medium
+sta1: true
+notes: The page rates alcohol tolerance "Very High (15%+)".
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=174&type=YEAST
+    title: WLP590 French Saison Ale Yeast - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

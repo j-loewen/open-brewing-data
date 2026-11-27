@@ -1,0 +1,16 @@
+name: WLP631 Appalachian Tart
+product_id: WLP631
+type: mixed-culture
+form: liquid
+attenuation: { min: 75, max: 85, unit: "%" }
+temperature: { min: 32, max: 37, unit: C }
+alcohol_tolerance: { min: 5, max: 10, unit: "%" }
+flocculation: medium
+sta1: false
+notes: White Labs Vault strain. The page rates alcohol tolerance "Medium (5-10%)".
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=239&type=YEAST
+    title: WLP631 Appalachian Tart - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

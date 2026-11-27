@@ -1,0 +1,16 @@
+name: WLP4021 Saison Ale Yeast Blend II
+product_id: WLP4021
+type: ale
+form: liquid
+attenuation: { min: 85, max: 100, unit: "%" }
+temperature: { min: 20, max: 27, unit: C }
+alcohol_tolerance: { min: 10, max: 15, unit: "%" }
+flocculation: medium
+sta1: true
+notes: White Labs Vault strain. The page rates alcohol tolerance "High (10-15%)".
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=282&type=YEAST
+    title: WLP4021 Saison Ale Yeast Blend II - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

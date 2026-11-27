@@ -1,0 +1,16 @@
+name: WLP4053 Midtbust Kveik Ale Yeast
+product_id: WLP4053
+type: kveik
+form: liquid
+attenuation: { min: 76, max: 80, unit: "%" }
+temperature: { min: 24, max: 35, unit: C }
+alcohol_tolerance: { min: 10, max: 15, unit: "%" }
+flocculation: low
+sta1: false
+notes: White Labs Vault strain. The page rates alcohol tolerance "High (10-15%)".
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=273&type=YEAST
+    title: WLP4053 Midtbust Kveik Ale Yeast - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

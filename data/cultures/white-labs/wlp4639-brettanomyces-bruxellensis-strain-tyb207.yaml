@@ -1,0 +1,15 @@
+name: WLP4639 Brettanomyces bruxellensis strain TYB207
+product_id: WLP4639
+type: brett
+form: liquid
+attenuation: { min: 80, max: 82, unit: "%" }
+temperature: { min: 22, max: 28, unit: C }
+alcohol_tolerance: { min: 10, max: 15, unit: "%" }
+flocculation: medium low
+notes: White Labs Vault strain. The page rates alcohol tolerance "High (10-15%)".
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=293&type=YEAST
+    title: WLP4639 Brettanomyces bruxellensis strain TYB207 - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

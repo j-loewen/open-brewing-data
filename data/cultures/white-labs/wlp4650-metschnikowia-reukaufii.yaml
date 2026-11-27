@@ -1,0 +1,15 @@
+name: WLP4650 Metschnikowia reukaufii
+product_id: WLP4650
+type: other
+form: liquid
+attenuation: { min: 20, max: 25, unit: "%" }
+temperature: { min: 16, max: 32, unit: C }
+alcohol_tolerance: { min: 5, max: 10, unit: "%" }
+flocculation: low
+notes: White Labs Vault strain. The page rates alcohol tolerance "Medium (5-10%)".
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=307&type=YEAST
+    title: WLP4650 Metschnikowia reukaufii - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

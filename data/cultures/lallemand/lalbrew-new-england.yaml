@@ -1,0 +1,16 @@
+name: LalBrew New England
+type: ale
+form: dry
+species: Saccharomyces cerevisiae
+description: Ale yeast for New England IPAs with tropical and stone fruit esters.
+attenuation: { min: 78, max: 83, unit: "%" }
+temperature: { min: 18, max: 25, unit: C }
+alcohol_tolerance: { max: 9, unit: "%" }
+flocculation: medium
+dosage: { min: 100, max: 200, unit: g/hl }
+sources:
+  - url: https://www.lallemandbrewing.com/en/global/products/lalbrew-new-england/
+    title: LalBrew New England - product page
+    publisher: Lallemand Brewing
+    retrieved: "2026-11-26"
+verified: true

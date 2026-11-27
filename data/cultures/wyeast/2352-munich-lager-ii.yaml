@@ -1,0 +1,20 @@
+name: 2352 Munich Lager II
+aliases:
+  - Wyeast 2352
+  - Wyeast 2352 Munich Lager II
+product_id: 2352-PC
+type: lager
+form: liquid
+species: Saccharomyces pastorianus
+attenuation: { min: 72, max: 74, unit: "%" }
+temperature: { min: 11, max: 17, unit: C }
+alcohol_tolerance: { max: 10, unit: "%" }
+flocculation: medium
+pof: false
+notes: Wyeast Private Collection strain, released seasonally.
+sources:
+  - url: https://wyeastlab.com/product/munich-lager-ii/
+    title: 2352 Munich Lager II - product page
+    publisher: Wyeast Laboratories
+    retrieved: "2026-11-26"
+verified: true

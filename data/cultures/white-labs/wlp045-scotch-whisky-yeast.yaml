@@ -1,0 +1,16 @@
+name: WLP045 Scotch Whisky Yeast
+product_id: WLP045
+type: other
+form: liquid
+attenuation: { min: 75, max: 80, unit: "%" }
+temperature: { min: 22, max: 25, unit: C }
+alcohol_tolerance: { min: 10, max: 15, unit: "%" }
+flocculation: medium
+sta1: true
+notes: White Labs Vault strain. The page rates alcohol tolerance "High (10-15%)".
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=127&type=YEAST
+    title: WLP045 Scotch Whisky Yeast - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

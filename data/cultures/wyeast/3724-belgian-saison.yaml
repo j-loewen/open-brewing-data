@@ -1,13 +1,20 @@
 name: 3724 Belgian Saison
+aliases:
+  - Wyeast 3724
+  - Wyeast 3724 Belgian Saison
 product_id: "3724"
 type: ale
 form: liquid
-temperature: { min: 21.1, max: 35, unit: C }
+species: Saccharomyces cerevisiae var. diastaticus
+attenuation: { min: 76, max: 80, unit: "%" }
+temperature: { min: 21, max: 35, unit: C }
+alcohol_tolerance: { max: 12, unit: "%" }
 flocculation: low
+pof: true
+sta1: true
 sources:
-  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/yeasts.json
-    title: "common-beer-data: yeasts.json"
-    publisher: Wall Brew Co (MIT License)
-    document_version: f769eaca36a3
+  - url: https://wyeastlab.com/product/belgian-saison/
+    title: 3724 Belgian Saison - product page
+    publisher: Wyeast Laboratories
     retrieved: "2026-11-26"
-verified: false
+verified: true

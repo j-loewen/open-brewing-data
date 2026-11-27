@@ -1,13 +1,18 @@
-name: 5335 Lactobacillus
+name: 5335 Lactobacillus buchneri
+aliases:
+  - Wyeast 5335
+  - Wyeast 5335 Lactobacillus buchneri
 product_id: "5335"
-type: ale
+type: lacto
 form: liquid
-temperature: { min: 15.6, max: 35, unit: C }
-flocculation: medium
+species: Lactobacillus buchneri
+attenuation: { min: 70, max: 90, unit: "%" }
+temperature: { min: 16, max: 35, unit: C }
+alcohol_tolerance: { max: 9, unit: "%" }
+notes: The page gives flocculation as "Low - High".
 sources:
-  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/yeasts.json
-    title: "common-beer-data: yeasts.json"
-    publisher: Wall Brew Co (MIT License)
-    document_version: f769eaca36a3
+  - url: https://wyeastlab.com/product/lactobacillus-buchneri/
+    title: 5335 Lactobacillus buchneri - product page
+    publisher: Wyeast Laboratories
     retrieved: "2026-11-26"
-verified: false
+verified: true

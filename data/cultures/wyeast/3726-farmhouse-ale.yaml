@@ -1,0 +1,20 @@
+name: 3726 Farmhouse Ale
+aliases:
+  - Wyeast 3726
+  - Wyeast 3726 Farmhouse Ale
+product_id: "3726"
+type: ale
+form: liquid
+species: Saccharomyces cerevisiae var. diastaticus
+attenuation: { min: 74, max: 79, unit: "%" }
+temperature: { min: 21, max: 29, unit: C }
+alcohol_tolerance: { max: 12, unit: "%" }
+flocculation: medium
+pof: true
+sta1: true
+sources:
+  - url: https://wyeastlab.com/product/farmhouse-ale/
+    title: 3726 Farmhouse Ale - product page
+    publisher: Wyeast Laboratories
+    retrieved: "2026-11-26"
+verified: true

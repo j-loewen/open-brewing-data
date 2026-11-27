@@ -1,13 +1,20 @@
-name: 3942 Belgian Wheat Yeast
-product_id: "3942"
+name: 3942 Belgian Wheat
+aliases:
+  - Wyeast 3942
+  - Wyeast 3942 Belgian Wheat
+product_id: 3942-PC
 type: wheat
 form: liquid
-temperature: { min: 17.8, max: 23.3, unit: C }
+species: Saccharomyces cerevisiae
+attenuation: { min: 72, max: 76, unit: "%" }
+temperature: { min: 18, max: 23, unit: C }
+alcohol_tolerance: { max: 12, unit: "%" }
 flocculation: medium
+pof: true
+notes: Wyeast Private Collection strain, released seasonally.
 sources:
-  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/yeasts.json
-    title: "common-beer-data: yeasts.json"
-    publisher: Wall Brew Co (MIT License)
-    document_version: f769eaca36a3
+  - url: https://wyeastlab.com/product/belgian-wheat/
+    title: 3942 Belgian Wheat - product page
+    publisher: Wyeast Laboratories
     retrieved: "2026-11-26"
-verified: false
+verified: true

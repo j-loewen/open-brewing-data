@@ -1,0 +1,16 @@
+name: WLP095 Burlington Ale Yeast
+product_id: WLP095
+type: ale
+form: liquid
+attenuation: { min: 75, max: 80, unit: "%" }
+temperature: { min: 19, max: 22, unit: C }
+alcohol_tolerance: { min: 8, max: 12, unit: "%" }
+flocculation: medium
+sta1: false
+notes: White Labs Vault strain. The page rates alcohol tolerance "Medium to High (8-12%)".
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=145&type=YEAST
+    title: WLP095 Burlington Ale Yeast - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

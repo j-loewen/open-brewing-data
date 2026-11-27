@@ -1,0 +1,16 @@
+name: WLP611 New Nordic Ale Yeast
+product_id: WLP611
+type: ale
+form: liquid
+attenuation: { min: 65, max: 75, unit: "%" }
+temperature: { min: 10, max: 30, unit: C }
+alcohol_tolerance: { min: 5, max: 10, unit: "%" }
+flocculation: medium low
+sta1: false
+notes: White Labs Vault strain. The page rates alcohol tolerance "Medium (5-10%)".
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=177&type=YEAST
+    title: WLP611 New Nordic Ale Yeast - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

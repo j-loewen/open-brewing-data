@@ -1,0 +1,16 @@
+name: LalBrew NovaLager
+type: lager
+form: dry
+species: Saccharomyces pastorianus
+description: Hybrid lager yeast that ferments clean lagers at ale temperatures.
+attenuation: { min: 78, max: 84, unit: "%" }
+temperature: { min: 10, max: 20, unit: C }
+alcohol_tolerance: { max: 13, unit: "%" }
+flocculation: medium
+dosage: { min: 50, max: 100, unit: g/hl }
+sources:
+  - url: https://www.lallemandbrewing.com/en/global/products/lalbrew-novalager/
+    title: LalBrew NovaLager - product page
+    publisher: Lallemand Brewing
+    retrieved: "2026-11-26"
+verified: true

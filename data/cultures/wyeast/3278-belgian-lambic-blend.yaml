@@ -1,13 +1,18 @@
 name: 3278 Belgian Lambic Blend
+aliases:
+  - Wyeast 3278
+  - Wyeast 3278 Belgian Lambic Blend
 product_id: "3278"
-type: ale
+type: mixed-culture
 form: liquid
-temperature: { min: 17.2, max: 23.9, unit: C }
-flocculation: low
+species: Saccharomyces cerevisiae, Brettanomyces, Lactobacillus, Pediococcus
+attenuation: { min: 70, max: 80, unit: "%" }
+temperature: { min: 17, max: 24, unit: C }
+alcohol_tolerance: { max: 11, unit: "%" }
+notes: The page gives flocculation as "Low - High".
 sources:
-  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/yeasts.json
-    title: "common-beer-data: yeasts.json"
-    publisher: Wall Brew Co (MIT License)
-    document_version: f769eaca36a3
+  - url: https://wyeastlab.com/product/belgian-lambic-blend/
+    title: 3278 Belgian Lambic Blend - product page
+    publisher: Wyeast Laboratories
     retrieved: "2026-11-26"
-verified: false
+verified: true

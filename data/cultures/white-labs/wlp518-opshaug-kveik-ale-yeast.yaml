@@ -1,0 +1,16 @@
+name: WLP518 Opshaug Kveik Ale Yeast
+product_id: WLP518
+type: kveik
+form: liquid
+attenuation: { min: 69, max: 80, unit: "%" }
+temperature: { min: 25, max: 35, unit: C }
+alcohol_tolerance: { min: 15, unit: "%" }
+flocculation: medium high
+sta1: false
+notes: The page rates alcohol tolerance "Very High (15%+)".
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=157&type=YEAST
+    title: WLP518 Opshaug Kveik Ale Yeast - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

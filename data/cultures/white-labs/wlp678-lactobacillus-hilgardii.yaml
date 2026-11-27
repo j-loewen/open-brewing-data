@@ -1,0 +1,11 @@
+name: WLP678 Lactobacillus hilgardii
+product_id: WLP678
+type: lacto
+form: liquid
+notes: White Labs Vault strain.
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=196&type=YEAST
+    title: WLP678 Lactobacillus hilgardii - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

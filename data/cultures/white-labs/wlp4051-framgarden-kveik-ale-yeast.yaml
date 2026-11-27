@@ -1,0 +1,16 @@
+name: WLP4051 Framgarden Kveik Ale Yeast
+product_id: WLP4051
+type: kveik
+form: liquid
+attenuation: { min: 78, max: 82, unit: "%" }
+temperature: { min: 27, max: 35, unit: C }
+alcohol_tolerance: { min: 10, max: 15, unit: "%" }
+flocculation: medium
+sta1: false
+notes: White Labs Vault strain. The page rates alcohol tolerance "High (10-15%)".
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=270&type=YEAST
+    title: WLP4051 Framgarden Kveik Ale Yeast - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

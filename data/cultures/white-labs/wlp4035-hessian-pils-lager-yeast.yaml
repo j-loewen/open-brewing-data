@@ -1,0 +1,16 @@
+name: WLP4035 Hessian Pils Lager Yeast
+product_id: WLP4035
+type: lager
+form: liquid
+attenuation: { min: 73, max: 76, unit: "%" }
+temperature: { min: 7, max: 12, unit: C }
+alcohol_tolerance: { min: 5, max: 10, unit: "%" }
+flocculation: medium low
+sta1: false
+notes: White Labs Vault strain. The page rates alcohol tolerance "Medium (5-10%)".
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=269&type=YEAST
+    title: WLP4035 Hessian Pils Lager Yeast - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

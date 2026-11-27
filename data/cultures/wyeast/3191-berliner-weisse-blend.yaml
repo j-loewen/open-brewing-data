@@ -1,0 +1,19 @@
+name: 3191 Berliner Weisse Blend
+aliases:
+  - Wyeast 3191
+  - Wyeast 3191 Berliner Weisse Blend
+product_id: 3191-PC
+type: mixed-culture
+form: liquid
+species: Saccharomyces cerevisiae, Brettanomyces, Lactobacillus
+attenuation: { min: 73, max: 77, unit: "%" }
+temperature: { min: 20, max: 22, unit: C }
+alcohol_tolerance: { max: 6, unit: "%" }
+flocculation: low
+notes: Wyeast Private Collection strain, released seasonally.
+sources:
+  - url: https://wyeastlab.com/product/berliner-weisse-blend/
+    title: 3191 Berliner Weisse Blend - product page
+    publisher: Wyeast Laboratories
+    retrieved: "2026-11-26"
+verified: true

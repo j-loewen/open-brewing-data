@@ -1,0 +1,16 @@
+name: WLP4045 The Yeast Bay Sigmund's Voss Kveik Ale Yeast
+product_id: WLP4045
+type: kveik
+form: liquid
+attenuation: { min: 78, max: 83, unit: "%" }
+temperature: { min: 21, max: 38, unit: C }
+alcohol_tolerance: { min: 10, max: 15, unit: "%" }
+flocculation: high
+sta1: false
+notes: White Labs Vault strain. The page rates alcohol tolerance "High (10-15%)".
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=274&type=YEAST
+    title: WLP4045 The Yeast Bay Sigmund's Voss Kveik Ale Yeast - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

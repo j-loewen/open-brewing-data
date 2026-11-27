@@ -1,0 +1,18 @@
+name: 4632 Dry Mead
+aliases:
+  - Wyeast 4632
+  - Wyeast 4632 Dry Mead
+product_id: "4632"
+type: other
+form: liquid
+species: Saccharomyces cerevisiae
+temperature: { min: 13, max: 24, unit: C }
+alcohol_tolerance: { max: 18, unit: "%" }
+flocculation: medium low
+notes: Wyeast lists it for mead.
+sources:
+  - url: https://wyeastlab.com/product/dry-mead/
+    title: 4632 Dry Mead - product page
+    publisher: Wyeast Laboratories
+    retrieved: "2026-11-26"
+verified: true

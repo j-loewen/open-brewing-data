@@ -1,13 +1,19 @@
 name: 3944 Belgian Witbier
+aliases:
+  - Wyeast 3944
+  - Wyeast 3944 Belgian Witbier
 product_id: "3944"
 type: wheat
 form: liquid
-temperature: { min: 16.7, max: 23.9, unit: C }
+species: Saccharomyces cerevisiae
+attenuation: { min: 72, max: 76, unit: "%" }
+temperature: { min: 17, max: 24, unit: C }
+alcohol_tolerance: { min: 11, max: 12, unit: "%" }
 flocculation: medium
+pof: true
 sources:
-  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/yeasts.json
-    title: "common-beer-data: yeasts.json"
-    publisher: Wall Brew Co (MIT License)
-    document_version: f769eaca36a3
+  - url: https://wyeastlab.com/product/belgian-witbier/
+    title: 3944 Belgian Witbier - product page
+    publisher: Wyeast Laboratories
     retrieved: "2026-11-26"
-verified: false
+verified: true

@@ -1,0 +1,18 @@
+name: 4184 Sweet Mead
+aliases:
+  - Wyeast 4184
+  - Wyeast 4184 Sweet Mead
+product_id: "4184"
+type: other
+form: liquid
+species: Saccharomyces cerevisiae
+temperature: { min: 18, max: 24, unit: C }
+alcohol_tolerance: { max: 11, unit: "%" }
+flocculation: medium
+notes: Wyeast lists it for mead.
+sources:
+  - url: https://wyeastlab.com/product/sweet-mead/
+    title: 4184 Sweet Mead - product page
+    publisher: Wyeast Laboratories
+    retrieved: "2026-11-26"
+verified: true

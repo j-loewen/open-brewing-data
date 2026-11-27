@@ -1,0 +1,19 @@
+name: 5151 Brettanomyces claussenii
+aliases:
+  - Wyeast 5151
+  - Wyeast 5151 Brettanomyces claussenii
+product_id: 5151-PC
+type: brett
+form: liquid
+species: Brettanomyces claussenii
+attenuation: { typical: 80, unit: "%" }
+temperature: { min: 16, max: 24, unit: C }
+alcohol_tolerance: { max: 12, unit: "%" }
+flocculation: medium
+notes: Wyeast Private Collection strain, released seasonally.
+sources:
+  - url: https://wyeastlab.com/product/brettanomyces-claussenii/
+    title: 5151 Brettanomyces claussenii - product page
+    publisher: Wyeast Laboratories
+    retrieved: "2026-11-26"
+verified: true

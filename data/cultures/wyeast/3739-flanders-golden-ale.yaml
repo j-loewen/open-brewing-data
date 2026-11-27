@@ -1,0 +1,21 @@
+name: 3739 Flanders Golden Ale
+aliases:
+  - Wyeast 3739
+  - Wyeast 3739 Flanders Golden Ale
+product_id: 3739-PC
+type: ale
+form: liquid
+species: Saccharomyces cerevisiae var. diastaticus
+attenuation: { min: 74, max: 78, unit: "%" }
+temperature: { min: 18, max: 27, unit: C }
+alcohol_tolerance: { max: 12, unit: "%" }
+flocculation: medium low
+pof: true
+sta1: true
+notes: Wyeast Private Collection strain, released seasonally.
+sources:
+  - url: https://wyeastlab.com/product/flanders-golden-ale/
+    title: 3739 Flanders Golden Ale - product page
+    publisher: Wyeast Laboratories
+    retrieved: "2026-11-26"
+verified: true

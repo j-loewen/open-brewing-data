@@ -1,0 +1,19 @@
+name: 9097 Old Ale Blend
+aliases:
+  - Wyeast 9097
+  - Wyeast 9097 Old Ale Blend
+product_id: 9097-PC
+type: mixed-culture
+form: liquid
+species: Saccharomyces cerevisiae, Brettanomyces
+attenuation: { min: 75, max: 80, unit: "%" }
+temperature: { min: 20, max: 24, unit: C }
+alcohol_tolerance: { min: 12, max: 14, unit: "%" }
+flocculation: medium
+notes: Wyeast Private Collection strain, released seasonally.
+sources:
+  - url: https://wyeastlab.com/product/old-ale-blend/
+    title: 9097 Old Ale Blend - product page
+    publisher: Wyeast Laboratories
+    retrieved: "2026-11-26"
+verified: true

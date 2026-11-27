@@ -1,0 +1,16 @@
+name: WLP644 Saccharomyces brux-like Trois
+product_id: WLP644
+type: ale
+form: liquid
+attenuation: { min: 70, max: 85, unit: "%" }
+temperature: { min: 21, max: 30, unit: C }
+alcohol_tolerance: { min: 10, max: 15, unit: "%" }
+flocculation: low
+sta1: true
+notes: White Labs Vault strain. The page rates alcohol tolerance "High (10-15%)".
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=182&type=YEAST
+    title: WLP644 Saccharomyces brux-like Trois - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

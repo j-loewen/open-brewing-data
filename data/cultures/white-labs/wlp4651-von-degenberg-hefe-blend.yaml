@@ -1,0 +1,15 @@
+name: WLP4651 Von Degenberg Hefe Blend
+product_id: WLP4651
+type: wheat
+form: liquid
+attenuation: { min: 72, max: 76, unit: "%" }
+temperature: { min: 20, max: 22, unit: C }
+alcohol_tolerance: { min: 8, max: 12, unit: "%" }
+flocculation: low
+notes: White Labs Vault strain. The page rates alcohol tolerance "Medium to High (8-12%)".
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=339&type=YEAST
+    title: WLP4651 Von Degenberg Hefe Blend - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

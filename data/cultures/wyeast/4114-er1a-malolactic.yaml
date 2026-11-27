@@ -1,0 +1,17 @@
+name: 4114 Er1A Malolactic
+aliases:
+  - Wyeast 4114
+  - Wyeast 4114 Er1A Malolactic
+product_id: "4114"
+type: malolactic
+form: liquid
+species: Oenococcus oeni
+temperature: { min: 21, max: 32, unit: C }
+alcohol_tolerance: { min: 12, max: 18, unit: "%" }
+notes: The page gives flocculation as "Low - High".
+sources:
+  - url: https://wyeastlab.com/product/er1a-malolactic/
+    title: 4114 Er1A Malolactic - product page
+    publisher: Wyeast Laboratories
+    retrieved: "2026-11-26"
+verified: true

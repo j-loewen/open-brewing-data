@@ -1,0 +1,11 @@
+name: WLP693 Lactobacillus plantarum
+product_id: WLP693
+type: lacto
+form: liquid
+notes: White Labs Vault strain.
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=199&type=YEAST
+    title: WLP693 Lactobacillus plantarum - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

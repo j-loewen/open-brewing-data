@@ -1,0 +1,18 @@
+name: 4783 Sweet White
+aliases:
+  - Wyeast 4783
+  - Wyeast 4783 Sweet White
+product_id: "4783"
+type: wine
+form: liquid
+species: Saccharomyces cerevisiae
+temperature: { min: 13, max: 24, unit: C }
+alcohol_tolerance: { max: 14, unit: "%" }
+flocculation: medium
+pof: true
+sources:
+  - url: https://wyeastlab.com/product/sweet-white/
+    title: 4783 Sweet White - product page
+    publisher: Wyeast Laboratories
+    retrieved: "2026-11-26"
+verified: true

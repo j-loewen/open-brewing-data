@@ -1,0 +1,14 @@
+name: WLP648 Brettanomyces bruxellensis Trois Vrai
+product_id: WLP648
+type: brett
+form: liquid
+temperature: { min: 21, max: 30, unit: C }
+alcohol_tolerance: { min: 8, max: 12, unit: "%" }
+flocculation: low
+notes: The page rates alcohol tolerance "Medium to High (8-12%)". The page gives no attenuation.
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=184&type=YEAST
+    title: WLP648 Brettanomyces bruxellensis Trois Vrai - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

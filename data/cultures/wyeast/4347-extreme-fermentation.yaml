@@ -1,0 +1,18 @@
+name: 4347 Extreme Fermentation
+aliases:
+  - Wyeast 4347
+  - Wyeast 4347 Extreme Fermentation
+product_id: "4347"
+type: other
+form: liquid
+species: Saccharomyces cerevisiae
+temperature: { min: 18, max: 27, unit: C }
+alcohol_tolerance: { max: 21, unit: "%" }
+flocculation: low
+notes: Wyeast lists it for spirits.
+sources:
+  - url: https://wyeastlab.com/product/extreme-fermentation/
+    title: 4347 Extreme Fermentation - product page
+    publisher: Wyeast Laboratories
+    retrieved: "2026-11-26"
+verified: true

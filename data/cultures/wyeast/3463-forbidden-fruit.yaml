@@ -1,13 +1,20 @@
 name: 3463 Forbidden Fruit
-product_id: "3463"
+aliases:
+  - Wyeast 3463
+  - Wyeast 3463 Forbidden Fruit
+product_id: 3463-PC
 type: wheat
 form: liquid
-temperature: { min: 17.2, max: 24.4, unit: C }
+species: Saccharomyces cerevisiae
+attenuation: { min: 72, max: 76, unit: "%" }
+temperature: { min: 17, max: 24, unit: C }
+alcohol_tolerance: { max: 12, unit: "%" }
 flocculation: low
+pof: true
+notes: Wyeast Private Collection strain, released seasonally.
 sources:
-  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/yeasts.json
-    title: "common-beer-data: yeasts.json"
-    publisher: Wall Brew Co (MIT License)
-    document_version: f769eaca36a3
+  - url: https://wyeastlab.com/product/forbidden-fruit/
+    title: 3463 Forbidden Fruit - product page
+    publisher: Wyeast Laboratories
     retrieved: "2026-11-26"
-verified: false
+verified: true

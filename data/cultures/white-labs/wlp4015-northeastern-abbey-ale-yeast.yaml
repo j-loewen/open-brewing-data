@@ -1,0 +1,16 @@
+name: WLP4015 Northeastern Abbey Ale Yeast
+product_id: WLP4015
+type: ale
+form: liquid
+attenuation: { min: 77, max: 81, unit: "%" }
+temperature: { min: 20, max: 24, unit: C }
+alcohol_tolerance: { min: 8, max: 12, unit: "%" }
+flocculation: medium low
+sta1: false
+notes: White Labs Vault strain. The page rates alcohol tolerance "Medium to High (8-12%)".
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=280&type=YEAST
+    title: WLP4015 Northeastern Abbey Ale Yeast - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

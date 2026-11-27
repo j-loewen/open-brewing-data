@@ -1,0 +1,21 @@
+name: 3822 Belgian Dark Ale
+aliases:
+  - Wyeast 3822
+  - Wyeast 3822 Belgian Dark Ale
+product_id: 3822-PC
+type: ale
+form: liquid
+species: Saccharomyces cerevisiae var. diastaticus
+attenuation: { min: 74, max: 79, unit: "%" }
+temperature: { min: 18, max: 27, unit: C }
+alcohol_tolerance: { max: 12, unit: "%" }
+flocculation: medium
+pof: true
+sta1: true
+notes: Wyeast Private Collection strain, released seasonally.
+sources:
+  - url: https://wyeastlab.com/product/belgian-dark-ale/
+    title: 3822 Belgian Dark Ale - product page
+    publisher: Wyeast Laboratories
+    retrieved: "2026-11-26"
+verified: true

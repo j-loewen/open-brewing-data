@@ -1,0 +1,15 @@
+name: WLP780 Thai Rice Chong Yeast
+product_id: WLP780
+type: other
+form: liquid
+attenuation: { min: 65, max: 70, unit: "%" }
+temperature: { min: 21, max: 26, unit: C }
+alcohol_tolerance: { min: 5, max: 10, unit: "%" }
+sta1: false
+notes: White Labs Vault strain. The page rates alcohol tolerance "Medium (5-10%)".
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=217&type=YEAST
+    title: WLP780 Thai Rice Chong Yeast - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

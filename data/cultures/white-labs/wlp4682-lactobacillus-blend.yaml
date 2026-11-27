@@ -1,0 +1,12 @@
+name: WLP4682 Lactobacillus Blend
+product_id: WLP4682
+type: lacto
+form: liquid
+temperature: { min: 20, max: 32, unit: C }
+notes: White Labs Vault strain.
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=304&type=YEAST
+    title: WLP4682 Lactobacillus Blend - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

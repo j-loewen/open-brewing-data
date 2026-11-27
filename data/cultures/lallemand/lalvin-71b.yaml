@@ -1,13 +1,18 @@
-name: 71B-1122 Lalvin
-product_id: 71B-1122
+name: Lalvin 71B
+aliases:
+  - 71B-1122 Lalvin
+  - Lalvin 71B-1122
+product_id: 71B
 type: wine
 form: dry
+description: Wine yeast for young, fruity wines and ciders; partly breaks down malic acid.
 temperature: { min: 15, max: 30, unit: C }
-flocculation: high
+alcohol_tolerance: { max: 15, unit: "%" }
+dosage: { min: 0.2, max: 0.4, unit: g/l }
+notes: Inoculation rate from the page (0.2-0.4 g/L). The dosage is from the FAQ on the page.
 sources:
-  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/yeasts.json
-    title: "common-beer-data: yeasts.json"
-    publisher: Wall Brew Co (MIT License)
-    document_version: f769eaca36a3
+  - url: https://www.lallemandbrewing.com/en/united-states/products/lalvin-71b/
+    title: Lalvin 71B - product page
+    publisher: Lallemand Brewing
     retrieved: "2026-11-26"
-verified: false
+verified: true

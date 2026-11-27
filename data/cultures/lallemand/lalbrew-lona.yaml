@@ -1,0 +1,17 @@
+name: LalBrew LoNa
+type: other
+form: dry
+species: Saccharomyces cerevisiae
+description: Yeast for low- and no-alcohol beers.
+attenuation: { min: 16, max: 20, unit: "%" }
+temperature: { min: 20, max: 25, unit: C }
+flocculation: medium
+pof: false
+dosage: { min: 50, max: 100, unit: g/hl }
+notes: The page gives alcohol tolerance as "N/A". POF negative is from the aroma description ("no POF").
+sources:
+  - url: https://www.lallemandbrewing.com/en/global/products/lalbrew-lona/
+    title: LalBrew LoNa - product page
+    publisher: Lallemand Brewing
+    retrieved: "2026-11-26"
+verified: true

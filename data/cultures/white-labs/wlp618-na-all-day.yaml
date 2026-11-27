@@ -1,0 +1,15 @@
+name: WLP618 NA All Day
+product_id: WLP618
+type: other
+form: liquid
+temperature: { min: 20, max: 24, unit: C }
+alcohol_tolerance: { min: 2, max: 5, unit: "%" }
+flocculation: medium
+sta1: false
+notes: The page rates alcohol tolerance "Low (2-5%)". The page gives no attenuation.
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=179&type=YEAST
+    title: WLP618 NA All Day - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

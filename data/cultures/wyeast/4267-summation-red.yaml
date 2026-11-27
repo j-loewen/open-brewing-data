@@ -1,0 +1,19 @@
+name: 4267 Summation Red
+aliases:
+  - Wyeast 4267
+  - Wyeast 4267 Summation Red
+product_id: "4267"
+type: wine
+form: liquid
+species: Saccharomyces cerevisiae
+temperature: { min: 16, max: 32, unit: C }
+alcohol_tolerance: { max: 14, unit: "%" }
+flocculation: medium low
+pof: true
+notes: The page says it is available in the Activator System from June to October.
+sources:
+  - url: https://wyeastlab.com/product/summation-red/
+    title: 4267 Summation Red - product page
+    publisher: Wyeast Laboratories
+    retrieved: "2026-11-26"
+verified: true

@@ -1,0 +1,11 @@
+name: WLP692 Debaromyces hansenii
+product_id: WLP692
+type: other
+form: liquid
+notes: White Labs Vault strain. The page gives no attenuation.
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=198&type=YEAST
+    title: WLP692 Debaromyces hansenii - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

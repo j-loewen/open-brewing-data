@@ -1,0 +1,16 @@
+name: WLP066 London Fog Ale Yeast
+product_id: WLP066
+type: ale
+form: liquid
+attenuation: { min: 75, max: 82, unit: "%" }
+temperature: { min: 18, max: 22, unit: C }
+alcohol_tolerance: { min: 5, max: 10, unit: "%" }
+flocculation: medium low
+sta1: false
+notes: The page rates alcohol tolerance "Medium (5-10%)".
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=134&type=YEAST
+    title: WLP066 London Fog Ale Yeast - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

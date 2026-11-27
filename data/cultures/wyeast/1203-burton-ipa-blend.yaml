@@ -1,0 +1,19 @@
+name: 1203 Burton IPA Blend
+aliases:
+  - Wyeast 1203
+  - Wyeast 1203 Burton IPA Blend
+product_id: 1203-PC
+type: ale
+form: liquid
+species: Saccharomyces cerevisiae blend
+attenuation: { min: 71, max: 74, unit: "%" }
+temperature: { min: 18, max: 23, unit: C }
+alcohol_tolerance: { max: 10, unit: "%" }
+flocculation: medium high
+notes: Wyeast Private Collection strain, released seasonally.
+sources:
+  - url: https://wyeastlab.com/product/burton-ipa-blend/
+    title: 1203 Burton IPA Blend - product page
+    publisher: Wyeast Laboratories
+    retrieved: "2026-11-26"
+verified: true

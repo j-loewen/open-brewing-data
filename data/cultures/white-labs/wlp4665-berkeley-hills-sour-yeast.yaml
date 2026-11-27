@@ -1,0 +1,15 @@
+name: WLP4665 Berkeley Hills Sour Yeast
+product_id: WLP4665
+type: other
+form: liquid
+attenuation: { min: 62, max: 75, unit: "%" }
+temperature: { min: 18, max: 20, unit: C }
+alcohol_tolerance: { min: 5, max: 10, unit: "%" }
+flocculation: medium high
+notes: White Labs Vault strain. The page rates alcohol tolerance "Medium (5-10%)".
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=306&type=YEAST
+    title: WLP4665 Berkeley Hills Sour Yeast - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

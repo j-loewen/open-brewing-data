@@ -1,0 +1,16 @@
+name: WLP4023 Wallonian Farmhouse III Ale Yeast
+product_id: WLP4023
+type: ale
+form: liquid
+attenuation: { min: 86, max: 94, unit: "%" }
+temperature: { min: 20, max: 27, unit: C }
+alcohol_tolerance: { min: 10, max: 15, unit: "%" }
+flocculation: medium low
+sta1: true
+notes: White Labs Vault strain. The page rates alcohol tolerance "High (10-15%)".
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=285&type=YEAST
+    title: WLP4023 Wallonian Farmhouse III Ale Yeast - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

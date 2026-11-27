@@ -1,0 +1,17 @@
+name: 4221 Ey2d Malolactic
+aliases:
+  - Wyeast 4221
+  - Wyeast 4221 Ey2d Malolactic
+product_id: "4221"
+type: malolactic
+form: liquid
+species: Oenococcus oeni
+temperature: { min: 13, max: 21, unit: C }
+alcohol_tolerance: { min: 12, max: 18, unit: "%" }
+notes: The page gives flocculation as "Low - High".
+sources:
+  - url: https://wyeastlab.com/product/ey2d-malolactic/
+    title: 4221 Ey2d Malolactic - product page
+    publisher: Wyeast Laboratories
+    retrieved: "2026-11-26"
+verified: true

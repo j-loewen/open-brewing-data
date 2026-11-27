@@ -1,0 +1,16 @@
+name: "WLP709 Sake #9 Yeast"
+product_id: WLP709
+type: other
+form: liquid
+attenuation: { min: 72, max: 78, unit: "%" }
+temperature: { min: 17, max: 20, unit: C }
+alcohol_tolerance: { min: 15, unit: "%" }
+flocculation: medium low
+sta1: false
+notes: White Labs Vault strain. The page rates alcohol tolerance "Very High (15%+)".
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=203&type=YEAST
+    title: "WLP709 Sake #9 Yeast - product page"
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

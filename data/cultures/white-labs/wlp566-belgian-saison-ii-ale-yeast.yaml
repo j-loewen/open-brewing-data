@@ -1,13 +1,16 @@
-name: WLP566 Belgian Saison II Yeast
+name: WLP566 Belgian Saison II Ale Yeast
 product_id: WLP566
 type: ale
 form: liquid
-temperature: { min: 20, max: 25.6, unit: C }
+attenuation: { min: 78, max: 85, unit: "%" }
+temperature: { min: 20, max: 30, unit: C }
+alcohol_tolerance: { min: 15, unit: "%" }
 flocculation: medium
+sta1: true
+notes: White Labs Vault strain. The page rates alcohol tolerance "Very High (15%+)".
 sources:
-  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/yeasts.json
-    title: "common-beer-data: yeasts.json"
-    publisher: Wall Brew Co (MIT License)
-    document_version: f769eaca36a3
+  - url: https://www.whitelabs.com/yeast-single?id=169&type=YEAST
+    title: WLP566 Belgian Saison II Ale Yeast - product page
+    publisher: White Labs
     retrieved: "2026-11-26"
-verified: false
+verified: true

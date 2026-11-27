@@ -1,0 +1,16 @@
+name: LalBrew Windsor
+type: ale
+form: dry
+species: Saccharomyces cerevisiae
+description: Fruity English ale yeast with low attenuation.
+attenuation: { min: 65, max: 72, unit: "%" }
+temperature: { min: 15, max: 25, unit: C }
+alcohol_tolerance: { max: 12, unit: "%" }
+flocculation: low
+dosage: { min: 50, max: 100, unit: g/hl }
+sources:
+  - url: https://www.lallemandbrewing.com/en/global/products/windsor-british-style-beer-yeast/
+    title: LalBrew Windsor - product page
+    publisher: Lallemand Brewing
+    retrieved: "2026-11-26"
+verified: true

@@ -1,13 +1,18 @@
-name: 3763 Roselare Belgian Blend
+name: 3763 Roeselare Ale Blend
+aliases:
+  - Wyeast 3763
+  - Wyeast 3763 Roeselare Ale Blend
 product_id: "3763"
-type: ale
+type: mixed-culture
 form: liquid
-temperature: { min: 12.8, max: 26.7, unit: C }
-flocculation: medium
+species: Saccharomyces cerevisiae, Brettanomyces, Lactobacillus, Pediococcus
+attenuation: { typical: 80, unit: "%" }
+temperature: { min: 18, max: 29, unit: C }
+alcohol_tolerance: { max: 11, unit: "%" }
+notes: The page gives flocculation as "Low - High".
 sources:
-  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/yeasts.json
-    title: "common-beer-data: yeasts.json"
-    publisher: Wall Brew Co (MIT License)
-    document_version: f769eaca36a3
+  - url: https://wyeastlab.com/product/roeselare-ale-blend/
+    title: 3763 Roeselare Ale Blend - product page
+    publisher: Wyeast Laboratories
     retrieved: "2026-11-26"
-verified: false
+verified: true

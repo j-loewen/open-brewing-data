@@ -1,0 +1,17 @@
+name: LalBrew Belle Saison
+type: ale
+form: dry
+species: Saccharomyces cerevisiae var. diastaticus
+description: Highly attenuating saison yeast for warm fermentations.
+attenuation: { min: 86, max: 94, unit: "%" }
+temperature: { min: 20, max: 35, unit: C }
+alcohol_tolerance: { max: 15, unit: "%" }
+flocculation: low
+dosage: { min: 50, max: 100, unit: g/hl }
+notes: Lallemand lists the strain as var. diastaticus; the page does not state STA1 separately.
+sources:
+  - url: https://www.lallemandbrewing.com/en/global/products/belle-saison-beer-yeast/
+    title: LalBrew Belle Saison - product page
+    publisher: Lallemand Brewing
+    retrieved: "2026-11-26"
+verified: true

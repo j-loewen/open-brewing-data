@@ -1,0 +1,19 @@
+name: 1882 Thames Valley Ale II
+aliases:
+  - Wyeast 1882
+  - Wyeast 1882 Thames Valley Ale II
+product_id: 1882-PC
+type: ale
+form: liquid
+species: Saccharomyces cerevisiae
+attenuation: { min: 72, max: 78, unit: "%" }
+temperature: { min: 16, max: 21, unit: C }
+alcohol_tolerance: { max: 10, unit: "%" }
+flocculation: high
+notes: Wyeast Private Collection strain, released seasonally.
+sources:
+  - url: https://wyeastlab.com/product/thames-valley-ale-ii/
+    title: 1882 Thames Valley Ale II - product page
+    publisher: Wyeast Laboratories
+    retrieved: "2026-11-26"
+verified: true

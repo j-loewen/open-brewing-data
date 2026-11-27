@@ -1,13 +1,18 @@
-name: 1010 American Wheat Ale
+name: 1010 American Wheat
+aliases:
+  - Wyeast 1010
+  - Wyeast 1010 American Wheat
 product_id: "1010"
-type: ale
+type: wheat
 form: liquid
-temperature: { min: 14.4, max: 23.3, unit: C }
+species: Saccharomyces cerevisiae
+attenuation: { min: 74, max: 78, unit: "%" }
+temperature: { min: 14, max: 23, unit: C }
+alcohol_tolerance: { max: 10, unit: "%" }
 flocculation: low
 sources:
-  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/yeasts.json
-    title: "common-beer-data: yeasts.json"
-    publisher: Wall Brew Co (MIT License)
-    document_version: f769eaca36a3
+  - url: https://wyeastlab.com/product/american-wheat/
+    title: 1010 American Wheat - product page
+    publisher: Wyeast Laboratories
     retrieved: "2026-11-26"
-verified: false
+verified: true

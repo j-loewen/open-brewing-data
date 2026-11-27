@@ -1,0 +1,16 @@
+name: WLP077 Tropicale Yeast Blend
+product_id: WLP077
+type: ale
+form: liquid
+attenuation: { min: 75, max: 82, unit: "%" }
+temperature: { min: 17, max: 23, unit: C }
+alcohol_tolerance: { min: 8, max: 12, unit: "%" }
+flocculation: low
+sta1: false
+notes: The page rates alcohol tolerance "Medium to High (8-12%)".
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=267&type=YEAST
+    title: WLP077 Tropicale Yeast Blend - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

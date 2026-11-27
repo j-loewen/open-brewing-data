@@ -1,0 +1,16 @@
+name: LalBrew Verdant IPA
+type: ale
+form: dry
+species: Saccharomyces cerevisiae
+description: English-derived ale yeast for hazy and hop-forward beers.
+attenuation: { min: 75, max: 82, unit: "%" }
+temperature: { min: 18, max: 25, unit: C }
+alcohol_tolerance: { max: 12, unit: "%" }
+flocculation: medium
+dosage: { min: 50, max: 100, unit: g/hl }
+sources:
+  - url: https://www.lallemandbrewing.com/en/global/products/lalbrew-verdant-ipa/
+    title: LalBrew Verdant IPA - product page
+    publisher: Lallemand Brewing
+    retrieved: "2026-11-26"
+verified: true

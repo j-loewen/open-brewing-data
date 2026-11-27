@@ -1,0 +1,16 @@
+name: WLP4007 Saison Ale Yeast Blend I
+product_id: WLP4007
+type: ale
+form: liquid
+attenuation: { min: 78, max: 84, unit: "%" }
+temperature: { min: 20, max: 27, unit: C }
+alcohol_tolerance: { min: 10, max: 15, unit: "%" }
+flocculation: medium low
+sta1: true
+notes: White Labs Vault strain. The page rates alcohol tolerance "High (10-15%)".
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=281&type=YEAST
+    title: WLP4007 Saison Ale Yeast Blend I - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

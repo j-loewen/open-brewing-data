@@ -1,0 +1,13 @@
+name: WLP616 Funky Cider Blend
+product_id: WLP616
+type: mixed-culture
+form: liquid
+alcohol_tolerance: { min: 5, max: 10, unit: "%" }
+sta1: false
+notes: White Labs Vault strain. The page rates alcohol tolerance "Medium (5-10%)". The page gives no attenuation.
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=178&type=YEAST
+    title: WLP616 Funky Cider Blend - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

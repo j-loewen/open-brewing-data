@@ -1,0 +1,16 @@
+name: WLP078 Neutral Grain Yeast
+product_id: WLP078
+type: other
+form: liquid
+attenuation: { min: 77, max: 84, unit: "%" }
+temperature: { min: 24, max: 29, unit: C }
+alcohol_tolerance: { min: 10, max: 15, unit: "%" }
+flocculation: medium
+sta1: false
+notes: White Labs Vault strain. The page rates alcohol tolerance "High (10-15%)".
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=141&type=YEAST
+    title: WLP078 Neutral Grain Yeast - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

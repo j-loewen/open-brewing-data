@@ -1,0 +1,16 @@
+name: WLP070 Kentucky Bourbon Yeast
+product_id: WLP070
+type: other
+form: liquid
+attenuation: { min: 75, max: 80, unit: "%" }
+temperature: { min: 22, max: 25, unit: C }
+alcohol_tolerance: { min: 10, max: 15, unit: "%" }
+flocculation: medium
+sta1: false
+notes: White Labs Vault strain. The page rates alcohol tolerance "High (10-15%)".
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=136&type=YEAST
+    title: WLP070 Kentucky Bourbon Yeast - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

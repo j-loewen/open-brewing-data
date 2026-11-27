@@ -1,0 +1,16 @@
+name: WLP1983 Charlie's Fist Bump Yeast
+product_id: WLP1983
+type: ale
+form: liquid
+attenuation: { min: 72, max: 78, unit: "%" }
+temperature: { min: 13, max: 23, unit: C }
+alcohol_tolerance: { min: 5, max: 10, unit: "%" }
+flocculation: low
+sta1: false
+notes: The page rates alcohol tolerance "Medium (5-10%)".
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=147&type=YEAST
+    title: WLP1983 Charlie's Fist Bump Yeast - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

@@ -1,0 +1,11 @@
+name: WLP673 Lactobacillus buchneri
+product_id: WLP673
+type: lacto
+form: liquid
+notes: White Labs Vault strain.
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=193&type=YEAST
+    title: WLP673 Lactobacillus buchneri - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

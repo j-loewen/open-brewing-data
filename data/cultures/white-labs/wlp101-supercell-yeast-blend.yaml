@@ -1,0 +1,16 @@
+name: WLP101 SuperCell Yeast Blend
+product_id: WLP101
+type: ale
+form: liquid
+attenuation: { min: 70, max: 80, unit: "%" }
+temperature: { min: 25, max: 35, unit: C }
+alcohol_tolerance: { min: 10, max: 15, unit: "%" }
+flocculation: medium high
+sta1: true
+notes: The page rates alcohol tolerance "High (10-15%)".
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=341&type=YEAST
+    title: WLP101 SuperCell Yeast Blend - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

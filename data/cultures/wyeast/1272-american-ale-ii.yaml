@@ -1,13 +1,18 @@
 name: 1272 American Ale II
+aliases:
+  - Wyeast 1272
+  - Wyeast 1272 American Ale II
+product_id: "1272"
 type: ale
 form: liquid
-temperature: { min: 15.6, max: 22.2, unit: C }
-flocculation: high
-notes: Upstream gives product id "1272" to more than one wyeast product. Left out until checked against the producer.
+species: Saccharomyces cerevisiae
+attenuation: { min: 72, max: 76, unit: "%" }
+temperature: { min: 16, max: 22, unit: C }
+alcohol_tolerance: { max: 10, unit: "%" }
+flocculation: medium high
 sources:
-  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/yeasts.json
-    title: "common-beer-data: yeasts.json"
-    publisher: Wall Brew Co (MIT License)
-    document_version: f769eaca36a3
+  - url: https://wyeastlab.com/product/american-ale-ii/
+    title: 1272 American Ale II - product page
+    publisher: Wyeast Laboratories
     retrieved: "2026-11-26"
-verified: false
+verified: true

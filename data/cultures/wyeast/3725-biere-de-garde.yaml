@@ -1,0 +1,20 @@
+name: 3725 Bière de Garde
+aliases:
+  - Wyeast 3725
+  - Wyeast 3725 Bière de Garde
+product_id: 3725-PC
+type: ale
+form: liquid
+species: Saccharomyces cerevisiae var. diastaticus
+attenuation: { min: 74, max: 79, unit: "%" }
+temperature: { min: 21, max: 29, unit: C }
+alcohol_tolerance: { max: 12, unit: "%" }
+flocculation: low
+sta1: true
+notes: Wyeast Private Collection strain, released seasonally.
+sources:
+  - url: https://wyeastlab.com/product/bire-de-garde/
+    title: 3725 Bière de Garde - product page
+    publisher: Wyeast Laboratories
+    retrieved: "2026-11-26"
+verified: true

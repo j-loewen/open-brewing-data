@@ -1,0 +1,11 @@
+name: WLP019 California IV Ale Yeast
+product_id: WLP019
+type: ale
+form: liquid
+notes: White Labs Vault strain. The page gives no attenuation.
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=113&type=YEAST
+    title: WLP019 California IV Ale Yeast - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

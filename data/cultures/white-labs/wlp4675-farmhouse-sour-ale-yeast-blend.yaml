@@ -1,0 +1,16 @@
+name: WLP4675 Farmhouse Sour Ale Yeast Blend
+product_id: WLP4675
+type: mixed-culture
+form: liquid
+attenuation: { min: 80, max: 100, unit: "%" }
+temperature: { min: 21, max: 26, unit: C }
+alcohol_tolerance: { min: 8, max: 12, unit: "%" }
+flocculation: medium low
+sta1: true
+notes: White Labs Vault strain. The page rates alcohol tolerance "Medium to High (8-12%)".
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=299&type=YEAST
+    title: WLP4675 Farmhouse Sour Ale Yeast Blend - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

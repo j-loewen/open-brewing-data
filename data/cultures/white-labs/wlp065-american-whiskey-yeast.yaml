@@ -1,0 +1,16 @@
+name: WLP065 American Whiskey Yeast
+product_id: WLP065
+type: other
+form: liquid
+attenuation: { min: 76, max: 82, unit: "%" }
+temperature: { min: 24, max: 28, unit: C }
+alcohol_tolerance: { min: 10, max: 15, unit: "%" }
+flocculation: medium
+sta1: false
+notes: White Labs Vault strain. The page rates alcohol tolerance "High (10-15%)".
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=133&type=YEAST
+    title: WLP065 American Whiskey Yeast - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

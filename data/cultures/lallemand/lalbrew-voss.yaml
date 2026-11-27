@@ -1,0 +1,19 @@
+name: LalBrew Voss
+aliases:
+  - LalBrew Voss Kveik
+type: kveik
+form: dry
+species: Saccharomyces cerevisiae
+description: Norwegian kveik ale yeast for very warm fermentations.
+attenuation: { min: 76, max: 82, unit: "%" }
+temperature: { min: 25, max: 40, unit: C }
+alcohol_tolerance: { max: 12, unit: "%" }
+flocculation: very high
+dosage: { min: 50, max: 100, unit: g/hl }
+notes: The page gives 35-40 °C as the optimal range.
+sources:
+  - url: https://www.lallemandbrewing.com/en/global/products/lalbrew-voss-kveik-ale-yeast/
+    title: LalBrew Voss - product page
+    publisher: Lallemand Brewing
+    retrieved: "2026-11-26"
+verified: true

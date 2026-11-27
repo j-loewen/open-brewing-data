@@ -1,0 +1,15 @@
+name: WLP4620 Lochristi Brettanomyces
+product_id: WLP4620
+type: brett
+form: liquid
+attenuation: { min: 80, max: 88, unit: "%" }
+temperature: { min: 21, max: 27, unit: C }
+alcohol_tolerance: { min: 10, max: 15, unit: "%" }
+flocculation: medium low
+notes: White Labs Vault strain. The page rates alcohol tolerance "High (10-15%)".
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=291&type=YEAST
+    title: WLP4620 Lochristi Brettanomyces - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

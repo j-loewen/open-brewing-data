@@ -1,13 +1,17 @@
-name: K1V-1116 Lalvin
-product_id: K1V-1116
+name: Lalvin ICV K1-V1116
+aliases:
+  - K1V-1116 Lalvin
+  - Lalvin K1-V1116
+product_id: K1-V1116
 type: wine
 form: dry
-temperature: { min: 15, max: 30, unit: C }
-flocculation: medium
+description: Robust wine yeast with floral esters, also used for mead and cider.
+temperature: { min: 10, max: 35, unit: C }
+alcohol_tolerance: { max: 18, unit: "%" }
+dosage: { min: 0.2, max: 0.4, unit: g/l }
 sources:
-  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/yeasts.json
-    title: "common-beer-data: yeasts.json"
-    publisher: Wall Brew Co (MIT License)
-    document_version: f769eaca36a3
+  - url: https://www.lallemandbrewing.com/en/united-states/products/lalvin-icv-k1-v1116/
+    title: Lalvin ICV K1-V1116 - product page
+    publisher: Lallemand Brewing
     retrieved: "2026-11-26"
-verified: false
+verified: true

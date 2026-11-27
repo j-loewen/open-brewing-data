@@ -1,0 +1,16 @@
+name: WLP059 Melbourne Ale Yeast
+product_id: WLP059
+type: ale
+form: liquid
+attenuation: { min: 74, max: 78, unit: "%" }
+temperature: { min: 23, max: 23, unit: C }
+alcohol_tolerance: { min: 10, max: 15, unit: "%" }
+flocculation: medium
+sta1: false
+notes: White Labs Vault strain. The page rates alcohol tolerance "High (10-15%)".
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=130&type=YEAST
+    title: WLP059 Melbourne Ale Yeast - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

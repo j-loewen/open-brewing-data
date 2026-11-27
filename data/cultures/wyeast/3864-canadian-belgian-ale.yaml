@@ -1,0 +1,20 @@
+name: 3864 Canadian/Belgian Ale
+aliases:
+  - Wyeast 3864
+  - Wyeast 3864 Canadian/Belgian Ale
+product_id: 3864-PC
+type: ale
+form: liquid
+species: Saccharomyces cerevisiae
+attenuation: { min: 75, max: 79, unit: "%" }
+temperature: { min: 18, max: 27, unit: C }
+alcohol_tolerance: { max: 12, unit: "%" }
+flocculation: medium
+pof: true
+notes: Wyeast Private Collection strain, released seasonally.
+sources:
+  - url: https://wyeastlab.com/product/canadianbelgian-ale/
+    title: 3864 Canadian/Belgian Ale - product page
+    publisher: Wyeast Laboratories
+    retrieved: "2026-11-26"
+verified: true

@@ -1,0 +1,16 @@
+name: LalBrew Aurora
+type: ale
+form: dry
+species: Saccharomyces cerevisiae
+description: Ale yeast that also ferments cold, for IPAs.
+attenuation: { min: 74, max: 82, unit: "%" }
+temperature: { min: 12, max: 30, unit: C }
+alcohol_tolerance: { max: 13, unit: "%" }
+flocculation: medium high
+dosage: { min: 50, max: 100, unit: g/hl }
+sources:
+  - url: https://www.lallemandbrewing.com/en/global/products/lalbrew-aurora/
+    title: LalBrew Aurora - product page
+    publisher: Lallemand Brewing
+    retrieved: "2026-11-26"
+verified: true

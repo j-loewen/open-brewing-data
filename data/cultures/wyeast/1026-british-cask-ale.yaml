@@ -1,13 +1,19 @@
 name: 1026 British Cask Ale
-product_id: "1026"
+aliases:
+  - Wyeast 1026
+  - Wyeast 1026 British Cask Ale
+product_id: 1026-PC
 type: ale
 form: liquid
-temperature: { min: 17.2, max: 22.2, unit: C }
-flocculation: medium
+species: Saccharomyces cerevisiae
+attenuation: { min: 74, max: 77, unit: "%" }
+temperature: { min: 17, max: 22, unit: C }
+alcohol_tolerance: { max: 9, unit: "%" }
+flocculation: medium high
+notes: Wyeast Private Collection strain, released seasonally.
 sources:
-  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/yeasts.json
-    title: "common-beer-data: yeasts.json"
-    publisher: Wall Brew Co (MIT License)
-    document_version: f769eaca36a3
+  - url: https://wyeastlab.com/product/british-cask-ale/
+    title: 1026 British Cask Ale - product page
+    publisher: Wyeast Laboratories
     retrieved: "2026-11-26"
-verified: false
+verified: true

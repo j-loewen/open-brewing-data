@@ -1,0 +1,16 @@
+name: WLP072 French Ale Yeast
+product_id: WLP072
+type: ale
+form: liquid
+attenuation: { min: 68, max: 75, unit: "%" }
+temperature: { min: 17, max: 23, unit: C }
+alcohol_tolerance: { min: 5, max: 10, unit: "%" }
+flocculation: medium high
+sta1: false
+notes: White Labs Vault strain. The page rates alcohol tolerance "Medium (5-10%)".
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=137&type=YEAST
+    title: WLP072 French Ale Yeast - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

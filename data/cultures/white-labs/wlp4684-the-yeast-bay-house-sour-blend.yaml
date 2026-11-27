@@ -1,0 +1,16 @@
+name: WLP4684 The Yeast Bay House Sour Blend
+product_id: WLP4684
+type: mixed-culture
+form: liquid
+attenuation: { min: 85, max: 100, unit: "%" }
+temperature: { min: 20, max: 26, unit: C }
+alcohol_tolerance: { min: 10, max: 15, unit: "%" }
+flocculation: medium low
+sta1: true
+notes: White Labs Vault strain. The page rates alcohol tolerance "High (10-15%)".
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=338&type=YEAST
+    title: WLP4684 The Yeast Bay House Sour Blend - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

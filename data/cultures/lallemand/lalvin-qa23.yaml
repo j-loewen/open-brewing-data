@@ -1,0 +1,15 @@
+name: Lalvin QA23
+product_id: QA23
+type: wine
+form: dry
+species: Saccharomyces cerevisiae
+description: Wine yeast for aromatic white wines, also used for mead and cider.
+temperature: { min: 14, max: 28, unit: C }
+alcohol_tolerance: { max: 16, unit: "%" }
+dosage: { min: 0.2, max: 0.4, unit: g/l }
+sources:
+  - url: https://www.lallemandbrewing.com/en/united-states/products/lalvin-qa23/
+    title: Lalvin QA23 - product page
+    publisher: Lallemand Brewing
+    retrieved: "2026-11-26"
+verified: true

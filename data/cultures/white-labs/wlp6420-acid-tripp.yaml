@@ -1,0 +1,13 @@
+name: WLP6420 Acid Tripp
+product_id: WLP6420
+type: mixed-culture
+form: liquid
+temperature: { min: 40, max: 43, unit: C }
+flocculation: low
+notes: White Labs Vault strain. The page gives alcohol tolerance as "Varies". The page gives no attenuation.
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=314&type=YEAST
+    title: WLP6420 Acid Tripp - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

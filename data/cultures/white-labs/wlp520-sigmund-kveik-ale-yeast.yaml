@@ -1,0 +1,16 @@
+name: WLP520 Sigmund Kveik Ale Yeast
+product_id: WLP520
+type: kveik
+form: liquid
+attenuation: { min: 75, max: 83, unit: "%" }
+temperature: { min: 22, max: 37, unit: C }
+alcohol_tolerance: { min: 8, max: 12, unit: "%" }
+flocculation: medium high
+sta1: false
+notes: White Labs Vault strain. The page rates alcohol tolerance "Medium to High (8-12%)".
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=159&type=YEAST
+    title: WLP520 Sigmund Kveik Ale Yeast - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

@@ -1,0 +1,16 @@
+name: LalBrew CBC-1
+type: ale
+form: dry
+species: Saccharomyces cerevisiae
+description: Yeast for bottle and cask conditioning, also used for cider, mead and hard seltzer.
+temperature: { min: 20, max: 30, unit: C }
+alcohol_tolerance: { min: 12, max: 14, unit: "%" }
+flocculation: high
+dosage: { typical: 10, unit: g/hl }
+notes: Alcohol tolerance and dosage are for bottle and cask conditioning. For cider, mead and hard seltzer the page gives an alcohol tolerance of 18 % and dosages of 50-100 g/hl (cider, mead) and 100-250 g/hl (hard seltzer). The page gives no attenuation.
+sources:
+  - url: https://www.lallemandbrewing.com/en/global/products/lalbrew-cbc-1/
+    title: LalBrew CBC-1 - product page
+    publisher: Lallemand Brewing
+    retrieved: "2026-11-26"
+verified: true

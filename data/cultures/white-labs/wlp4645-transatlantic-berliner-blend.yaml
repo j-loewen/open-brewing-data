@@ -1,0 +1,15 @@
+name: WLP4645 Transatlantic Berliner Blend
+product_id: WLP4645
+type: mixed-culture
+form: liquid
+attenuation: { min: 85, max: 100, unit: "%" }
+temperature: { min: 19, max: 24, unit: C }
+alcohol_tolerance: { min: 8, max: 12, unit: "%" }
+flocculation: medium low
+notes: White Labs Vault strain. The page rates alcohol tolerance "Medium to High (8-12%)".
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=303&type=YEAST
+    title: WLP4645 Transatlantic Berliner Blend - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

@@ -1,0 +1,11 @@
+name: WLP669 Lactobacillus paracollinoides
+product_id: WLP669
+type: lacto
+form: liquid
+notes: White Labs Vault strain.
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=190&type=YEAST
+    title: WLP669 Lactobacillus paracollinoides - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

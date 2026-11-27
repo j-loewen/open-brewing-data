@@ -1,0 +1,15 @@
+name: WLP030 Thames Valley Ale Yeast
+product_id: WLP030
+type: ale
+form: liquid
+attenuation: { min: 72, max: 78, unit: "%" }
+alcohol_tolerance: { min: 10, max: 15, unit: "%" }
+flocculation: high
+sta1: false
+notes: White Labs Vault strain. The page rates alcohol tolerance "High (10-15%)".
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=120&type=YEAST
+    title: WLP030 Thames Valley Ale Yeast - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

@@ -1,0 +1,16 @@
+name: WLP017 Whitbread II Ale Yeast
+product_id: WLP017
+type: ale
+form: liquid
+attenuation: { min: 67, max: 73, unit: "%" }
+temperature: { min: 19, max: 21, unit: C }
+alcohol_tolerance: { min: 5, max: 10, unit: "%" }
+flocculation: high
+sta1: false
+notes: White Labs Vault strain. The page rates alcohol tolerance "Medium (5-10%)".
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=112&type=YEAST
+    title: WLP017 Whitbread II Ale Yeast - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

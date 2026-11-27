@@ -1,13 +1,19 @@
-name: 2001 Urquell Lager
-product_id: "2001"
+name: 2001 Pilsner Urquell H-Strain
+aliases:
+  - Wyeast 2001
+  - Wyeast 2001 Pilsner Urquell H-Strain
+product_id: 2001-PC
 type: lager
 form: liquid
-temperature: { min: 8.9, max: 14.4, unit: C }
-flocculation: medium
+species: Saccharomyces pastorianus
+attenuation: { min: 72, max: 76, unit: "%" }
+temperature: { min: 9, max: 13, unit: C }
+alcohol_tolerance: { max: 9, unit: "%" }
+flocculation: medium high
+notes: Wyeast Private Collection strain, released seasonally.
 sources:
-  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/yeasts.json
-    title: "common-beer-data: yeasts.json"
-    publisher: Wall Brew Co (MIT License)
-    document_version: f769eaca36a3
+  - url: https://wyeastlab.com/product/pilsner-urquell-h-strain/
+    title: 2001 Pilsner Urquell H-Strain - product page
+    publisher: Wyeast Laboratories
     retrieved: "2026-11-26"
-verified: false
+verified: true

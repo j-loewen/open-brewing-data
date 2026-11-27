@@ -1,0 +1,20 @@
+name: 2575 Kölsch II
+aliases:
+  - Wyeast 2575
+  - Wyeast 2575 Kölsch II
+product_id: 2575-PC
+type: ale
+form: liquid
+species: Saccharomyces cerevisiae
+attenuation: { min: 73, max: 77, unit: "%" }
+temperature: { min: 13, max: 21, unit: C }
+alcohol_tolerance: { max: 10, unit: "%" }
+flocculation: low
+pof: false
+notes: Wyeast Private Collection strain, released seasonally.
+sources:
+  - url: https://wyeastlab.com/product/klsch-ii/
+    title: 2575 Kölsch II - product page
+    publisher: Wyeast Laboratories
+    retrieved: "2026-11-26"
+verified: true

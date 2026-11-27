@@ -1,0 +1,19 @@
+name: 4946 Bold Red/High Alcohol
+aliases:
+  - Wyeast 4946
+  - Wyeast 4946 Bold Red/High Alcohol
+product_id: "4946"
+type: wine
+form: liquid
+species: Saccharomyces cerevisiae
+temperature: { min: 16, max: 29, unit: C }
+alcohol_tolerance: { max: 18, unit: "%" }
+flocculation: medium low
+pof: false
+notes: The page says it is available in the Activator System from June to October.
+sources:
+  - url: https://wyeastlab.com/product/bold-redhigh-alcohol/
+    title: 4946 Bold Red/High Alcohol - product page
+    publisher: Wyeast Laboratories
+    retrieved: "2026-11-26"
+verified: true

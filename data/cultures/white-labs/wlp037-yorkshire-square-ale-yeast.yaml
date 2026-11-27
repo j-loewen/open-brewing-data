@@ -2,12 +2,15 @@ name: WLP037 Yorkshire Square Ale Yeast
 product_id: WLP037
 type: ale
 form: liquid
-temperature: { min: 18.3, max: 20.6, unit: C }
+attenuation: { min: 68, max: 72, unit: "%" }
+temperature: { min: 18, max: 21, unit: C }
+alcohol_tolerance: { min: 5, max: 10, unit: "%" }
 flocculation: high
+sta1: false
+notes: White Labs Vault strain. The page rates alcohol tolerance "Medium (5-10%)".
 sources:
-  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/yeasts.json
-    title: "common-beer-data: yeasts.json"
-    publisher: Wall Brew Co (MIT License)
-    document_version: f769eaca36a3
+  - url: https://www.whitelabs.com/yeast-single?id=123&type=YEAST
+    title: WLP037 Yorkshire Square Ale Yeast - product page
+    publisher: White Labs
     retrieved: "2026-11-26"
-verified: false
+verified: true

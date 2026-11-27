@@ -1,0 +1,16 @@
+name: WLP4042 Hazy Daze Yeast Blend I
+product_id: WLP4042
+type: ale
+form: liquid
+attenuation: { min: 79, max: 83, unit: "%" }
+temperature: { min: 18, max: 21, unit: C }
+alcohol_tolerance: { min: 8, max: 12, unit: "%" }
+flocculation: medium low
+sta1: false
+notes: White Labs Vault strain. The page rates alcohol tolerance "Medium to High (8-12%)".
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=309&type=YEAST
+    title: WLP4042 Hazy Daze Yeast Blend I - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

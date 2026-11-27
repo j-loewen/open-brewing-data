@@ -1,0 +1,15 @@
+name: WLP603 Torulaspora delbrueckii
+product_id: WLP603
+type: other
+form: liquid
+attenuation: { min: 20, max: 20, unit: "%" }
+temperature: { min: 19, max: 23, unit: C }
+flocculation: medium low
+sta1: false
+notes: White Labs Vault strain.
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=176&type=YEAST
+    title: WLP603 Torulaspora delbrueckii - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

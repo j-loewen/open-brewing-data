@@ -1,0 +1,13 @@
+name: WLP672 Lactobacillus brevis
+product_id: WLP672
+type: lacto
+form: liquid
+temperature: { min: 21, max: 42, unit: C }
+flocculation: low
+notes: The page gives alcohol tolerance as "Varies".
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=192&type=YEAST
+    title: WLP672 Lactobacillus brevis - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

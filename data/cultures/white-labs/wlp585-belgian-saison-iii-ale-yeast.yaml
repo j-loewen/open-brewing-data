@@ -1,0 +1,16 @@
+name: WLP585 Belgian Saison III Ale Yeast
+product_id: WLP585
+type: ale
+form: liquid
+attenuation: { min: 78, max: 85, unit: "%" }
+temperature: { min: 20, max: 30, unit: C }
+alcohol_tolerance: { min: 5, max: 10, unit: "%" }
+flocculation: medium high
+sta1: true
+notes: White Labs Vault strain. The page rates alcohol tolerance "Medium (5-10%)".
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=173&type=YEAST
+    title: WLP585 Belgian Saison III Ale Yeast - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

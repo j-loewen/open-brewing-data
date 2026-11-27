@@ -1,0 +1,20 @@
+name: 1581 Belgian Stout
+aliases:
+  - Wyeast 1581
+  - Wyeast 1581 Belgian Stout
+product_id: 1581-PC
+type: ale
+form: liquid
+species: Saccharomyces cerevisiae
+attenuation: { min: 70, max: 85, unit: "%" }
+temperature: { min: 18, max: 24, unit: C }
+alcohol_tolerance: { max: 12, unit: "%" }
+flocculation: medium
+pof: true
+notes: Wyeast Private Collection strain, released seasonally.
+sources:
+  - url: https://wyeastlab.com/product/belgian-stout/
+    title: 1581 Belgian Stout - product page
+    publisher: Wyeast Laboratories
+    retrieved: "2026-11-26"
+verified: true

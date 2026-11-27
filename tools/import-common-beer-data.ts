@@ -115,9 +115,21 @@ function resolveVariety(name: string): string | undefined {
   if (varietySlugs.has(`${slug}-us`)) return `${slug}-us`;
   return undefined;
 }
+/** Lowercase names and aliases of existing varieties -> slug, so renamed varieties are not recreated. */
+const knownHopNames = new Map<string, string>();
+const hopDir = path.join(DATA_DIR, "hops", "varieties");
+for (const f of fs.existsSync(hopDir) ? fs.readdirSync(hopDir).filter((x) => x.endsWith(".yaml")) : []) {
+  const data = parse(fs.readFileSync(path.join(hopDir, f), "utf8")) as { name?: string; aliases?: string[] };
+  for (const n of [data?.name, ...(data?.aliases ?? [])]) if (n) knownHopNames.set(n.toLowerCase(), f.slice(0, -".yaml".length));
+}
 for (const h of hops) {
   const name = String(h.name);
   const self = slugify(name);
+  const knownAs = knownHopNames.get(name.toLowerCase());
+  if (knownAs && knownAs !== self) {
+    notes.push(`Skipped hop ${name}: covered by data/hops/varieties/${knownAs}.yaml`);
+    continue;
+  }
   const subs: string[] = [];
   const unresolved: string[] = [];
   for (const raw of String(h.substitutes ?? "").split(",").map((s) => s.trim()).filter(Boolean)) {
@@ -153,14 +165,21 @@ const LABS: Record<string, string> = {
   "DCL/Fermentis": "fermentis",
   Lallemand: "lallemand",
 };
-/** product_id (lowercase) -> file slug, for files already in data/cultures/<group>. */
+/** Wyeast marks Private Collection strains with "-PC"; upstream does not. */
+const productKey = (id: string) => id.toLowerCase().replace(/-pc$/, "");
+/**
+ * product_id (normalised with productKey) and lowercase name/aliases -> file slug, for files already
+ * in data/cultures/<group>. Names and aliases catch products whose id changed since the import.
+ */
 function existingProductIds(group: string): Map<string, string> {
   const dir = path.join(DATA_DIR, "cultures", group);
   const ids = new Map<string, string>();
   if (!fs.existsSync(dir)) return ids;
   for (const f of fs.readdirSync(dir).filter((x) => x.endsWith(".yaml"))) {
-    const data = parse(fs.readFileSync(path.join(dir, f), "utf8")) as { product_id?: string };
-    if (data?.product_id) ids.set(data.product_id.toLowerCase(), f.slice(0, -".yaml".length));
+    const data = parse(fs.readFileSync(path.join(dir, f), "utf8")) as { product_id?: string; name?: string; aliases?: string[] };
+    const slug = f.slice(0, -".yaml".length);
+    if (data?.product_id) ids.set(productKey(data.product_id), slug);
+    for (const n of [data?.name, ...(data?.aliases ?? [])]) if (n) ids.set(`name:${n.toLowerCase()}`, slug);
   }
   return ids;
 }
@@ -182,7 +201,8 @@ for (const y of yeasts) {
     productId = undefined;
   }
   // A different file (e.g. a hand-checked entry) already covers this product.
-  const existingSlug = productId ? existingIdsByLab.get(lab)!.get(productId.toLowerCase()) : undefined;
+  const known = existingIdsByLab.get(lab)!;
+  const existingSlug = (productId ? known.get(productKey(productId)) : undefined) ?? known.get(`name:${String(y.name).toLowerCase()}`);
   if (existingSlug && existingSlug !== slugify(String(y.name))) {
     notes.push(`Skipped ${lab} ${productId}: covered by data/cultures/${lab}/${existingSlug}.yaml`);
     continue;

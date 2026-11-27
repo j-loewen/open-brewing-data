@@ -1,0 +1,16 @@
+name: WLP079 Suava Ale Yeast
+product_id: WLP079
+type: ale
+form: liquid
+attenuation: { min: 72, max: 82, unit: "%" }
+temperature: { min: 24, max: 30, unit: C }
+alcohol_tolerance: { min: 8, max: 12, unit: "%" }
+flocculation: low
+sta1: false
+notes: The page rates alcohol tolerance "Medium to High (8-12%)".
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=371&type=YEAST
+    title: WLP079 Suava Ale Yeast - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

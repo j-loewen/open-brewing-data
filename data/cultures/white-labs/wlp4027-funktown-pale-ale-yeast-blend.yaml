@@ -1,0 +1,16 @@
+name: WLP4027 Funktown Pale Ale Yeast Blend
+product_id: WLP4027
+type: ale
+form: liquid
+attenuation: { min: 78, max: 85, unit: "%" }
+temperature: { min: 20, max: 23, unit: C }
+alcohol_tolerance: { min: 8, max: 12, unit: "%" }
+flocculation: medium low
+sta1: true
+notes: White Labs Vault strain. The page rates alcohol tolerance "Medium to High (8-12%)".
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=308&type=YEAST
+    title: WLP4027 Funktown Pale Ale Yeast Blend - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

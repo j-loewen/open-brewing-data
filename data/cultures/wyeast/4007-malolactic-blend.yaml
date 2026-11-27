@@ -1,0 +1,17 @@
+name: 4007 Malolactic Blend
+aliases:
+  - Wyeast 4007
+  - Wyeast 4007 Malolactic Blend
+product_id: "4007"
+type: malolactic
+form: liquid
+species: Oenococcus oeni blend
+temperature: { min: 13, max: 35, unit: C }
+alcohol_tolerance: { min: 12, max: 18, unit: "%" }
+notes: The page gives flocculation as "Low - High".
+sources:
+  - url: https://wyeastlab.com/product/malolactic-blend/
+    title: 4007 Malolactic Blend - product page
+    publisher: Wyeast Laboratories
+    retrieved: "2026-11-26"
+verified: true

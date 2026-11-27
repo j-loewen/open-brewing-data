@@ -1,13 +1,19 @@
-name: 1214 Belgian Ale Yeast
+name: 1214 Belgian Abbey Style Ale
+aliases:
+  - Wyeast 1214
+  - Wyeast 1214 Belgian Abbey Style Ale
 product_id: "1214"
 type: ale
 form: liquid
-temperature: { min: 14.4, max: 20, unit: C }
-flocculation: medium
+species: Saccharomyces cerevisiae
+attenuation: { min: 74, max: 78, unit: "%" }
+temperature: { min: 20, max: 26, unit: C }
+alcohol_tolerance: { max: 12, unit: "%" }
+flocculation: medium low
+pof: true
 sources:
-  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/yeasts.json
-    title: "common-beer-data: yeasts.json"
-    publisher: Wall Brew Co (MIT License)
-    document_version: f769eaca36a3
+  - url: https://wyeastlab.com/product/belgian-abbey-style-ale/
+    title: 1214 Belgian Abbey Style Ale - product page
+    publisher: Wyeast Laboratories
     retrieved: "2026-11-26"
-verified: false
+verified: true

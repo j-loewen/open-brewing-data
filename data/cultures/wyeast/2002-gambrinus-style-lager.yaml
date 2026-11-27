@@ -1,0 +1,19 @@
+name: 2002 Gambrinus Style Lager
+aliases:
+  - Wyeast 2002
+  - Wyeast 2002 Gambrinus Style Lager
+product_id: 2002-PC
+type: lager
+form: liquid
+species: Saccharomyces pastorianus
+attenuation: { min: 71, max: 75, unit: "%" }
+temperature: { min: 8, max: 13, unit: C }
+alcohol_tolerance: { max: 9, unit: "%" }
+flocculation: medium high
+notes: Wyeast Private Collection strain, released seasonally.
+sources:
+  - url: https://wyeastlab.com/product/gambrinus-style-lager/
+    title: 2002 Gambrinus Style Lager - product page
+    publisher: Wyeast Laboratories
+    retrieved: "2026-11-26"
+verified: true

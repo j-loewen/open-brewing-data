@@ -1,13 +1,16 @@
 name: WLP670 American Farmhouse Blend
 product_id: WLP670
-type: ale
+type: mixed-culture
 form: liquid
-temperature: { min: 20, max: 22.2, unit: C }
+attenuation: { min: 75, max: 82, unit: "%" }
+temperature: { min: 20, max: 22, unit: C }
+alcohol_tolerance: { min: 5, max: 10, unit: "%" }
 flocculation: medium
+sta1: true
+notes: The page rates alcohol tolerance "Medium (5-10%)".
 sources:
-  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/yeasts.json
-    title: "common-beer-data: yeasts.json"
-    publisher: Wall Brew Co (MIT License)
-    document_version: f769eaca36a3
+  - url: https://www.whitelabs.com/yeast-single?id=191&type=YEAST
+    title: WLP670 American Farmhouse Blend - product page
+    publisher: White Labs
     retrieved: "2026-11-26"
-verified: false
+verified: true

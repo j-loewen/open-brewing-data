@@ -1,0 +1,14 @@
+name: WLP686 Zygosaccharomyces lentus
+product_id: WLP686
+type: other
+form: liquid
+temperature: { min: 20, max: 24, unit: C }
+flocculation: low
+sta1: false
+notes: White Labs Vault strain. The page gives no attenuation.
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=197&type=YEAST
+    title: WLP686 Zygosaccharomyces lentus - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

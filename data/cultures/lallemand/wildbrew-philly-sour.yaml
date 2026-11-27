@@ -1,0 +1,17 @@
+name: WildBrew Philly Sour
+type: other
+form: dry
+species: Lachancea spp.
+description: Non-Saccharomyces yeast that produces lactic acid and alcohol, for sour beers.
+attenuation: { min: 74, max: 82, unit: "%" }
+temperature: { min: 20, max: 30, unit: C }
+alcohol_tolerance: { max: 9, unit: "%" }
+flocculation: high
+dosage: { min: 50, max: 100, unit: g/hl }
+notes: For worts above 14 °P the page gives 100-150 g/hl.
+sources:
+  - url: https://www.lallemandbrewing.com/en/global/products/wildbrew-philly-sour/
+    title: WildBrew Philly Sour - product page
+    publisher: Lallemand Brewing
+    retrieved: "2026-11-26"
+verified: true

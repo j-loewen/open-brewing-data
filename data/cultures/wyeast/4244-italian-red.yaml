@@ -1,0 +1,19 @@
+name: 4244 Italian Red
+aliases:
+  - Wyeast 4244
+  - Wyeast 4244 Italian Red
+product_id: "4244"
+type: wine
+form: liquid
+species: Saccharomyces cerevisiae
+temperature: { min: 13, max: 24, unit: C }
+alcohol_tolerance: { max: 14, unit: "%" }
+flocculation: medium
+pof: true
+notes: The page says it is available in the Activator System from June to October.
+sources:
+  - url: https://wyeastlab.com/product/italian-red/
+    title: 4244 Italian Red - product page
+    publisher: Wyeast Laboratories
+    retrieved: "2026-11-26"
+verified: true

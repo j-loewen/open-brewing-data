@@ -1,0 +1,16 @@
+name: LalBrew Diamond
+type: lager
+form: dry
+species: Saccharomyces pastorianus
+description: German lager yeast.
+attenuation: { min: 77, max: 83, unit: "%" }
+temperature: { min: 10, max: 15, unit: C }
+alcohol_tolerance: { max: 13, unit: "%" }
+flocculation: high
+dosage: { min: 100, max: 200, unit: g/hl }
+sources:
+  - url: https://www.lallemandbrewing.com/en/global/products/diamond-lager-yeast/
+    title: LalBrew Diamond - product page
+    publisher: Lallemand Brewing
+    retrieved: "2026-11-26"
+verified: true

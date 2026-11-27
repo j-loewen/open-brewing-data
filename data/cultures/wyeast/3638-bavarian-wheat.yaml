@@ -1,13 +1,19 @@
 name: 3638 Bavarian Wheat
+aliases:
+  - Wyeast 3638
+  - Wyeast 3638 Bavarian Wheat
 product_id: "3638"
 type: wheat
 form: liquid
-temperature: { min: 17.8, max: 23.9, unit: C }
+species: Saccharomyces cerevisiae
+attenuation: { min: 70, max: 76, unit: "%" }
+temperature: { min: 18, max: 24, unit: C }
+alcohol_tolerance: { max: 10, unit: "%" }
 flocculation: low
+pof: true
 sources:
-  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/yeasts.json
-    title: "common-beer-data: yeasts.json"
-    publisher: Wall Brew Co (MIT License)
-    document_version: f769eaca36a3
+  - url: https://wyeastlab.com/product/bavarian-wheat/
+    title: 3638 Bavarian Wheat - product page
+    publisher: Wyeast Laboratories
     retrieved: "2026-11-26"
-verified: false
+verified: true

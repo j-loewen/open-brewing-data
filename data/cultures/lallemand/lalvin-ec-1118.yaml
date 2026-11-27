@@ -1,13 +1,16 @@
-name: EC-1118 Lalvin
+name: Lalvin EC-1118
+aliases:
+  - EC-1118 Lalvin
 product_id: EC-1118
-type: wine
+type: champagne
 form: dry
-temperature: { min: 7.2, max: 35, unit: C }
-flocculation: high
+description: Neutral, robust yeast for sparkling wine, mead and cider.
+temperature: { min: 10, max: 30, unit: C }
+alcohol_tolerance: { max: 18, unit: "%" }
+dosage: { min: 0.2, max: 0.4, unit: g/l }
 sources:
-  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/yeasts.json
-    title: "common-beer-data: yeasts.json"
-    publisher: Wall Brew Co (MIT License)
-    document_version: f769eaca36a3
+  - url: https://www.lallemandbrewing.com/en/united-states/products/lalvin-ec-1118/
+    title: Lalvin EC-1118 - product page
+    publisher: Lallemand Brewing
     retrieved: "2026-11-26"
-verified: false
+verified: true

@@ -1,0 +1,16 @@
+name: LalBrew Farmhouse
+type: ale
+form: dry
+species: Saccharomyces cerevisiae
+description: Farmhouse ale yeast with clove and pepper notes.
+attenuation: { min: 78, max: 84, unit: "%" }
+temperature: { min: 22, max: 30, unit: C }
+alcohol_tolerance: { max: 13, unit: "%" }
+flocculation: low
+dosage: { min: 50, max: 100, unit: g/hl }
+sources:
+  - url: https://www.lallemandbrewing.com/en/global/products/lalbrew-farmhouse/
+    title: LalBrew Farmhouse - product page
+    publisher: Lallemand Brewing
+    retrieved: "2026-11-26"
+verified: true

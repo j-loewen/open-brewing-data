@@ -1,0 +1,19 @@
+name: 4028 Red
+aliases:
+  - Wyeast 4028
+  - Wyeast 4028 Red
+product_id: "4028"
+type: wine
+form: liquid
+species: Saccharomyces cerevisiae
+temperature: { min: 13, max: 32, unit: C }
+alcohol_tolerance: { max: 14, unit: "%" }
+flocculation: medium low
+pof: true
+notes: The page says it is available in the Activator System from June to October.
+sources:
+  - url: https://wyeastlab.com/product/red/
+    title: 4028 Red - product page
+    publisher: Wyeast Laboratories
+    retrieved: "2026-11-26"
+verified: true

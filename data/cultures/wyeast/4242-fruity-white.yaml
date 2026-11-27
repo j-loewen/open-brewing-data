@@ -1,0 +1,18 @@
+name: 4242 Fruity White
+aliases:
+  - Wyeast 4242
+  - Wyeast 4242 Fruity White
+product_id: "4242"
+type: wine
+form: liquid
+species: Saccharomyces cerevisiae
+temperature: { min: 13, max: 24, unit: C }
+alcohol_tolerance: { max: 12, unit: "%" }
+flocculation: medium
+pof: true
+sources:
+  - url: https://wyeastlab.com/product/fruity-white/
+    title: 4242 Fruity White - product page
+    publisher: Wyeast Laboratories
+    retrieved: "2026-11-26"
+verified: true

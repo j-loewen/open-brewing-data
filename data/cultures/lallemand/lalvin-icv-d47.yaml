@@ -1,13 +1,18 @@
-name: D-47 Lalvin
-product_id: D-47
+name: Lalvin ICV-D47
+aliases:
+  - D-47 Lalvin
+  - Lalvin D47
+product_id: ICV-D47
 type: wine
 form: dry
-temperature: { min: 10, max: 30, unit: C }
-flocculation: high
+species: Saccharomyces cerevisiae
+description: Wine yeast for full-bodied white and rosé wines.
+temperature: { min: 15, max: 30, unit: C }
+alcohol_tolerance: { max: 15, unit: "%" }
+dosage: { min: 0.2, max: 0.4, unit: g/l }
 sources:
-  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/yeasts.json
-    title: "common-beer-data: yeasts.json"
-    publisher: Wall Brew Co (MIT License)
-    document_version: f769eaca36a3
+  - url: https://www.lallemandbrewing.com/en/united-states/products/lalvin-icv-d47/
+    title: Lalvin ICV-D47 - product page
+    publisher: Lallemand Brewing
     retrieved: "2026-11-26"
-verified: false
+verified: true

@@ -1,0 +1,18 @@
+name: 1469 West Yorkshire Ale
+aliases:
+  - Wyeast 1469
+  - Wyeast 1469 West Yorkshire Ale
+product_id: "1469"
+type: ale
+form: liquid
+species: Saccharomyces cerevisiae
+attenuation: { min: 67, max: 71, unit: "%" }
+temperature: { min: 18, max: 22, unit: C }
+alcohol_tolerance: { max: 9, unit: "%" }
+flocculation: high
+sources:
+  - url: https://wyeastlab.com/product/west-yorkshire-ale/
+    title: 1469 West Yorkshire Ale - product page
+    publisher: Wyeast Laboratories
+    retrieved: "2026-11-26"
+verified: true

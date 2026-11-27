@@ -1,0 +1,13 @@
+name: WLP661 Pediococcus damnosus
+product_id: WLP661
+type: pedio
+form: liquid
+temperature: { min: 21, max: 24, unit: C }
+flocculation: low
+notes: The page gives alcohol tolerance as "Varies".
+sources:
+  - url: https://www.whitelabs.com/yeast-single?id=188&type=YEAST
+    title: WLP661 Pediococcus damnosus - product page
+    publisher: White Labs
+    retrieved: "2026-11-26"
+verified: true

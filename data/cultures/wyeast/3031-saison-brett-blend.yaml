@@ -1,0 +1,19 @@
+name: 3031 Saison-Brett Blend
+aliases:
+  - Wyeast 3031
+  - Wyeast 3031 Saison-Brett Blend
+product_id: 3031-PC
+type: mixed-culture
+form: liquid
+species: Saccharomyces cerevisiae var. diastaticus, Brettanomyces
+attenuation: { min: 80, max: 90, unit: "%" }
+temperature: { min: 18, max: 27, unit: C }
+alcohol_tolerance: { max: 12, unit: "%" }
+flocculation: low
+notes: Wyeast Private Collection strain, released seasonally.
+sources:
+  - url: https://wyeastlab.com/product/saison-brett-blend/
+    title: 3031 Saison-Brett Blend - product page
+    publisher: Wyeast Laboratories
+    retrieved: "2026-11-26"
+verified: true

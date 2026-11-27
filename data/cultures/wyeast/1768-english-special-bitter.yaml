@@ -1,0 +1,19 @@
+name: 1768 English Special Bitter
+aliases:
+  - Wyeast 1768
+  - Wyeast 1768 English Special Bitter
+product_id: 1768-PC
+type: ale
+form: liquid
+species: Saccharomyces cerevisiae
+attenuation: { min: 68, max: 72, unit: "%" }
+temperature: { min: 18, max: 22, unit: C }
+alcohol_tolerance: { max: 9, unit: "%" }
+flocculation: high
+notes: Wyeast Private Collection strain, released seasonally.
+sources:
+  - url: https://wyeastlab.com/product/english-special-bitter/
+    title: 1768 English Special Bitter - product page
+    publisher: Wyeast Laboratories
+    retrieved: "2026-11-26"
+verified: true
