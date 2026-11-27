@@ -7,18 +7,20 @@ such as *Weyermann CARAMUNICH Type 3* or *Fermentis SafAle US-05*, and not just 
 "Caramunich" or "American ale yeast". **Every entry lists its sources.** Each product links
 to a generic entry, so apps can suggest substitutes.
 
-| Type | Folder | Entries (v0.1.0) |
-|---|---|---|
-| Fermentables | `data/fermentables/<generic\|producer>/` | 103 |
-| Hops | `data/hops/<varieties\|producer>/` | 54 |
-| Yeasts & bacteria | `data/cultures/<producer>/` | 188 |
-| Misc. ingredients | `data/miscs/<generic\|producer>/` | 0 |
-| Water profiles | `data/waters/<collection>/` | 8 |
-| Styles | `data/styles/<style-guide>/` | 115 |
-| Producers | `data/producers/` | 8 |
+| Type | Folder | Entries (v1.0.0) | Verified |
+|---|---|---|---|
+| Fermentables | `data/fermentables/<generic\|producer>/` | 559 | 458 |
+| Hops | `data/hops/<varieties\|producer>/` | 180 | 169 |
+| Yeasts & bacteria | `data/cultures/<producer>/` | 561 | 519 |
+| Misc. ingredients | `data/miscs/<generic\|producer>/` | 14 | 14 |
+| Water profiles | `data/waters/<collection>/` | 8 | 8 |
+| Styles | `data/styles/<style-guide>/` | 115 | 3 |
+| Producers | `data/producers/` | 23 | – |
 
-Most entries were imported from [common-beer-data](https://github.com/Wall-Brew-Co/common-beer-data)
-and are marked `verified: false` until someone checks them against a primary source.
+*Verified* entries were checked against a primary source (a producer's spec sheet or product page,
+a breeder, or the style guide itself). The rest were imported from
+[common-beer-data](https://github.com/Wall-Brew-Co/common-beer-data) and are marked
+`verified: false` until someone checks them. This includes all BJCP 2015 styles.
 Contributions are very welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Using the data
