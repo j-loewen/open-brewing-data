@@ -5,6 +5,8 @@ new entries → minor, corrections → patch, renamed/removed fields or changed 
 
 ## [Unreleased]
 
+## [1.2.0] - 2026-11-27
+
 ### Added
 
 - Eight BJCP 2015 sub-styles from bjcp.org: the six 21B Specialty IPA variants (Belgian, Black,
