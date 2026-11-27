@@ -1,10 +1,10 @@
 name: California Common
 code: 19B
-category: Amber And Brown American Beer
+category: Amber and Brown American Beer
 category_number: 19
 style_letter: B
 type: beer
-fermentation: ale
+fermentation: lager
 original_gravity: { min: 1.048, max: 1.054, unit: sg }
 final_gravity: { min: 1.011, max: 1.014, unit: sg }
 bitterness: { min: 30, max: 45, unit: IBUs }
@@ -12,14 +12,14 @@ color: { min: 10, max: 14, unit: SRM }
 abv: { min: 4.5, max: 5.5, unit: "%" }
 carbonation: { min: 2.2, max: 2.7, unit: vols }
 notes: Carbonation is the How to Brew range for the family "European lagers"; assigning this style to that family is this project's choice (see docs/SOURCING.md).
+tags: [amber-color, amber-lager-family, bitter, bottom-fermented, hoppy, north-america, standard-strength, traditional-style]
 sources:
-  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/styles.json
-    title: "common-beer-data: styles.json"
-    publisher: Wall Brew Co (MIT License)
-    document_version: f769eaca36a3
-    retrieved: "2026-11-26"
+  - url: https://www.bjcp.org/style/2015/19/19B/california-common/
+    title: "BJCP 2015: 19B California Common"
+    publisher: Beer Judge Certification Program
+    retrieved: "2026-11-27"
   - url: https://howtobrew.com/section-1/chapter-11/
     title: "How to Brew, Chapter 11: Priming and Bottling"
     publisher: John Palmer
     retrieved: "2026-11-26"
-verified: false
+verified: true

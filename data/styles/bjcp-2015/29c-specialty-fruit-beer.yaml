@@ -4,16 +4,10 @@ category: Fruit Beer
 category_number: 29
 style_letter: C
 type: beer
-fermentation: mixed
-original_gravity: { min: 1.076, max: 1.12, unit: sg }
-final_gravity: { min: 1.016, max: 1.02, unit: sg }
-bitterness: { min: 7, max: 15, unit: IBUs }
-color: { min: 4, max: 22, unit: SRM }
-abv: { min: 7, max: 11, unit: "%" }
+tags: [fruit, specialty-beer]
 sources:
-  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/styles.json
-    title: "common-beer-data: styles.json"
-    publisher: Wall Brew Co (MIT License)
-    document_version: f769eaca36a3
-    retrieved: "2026-11-26"
-verified: false
+  - url: https://www.bjcp.org/style/2015/29/29C/specialty-fruit-beer/
+    title: "BJCP 2015: 29C Specialty Fruit Beer"
+    publisher: Beer Judge Certification Program
+    retrieved: "2026-11-27"
+verified: true

@@ -1,0 +1,25 @@
+name: "Kellerbier: Amber Kellerbier"
+code: 7C
+category: Amber Bitter European Beer
+category_number: 7
+style_letter: C
+type: beer
+fermentation: lager
+original_gravity: { min: 1.048, max: 1.054, unit: sg }
+final_gravity: { min: 1.012, max: 1.016, unit: sg }
+bitterness: { min: 25, max: 40, unit: IBUs }
+color: { min: 7, max: 17, unit: SRM }
+abv: { min: 4.8, max: 5.4, unit: "%" }
+carbonation: { min: 2.2, max: 2.7, unit: vols }
+notes: Carbonation is the How to Brew range for the family "European lagers"; assigning this style to that family is this project's choice (see docs/SOURCING.md).
+tags: [amber-color, amber-lager-family, balanced, bottom-fermented, central-europe, standard-strength, traditional-style]
+sources:
+  - url: https://www.bjcp.org/style/2015/7/7C/kellerbier-amber-kellerbier/
+    title: "BJCP 2015: 7C Kellerbier: Amber Kellerbier"
+    publisher: Beer Judge Certification Program
+    retrieved: "2026-11-27"
+  - url: https://howtobrew.com/section-1/chapter-11/
+    title: "How to Brew, Chapter 11: Priming and Bottling"
+    publisher: John Palmer
+    retrieved: "2026-11-26"
+verified: true

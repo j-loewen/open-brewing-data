@@ -4,7 +4,6 @@ category: Standard American Beer
 category_number: 1
 style_letter: C
 type: beer
-fermentation: ale
 original_gravity: { min: 1.042, max: 1.055, unit: sg }
 final_gravity: { min: 1.006, max: 1.012, unit: sg }
 bitterness: { min: 8, max: 20, unit: IBUs }
@@ -12,14 +11,14 @@ color: { min: 2.5, max: 5, unit: SRM }
 abv: { min: 4.2, max: 5.6, unit: "%" }
 carbonation: { min: 2.2, max: 2.7, unit: vols }
 notes: Carbonation is the How to Brew range for the family "American ales"; assigning this style to that family is this project's choice (see docs/SOURCING.md).
+tags: [any-fermentation, balanced, north-america, pale-ale-family, pale-color, standard-strength, traditional-style]
 sources:
-  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/styles.json
-    title: "common-beer-data: styles.json"
-    publisher: Wall Brew Co (MIT License)
-    document_version: f769eaca36a3
-    retrieved: "2026-11-26"
+  - url: https://www.bjcp.org/style/2015/1/1C/cream-ale/
+    title: "BJCP 2015: 1C Cream Ale"
+    publisher: Beer Judge Certification Program
+    retrieved: "2026-11-27"
   - url: https://howtobrew.com/section-1/chapter-11/
     title: "How to Brew, Chapter 11: Priming and Bottling"
     publisher: John Palmer
     retrieved: "2026-11-26"
-verified: false
+verified: true

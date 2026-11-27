@@ -14,13 +14,13 @@ to a generic entry, so apps can suggest substitutes.
 | Yeasts & bacteria | `data/cultures/<producer>/` | 561 | 519 |
 | Misc. ingredients | `data/miscs/<generic\|producer>/` | 14 | 14 |
 | Water profiles | `data/waters/<collection>/` | 8 | 8 |
-| Styles | `data/styles/<style-guide>/` | 235 | 123 |
+| Styles | `data/styles/<style-guide>/` | 243 | 243 |
 | Producers | `data/producers/` | 23 | – |
 
 *Verified* entries were checked against a primary source (a producer's spec sheet or product page,
 a breeder, or the style guide itself). The rest were imported from
 [common-beer-data](https://github.com/Wall-Brew-Co/common-beer-data) and are marked
-`verified: false` until someone checks them. This includes all BJCP 2015 styles.
+`verified: false` until someone checks them.
 Contributions are very welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Using the data

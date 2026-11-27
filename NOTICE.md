@@ -36,9 +36,9 @@ Entries whose source is `common-beer-data` were imported from
 
 ### BJCP Style Guidelines
 
-Style names, codes, categories, vital statistics and style attributes in `data/styles/bjcp-2021/`
-are taken from the BJCP 2021 Beer Style Guidelines, Copyright 2021, Beer Judge Certification
-Program, Inc. The style descriptions are not included. The most current guidelines are available
+Style names, codes, categories, vital statistics and style attributes in `data/styles/bjcp-2015/`
+and `data/styles/bjcp-2021/` are taken from the BJCP 2015 and 2021 Beer Style Guidelines,
+Copyright 2015 and 2021, Beer Judge Certification Program, Inc. The style descriptions are not included. The most current guidelines are available
 at [www.bjcp.org](https://www.bjcp.org/).
 
 ### BeerJSON

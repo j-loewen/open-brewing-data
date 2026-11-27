@@ -5,6 +5,27 @@ new entries → minor, corrections → patch, renamed/removed fields or changed 
 
 ## [Unreleased]
 
+### Added
+
+- Eight BJCP 2015 sub-styles from bjcp.org: the six 21B Specialty IPA variants (Belgian, Black,
+  Brown, Red, Rye and White IPA) and 7C Pale and Amber Kellerbier, as separate entries sharing the
+  code (as for BJCP 2021).
+
+### Fixed
+
+- All 112 BJCP 2015 styles were checked against bjcp.org, take their values and style attributes
+  from there and are now verified. Previously they came from common-beer-data.
+  - Categories 28–34 had Sahti's vital statistics (OG 1.076–1.120, 7–11 % ABV); BJCP gives none,
+    as they vary with the base style. 21B Specialty IPA and 7C Kellerbier no longer carry the
+    values of one variant; those are in the new sub-style entries.
+  - The historical beers are `27A` with names like "Historical Beer: Sahti", as on bjcp.org. Their
+    ids (`styles/bjcp-2015/27b-kentucky-common` to `27i-sahti`) are unchanged.
+  - Saison stores the standard-strength version (5–7 % ABV), with the other versions in `notes`.
+  - `fermentation` follows the BJCP style attributes as for BJCP 2021: Lambic, Gueuze and Fruit
+    Lambic are `mixed`, Altbier and Weizenbock `ale`, California Common `lager`. Styles tagged
+    `any-fermentation` and the specialty styles have none.
+- CellarScience culture names no longer start with "CellarScience" (e.g. "PRIME").
+
 ## [1.1.0] - 2026-11-26
 
 ### Added

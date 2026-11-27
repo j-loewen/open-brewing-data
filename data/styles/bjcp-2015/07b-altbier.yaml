@@ -4,7 +4,7 @@ category: Amber Bitter European Beer
 category_number: 7
 style_letter: B
 type: beer
-fermentation: lager
+fermentation: ale
 original_gravity: { min: 1.044, max: 1.052, unit: sg }
 final_gravity: { min: 1.008, max: 1.014, unit: sg }
 bitterness: { min: 25, max: 50, unit: IBUs }
@@ -12,14 +12,14 @@ color: { min: 11, max: 17, unit: SRM }
 abv: { min: 4.3, max: 5.5, unit: "%" }
 carbonation: { min: 2.2, max: 2.7, unit: vols }
 notes: Carbonation is the How to Brew range for the family "European lagers"; assigning this style to that family is this project's choice (see docs/SOURCING.md).
+tags: [amber-ale-family, amber-color, bitter, central-europe, lagered, standard-strength, top-fermented, traditional-style]
 sources:
-  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/styles.json
-    title: "common-beer-data: styles.json"
-    publisher: Wall Brew Co (MIT License)
-    document_version: f769eaca36a3
-    retrieved: "2026-11-26"
+  - url: https://www.bjcp.org/style/2015/7/7B/altbier/
+    title: "BJCP 2015: 7B Altbier"
+    publisher: Beer Judge Certification Program
+    retrieved: "2026-11-27"
   - url: https://howtobrew.com/section-1/chapter-11/
     title: "How to Brew, Chapter 11: Priming and Bottling"
     publisher: John Palmer
     retrieved: "2026-11-26"
-verified: false
+verified: true

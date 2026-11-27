@@ -5,21 +5,21 @@ category_number: 3
 style_letter: C
 type: beer
 fermentation: lager
-original_gravity: { min: 1.044, max: 1.06, unit: sg }
+original_gravity: { min: 1.044, max: 1.060, unit: sg }
 final_gravity: { min: 1.013, max: 1.017, unit: sg }
 bitterness: { min: 20, max: 35, unit: IBUs }
 color: { min: 10, max: 16, unit: SRM }
 abv: { min: 4.4, max: 5.8, unit: "%" }
 carbonation: { min: 2.2, max: 2.7, unit: vols }
 notes: Carbonation is the How to Brew range for the family "European lagers"; assigning this style to that family is this project's choice (see docs/SOURCING.md).
+tags: [amber-color, amber-lager-family, balanced, bottom-fermented, central-europe, lagered, standard-strength, traditional-style]
 sources:
-  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/styles.json
-    title: "common-beer-data: styles.json"
-    publisher: Wall Brew Co (MIT License)
-    document_version: f769eaca36a3
-    retrieved: "2026-11-26"
+  - url: https://www.bjcp.org/style/2015/3/3C/czech-amber-lager/
+    title: "BJCP 2015: 3C Czech Amber Lager"
+    publisher: Beer Judge Certification Program
+    retrieved: "2026-11-27"
   - url: https://howtobrew.com/section-1/chapter-11/
     title: "How to Brew, Chapter 11: Priming and Bottling"
     publisher: John Palmer
     retrieved: "2026-11-26"
-verified: false
+verified: true

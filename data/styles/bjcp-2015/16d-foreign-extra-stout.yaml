@@ -6,20 +6,20 @@ style_letter: D
 type: beer
 fermentation: ale
 original_gravity: { min: 1.056, max: 1.075, unit: sg }
-final_gravity: { min: 1.01, max: 1.018, unit: sg }
+final_gravity: { min: 1.010, max: 1.018, unit: sg }
 bitterness: { min: 50, max: 70, unit: IBUs }
 color: { min: 30, max: 40, unit: SRM }
 abv: { min: 6.3, max: 8, unit: "%" }
 carbonation: { min: 1.7, max: 2.3, unit: vols }
 notes: Carbonation is the How to Brew range for the family "Porter, Stout"; assigning this style to that family is this project's choice (see docs/SOURCING.md).
+tags: [balanced, british-isles, dark-color, high-strength, roasty, stout-family, top-fermented, traditional-style]
 sources:
-  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/styles.json
-    title: "common-beer-data: styles.json"
-    publisher: Wall Brew Co (MIT License)
-    document_version: f769eaca36a3
-    retrieved: "2026-11-26"
+  - url: https://www.bjcp.org/style/2015/16/16D/foreign-extra-stout/
+    title: "BJCP 2015: 16D Foreign Extra Stout"
+    publisher: Beer Judge Certification Program
+    retrieved: "2026-11-27"
   - url: https://howtobrew.com/section-1/chapter-11/
     title: "How to Brew, Chapter 11: Priming and Bottling"
     publisher: John Palmer
     retrieved: "2026-11-26"
-verified: false
+verified: true

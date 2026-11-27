@@ -1,0 +1,25 @@
+name: "Specialty IPA: White IPA"
+code: 21B
+category: IPA
+category_number: 21
+style_letter: B
+type: beer
+fermentation: ale
+original_gravity: { min: 1.056, max: 1.065, unit: sg }
+final_gravity: { min: 1.010, max: 1.016, unit: sg }
+bitterness: { min: 40, max: 70, unit: IBUs }
+color: { min: 5, max: 8, unit: SRM }
+abv: { min: 5.5, max: 7, unit: "%" }
+carbonation: { min: 2.2, max: 2.7, unit: vols }
+notes: Carbonation is the How to Brew range for the family "American ales"; assigning this style to that family is this project's choice (see docs/SOURCING.md).
+tags: [bitter, craft-style, high-strength, hoppy, ipa-family, north-america, pale-color, specialty-family, spice, top-fermented]
+sources:
+  - url: https://www.bjcp.org/style/2015/21/21B/specialty-ipa-white-ipa/
+    title: "BJCP 2015: 21B Specialty IPA: White IPA"
+    publisher: Beer Judge Certification Program
+    retrieved: "2026-11-27"
+  - url: https://howtobrew.com/section-1/chapter-11/
+    title: "How to Brew, Chapter 11: Priming and Bottling"
+    publisher: John Palmer
+    retrieved: "2026-11-26"
+verified: true

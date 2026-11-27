@@ -106,6 +106,16 @@ Values are stored in the unit the source uses. Allowed units:
 `fermentation` (ale, lager, mixed, other), `original_gravity`, `final_gravity`, `bitterness`, `color`, `abv`,
 `carbonation`. Descriptions are not stored (see [SOURCING.md](SOURCING.md)).
 
+For BJCP styles:
+
+- `tags` are the guide's style attributes, unchanged (e.g. `top-fermented`, `pale-color`).
+- `fermentation` is derived from those tags: `top-fermented` → `ale`, `bottom-fermented` → `lager`,
+  `wild-fermented` or `wild-fermentation` → `mixed`. Styles tagged `any-fermentation` or without
+  such a tag have none.
+- Sub-styles (e.g. the 21B Specialty IPA variants, the 27A historical beers) are separate entries
+  that share the `code`; their names follow the guide, e.g. `"Specialty IPA: Black IPA"`.
+- Vital statistics that the guide says vary with the base style are left out.
+
 ## Producers and style guides
 
 Producers: `name`, `country`, `kinds` (required), `legal_name`, `aliases`, `website`, `parent`, `notes`.

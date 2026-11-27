@@ -1,19 +1,19 @@
-name: Lichtenhainer
-code: 27C
+name: "Historical Beer: Lichtenhainer"
+code: 27A
 category: Historical Beer
 category_number: 27
-style_letter: C
+style_letter: A
 type: beer
 fermentation: ale
-original_gravity: { min: 1.032, max: 1.04, unit: sg }
+original_gravity: { min: 1.032, max: 1.040, unit: sg }
 final_gravity: { min: 1.004, max: 1.008, unit: sg }
 bitterness: { min: 5, max: 12, unit: IBUs }
 color: { min: 3, max: 6, unit: SRM }
 abv: { min: 3.5, max: 4.7, unit: "%" }
+tags: [central-europe, historical-style, pale-color, smoke, sour, standard-strength, top-fermented, wheat-beer-family]
 sources:
-  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/styles.json
-    title: "common-beer-data: styles.json"
-    publisher: Wall Brew Co (MIT License)
-    document_version: f769eaca36a3
-    retrieved: "2026-11-26"
-verified: false
+  - url: https://www.bjcp.org/style/2015/27/27A/historical-beer-lichtenhainer/
+    title: "BJCP 2015: 27A Historical Beer: Lichtenhainer"
+    publisher: Beer Judge Certification Program
+    retrieved: "2026-11-27"
+verified: true

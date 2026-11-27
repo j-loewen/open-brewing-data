@@ -9,17 +9,17 @@ original_gravity: { min: 1.048, max: 1.065, unit: sg }
 final_gravity: { min: 1.002, max: 1.008, unit: sg }
 bitterness: { min: 20, max: 35, unit: IBUs }
 color: { min: 5, max: 14, unit: SRM }
-abv: { min: 3.5, max: 5, unit: "%" }
+abv: { min: 5, max: 7, unit: "%" }
 carbonation: { min: 1.9, max: 2.4, unit: vols }
-notes: Carbonation is the How to Brew range for the family "Belgian ales"; assigning this style to that family is this project's choice (see docs/SOURCING.md).
+notes: BJCP gives Saison in table, standard and super strength and in pale and dark versions; the values here are the standard-strength, pale version (ABV 3.5-5.0 % table, 7.0-9.5 % super; SRM 15-22 dark). Carbonation is the How to Brew range for the family "Belgian ales"; assigning this style to that family is this project's choice (see docs/SOURCING.md).
+tags: [bitter, pale-color, standard-strength, top-fermented, traditional-style, western-europe]
 sources:
-  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/styles.json
-    title: "common-beer-data: styles.json"
-    publisher: Wall Brew Co (MIT License)
-    document_version: f769eaca36a3
-    retrieved: "2026-11-26"
+  - url: https://www.bjcp.org/style/2015/25/25B/saison/
+    title: "BJCP 2015: 25B Saison"
+    publisher: Beer Judge Certification Program
+    retrieved: "2026-11-27"
   - url: https://howtobrew.com/section-1/chapter-11/
     title: "How to Brew, Chapter 11: Priming and Bottling"
     publisher: John Palmer
     retrieved: "2026-11-26"
-verified: false
+verified: true

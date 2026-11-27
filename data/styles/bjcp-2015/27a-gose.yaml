@@ -1,4 +1,4 @@
-name: Gose
+name: "Historical Beer: Gose"
 code: 27A
 category: Historical Beer
 category_number: 27
@@ -6,14 +6,14 @@ style_letter: A
 type: beer
 fermentation: ale
 original_gravity: { min: 1.036, max: 1.056, unit: sg }
-final_gravity: { min: 1.006, max: 1.01, unit: sg }
+final_gravity: { min: 1.006, max: 1.010, unit: sg }
 bitterness: { min: 5, max: 12, unit: IBUs }
 color: { min: 3, max: 4, unit: SRM }
 abv: { min: 4.2, max: 4.8, unit: "%" }
+tags: [central-europe, historical-style, pale-color, sour, spice, standard-strength, top-fermented, wheat-beer-family]
 sources:
-  - url: https://github.com/Wall-Brew-Co/common-beer-data/blob/f769eaca36a3b5d07bdb9172953dcb2638ab947d/exports/json/styles.json
-    title: "common-beer-data: styles.json"
-    publisher: Wall Brew Co (MIT License)
-    document_version: f769eaca36a3
-    retrieved: "2026-11-26"
-verified: false
+  - url: https://www.bjcp.org/style/2015/27/27A/historical-beer-gose/
+    title: "BJCP 2015: 27A Historical Beer: Gose"
+    publisher: Beer Judge Certification Program
+    retrieved: "2026-11-27"
+verified: true
